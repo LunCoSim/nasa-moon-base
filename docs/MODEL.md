@@ -66,7 +66,7 @@ changes every few months.
 
 ## Not checked
 
-- NASA's December 2026 architecture volumes (`nasa-architecture-definition`)
+- NASA's December 2026 architecture volumes (`nasa-architecture-definition`, of which only the 11-page update `nasa-architecture-update-2026` was read)
   were not read in full; they may give detail for 2029 and later that the web
   pages lack.
 - Several pages were read through a summarising tool, so fine wording may

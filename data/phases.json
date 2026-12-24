@@ -150,7 +150,7 @@
      "count": null,
      "sources": [
       "nasa-moonbase-phases",
-      "nasa-cargo-landers-tech-demos"
+      "nasa-event-griffin"
      ],
      "note": "Cargo lander of Moon Base II and LID-1"
     },
@@ -192,7 +192,7 @@
      "count": 1,
      "sources": [
       "nasa-moonbase-phases",
-      "nasa-expand-development"
+      "nasa-transport-tech-science"
      ],
      "note": "Rover with radioisotope power"
     },

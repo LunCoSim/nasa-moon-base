@@ -200,7 +200,7 @@
    "lander": null,
    "lander_name": "APEX 1.0",
    "launch_vehicle": "Falcon 9",
-   "date": "cancelled 2026-07-09",
+   "date": "ended 2026-07-09",
    "year": 2026,
    "site": "schrodinger-basin",
    "region": "",
@@ -250,7 +250,7 @@
     "wiki-new-glenn-explosion",
     "azmth-blue-moon-mk1"
    ],
-   "note": "NASA's first Moon Base mission. Was due in autumn 2026; a New Glenn exploded on its pad on 28 May 2026, and NASA now says 2027 (other sources: first quarter). Aims to land within 100 m of its target on the Connecting Ridge. NASA gives no coordinates: the pin is the base pin."
+   "note": "NASA's first Moon Base mission. Was due in autumn 2026; a New Glenn exploded on its pad on 28 May 2026, and NASA now says 2027 (other sources: first quarter). Aims to land within 100 m of its target on the Connecting Ridge. NASA's page names no launch vehicle (New Glenn is from other sources) and gives no coordinates: the pin is the base pin."
   },
   {
    "id": "moon-base-2",
@@ -280,10 +280,10 @@
    "phase": 1,
    "sources": [
     "nasa-update-rovers-landers",
-    "nasa-cargo-landers-tech-demos",
     "nasa-event-griffin",
     "nasa-moonbase-phases",
-    "wiki-griffin-1"
+    "wiki-griffin-1",
+    "nasa-cargo-landers-tech-demos"
    ],
    "note": "Early 2027. Sources disagree on the site: NASA's flight page says Nobile crater, NASA's phase page says Mons Mouton, Wikipedia says the Nobile region near Mons Mouton. No point is published; the pin is the mountain."
   },
@@ -640,11 +640,12 @@
    "phase": 1,
    "sources": [
     "nasa-update-rovers-landers",
+    "nasa-progress-rovers",
     "nasa-moonbase-phases",
     "spaceflightnow-ltv",
     "wiki-ltv"
    ],
-   "note": "NASA chose the two vehicles on 26 May 2026. NASA's phase page says 2028; the makers aim to be there before the first crew."
+   "note": "NASA chose the two vehicles on 26 May 2026; both are to be ready to fly at the end of 2027 and Blue Origin delivers them by 2028."
   },
   {
    "id": "moonfall",
@@ -931,7 +932,8 @@
    "status": "planned",
    "phase": 1,
    "sources": [
-    "nasa-expand-development",
+    "nasa-transport-tech-science",
+    "nasa-more-science",
     "nasa-moonbase-phases"
    ],
    "note": "Late 2028."
@@ -1116,7 +1118,7 @@
    "status": "planned",
    "phase": 1,
    "sources": [
-    "nasa-cargo-landers-tech-demos",
+    "nasa-expand-development",
     "satellitetoday-lid1"
    ],
    "note": "By 2029. Awarded on 21 December 2026."

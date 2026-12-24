@@ -12,7 +12,7 @@
     "nasa-event-blue-moon-mk1",
     "nasa-moonbase-faq"
    ],
-   "note": "The ridge between Shackleton and de Gerlache. NASA names it as the landing place of its first Moon Base mission but gives no coordinates and has not chosen a site for the base; the pin is a candidate site of a 2026 paper, about 8 km from Shackleton's rim."
+   "note": "The ridge between Shackleton and de Gerlache. NASA names it as the landing place of its first Moon Base mission but gives no coordinates and has not chosen a site for the base; the pin is candidate site CR05 of a 2026 paper, about 8 km from Shackleton's rim and sunlit for more than 10 days at a time in midsummer."
   },
   {
    "id": "connecting-ridge-lupex",
@@ -36,7 +36,7 @@
    "sources": [
     "lroc-1247"
    ],
-   "note": "A point of an LROC picture, not a mission target."
+   "note": "A point of an LROC picture (given there as 196.739 E), not a mission target."
   },
   {
    "id": "shackleton-crater",
@@ -174,7 +174,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "haworth-region",
@@ -188,7 +188,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "malapert-massif",
@@ -202,7 +202,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "mons-mouton-plateau",
@@ -216,7 +216,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "mons-mouton-region",
@@ -230,7 +230,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "nobile-rim-1",
@@ -244,7 +244,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "nobile-rim-2",
@@ -258,7 +258,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "de-gerlache-rim-2",
@@ -272,7 +272,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "slater-plain",
@@ -286,7 +286,7 @@
     "lunar-lookout",
     "lpsc-2026-1901"
    ],
-   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+   "note": "One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
   },
   {
    "id": "im-2-landing",
