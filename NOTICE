@@ -1,0 +1,14 @@
+Moon Base Plan twin
+Copyright 2026 LunCo and contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except:
+
+- Lunar elevation data named in Assets.toml: NASA Lunar Orbiter Laser Altimeter
+  (LOLA), Lunar Reconnaissance Orbiter. U.S. Government work, public domain. It
+  is downloaded by LunCoSim and is not part of this repository.
+- tools/build/usd.py: adapted from LunCo's Starship twin, Apache-2.0.
+
+This is an independent study by LunCo. It is not affiliated with or endorsed by
+NASA or by any agency or company named in it. Dates, sites and designs are taken
+from the public sources listed in docs/REFERENCES.md and change often; shapes of
+hardware are simplified models, not engineering drawings.
