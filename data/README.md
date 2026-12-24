@@ -1,0 +1,41 @@
+# Data
+
+The twin's facts. Builders and scripts read these files; nothing else holds a
+date, a position or a size. `tools/check_data.py` checks them.
+
+| File | Holds |
+|---|---|
+| `references/*.json` | Sources. One object per file: `"key": {"title", "publisher", "url", "date", "read", "used_for"}`. Keys are lower-case words joined by hyphens and unique across the files. `docs/REFERENCES.md` is made from them by `tools/make_references.py`. |
+| `agencies.json` | Who: `"id": {"name", "country", "kind": "agency" or "company", "color": [r, g, b]}`, colours from 0 to 1. |
+| `sites.json` | Places: `{"sites": [{"id", "name", "lat", "lon", "position", "kind", "sources", "note"}]}`. |
+| `missions.json` | Who goes where and when: `{"missions": [{"id", "name", "programme", "who", "lander", "launch_vehicle", "date", "year", "site", "type", "crew", "payloads", "status", "phase", "sources", "note"}]}`. |
+| `phases.json` | The plan's phases: `{"phases": [{"id", "name", "from", "to", "goal", "crew", "delivers": [hardware ids with counts], "sources"}]}`. |
+| `hardware.json` | The hardware: `{"hardware": [{"id", "name", "maker", "kind", "height_m", "width_m", "length_m", "mass_kg", "specs", "assumed", "component", "sources", "note"}]}`. |
+
+## Rules
+
+- `sources` is a list of reference keys and is never empty. What no source
+  gives is named in the record's `assumed` list (or said in its `note`) and
+  described in `docs/MODEL.md`.
+- `lat` is planetocentric degrees north (south is negative); `lon` is degrees
+  east from -180 to 180, in the Moon's mean Earth/polar axis frame (MOON_ME).
+- `position` is `"published"` when a source gives the coordinates of the site
+  itself, `"feature"` when they are the catalogue position of the named crater
+  or mountain, `"estimated"` when read off a published map.
+- `date` is as precise as the source: `"2028"`, `"2028-03"` or `"2026-11-14"`.
+  `year` is the number used by the timeline.
+- `status` is one of `landed`, `failed`, `flown`, `in-flight`, `planned`,
+  `proposed`, `cancelled`.
+- `who` and `maker` are lists of ids from `agencies.json`.
+- Sizes are metres and kilograms. `height_m` is from the ground to the top as
+  it stands on the Moon; `width_m` and `length_m` are the footprint, legs or
+  wheels included.
+
+## Hardware components
+
+Each item of `hardware.json` names its model, `sim/components/<id>.usda`:
+
+- `defaultPrim` is the id in CamelCase; the origin is on the ground at the
+  centre of the footprint; Y is up, -Z is forward; metres.
+- The model's overall height and footprint are the data's, within 5 %.
+- Materials are inside the layer. Models are for looking at: no physics.
