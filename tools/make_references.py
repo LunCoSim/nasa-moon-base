@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLES = {"plan": "The plan, the missions and the sites", "terrain": "Terrain and maps",
-          "hardware-landers": "Landers", "hardware-surface": "Rovers and base equipment"}
+          "hardware-landers": "Landers", "hardware-surface": "Rovers and base equipment", "base": "Layout of the base"}
 
 def uses():
     """How many records of data/ name each reference key."""
