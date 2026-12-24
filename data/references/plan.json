@@ -301,7 +301,7 @@
   "url": "https://planetarynames.wr.usgs.gov/",
   "date": "",
   "read": "2026-12-25",
-  "used_for": "Centre positions and diameters of named craters and mountains"
+  "used_for": "Centre and diameter of each named crater, mountain, sea and basin, read from the gazetteer's search table on 25 December 2026 (planetographic latitude, east longitude from -180 to 180)"
  },
  "usgs-mons-malapert": {
   "title": "Mons Malapert",
@@ -870,5 +870,45 @@
   "date": "2026",
   "read": "2026-12-25",
   "used_for": "AYAP-1 in early 2027"
+ },
+ "nssdca-impact-sites": {
+  "title": "Lunar Artifact Impact and Landing Sites (table of coordinates)",
+  "publisher": "NASA Space Science Data Coordinated Archive",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+  "date": "",
+  "used_for": "Where Chang'e-6, Chandrayaan-3 and SLIM landed and where Hakuto-R Mission 2 struck the surface",
+  "read": "2026-12-25"
+ },
+ "lroc-1407": {
+  "title": "Blue Ghost Mission 1 landing site (LROC featured image 1407)",
+  "publisher": "Lunar Reconnaissance Orbiter Camera",
+  "url": "https://lroc.im-ldi.com/images/1407",
+  "date": "2025",
+  "used_for": "Blue Ghost Mission 1 at 18.5623 N, 61.8103 E. The title here is descriptive: the page's own heading was not recorded",
+  "read": "2026-12-25"
+ },
+ "lroc-1408": {
+  "title": "IM-2 Athena landing site (LROC featured image 1408)",
+  "publisher": "Lunar Reconnaissance Orbiter Camera",
+  "url": "https://lroc.im-ldi.com/images/1408",
+  "date": "2025",
+  "used_for": "IM-2 Athena at 84.7906 S, 29.1957 E, on its side in a 20 m crater. The title here is descriptive: the page's own heading was not recorded",
+  "read": "2026-12-25"
+ },
+ "jatan-lupex-site": {
+  "title": "Indian Space Progress, issue 25",
+  "publisher": "Jatan Mehta, jatan.space",
+  "url": "https://jatan.space/indian-space-issue-25/",
+  "date": "2024",
+  "used_for": "The tentative LUPEX landing point, 'could be 89.45 S, 222.85 E', from a 2024 conference talk. The title here is descriptive",
+  "read": "2026-12-25"
+ },
+ "gktoday-chandrayaan-4-site": {
+  "title": "Chandrayaan-4 south pole landing site identified",
+  "publisher": "GKToday",
+  "url": "https://www.gktoday.in/chandrayaan-4-south-pole-landing-site-identified",
+  "date": "2026",
+  "used_for": "Site MM-4 for Chandrayaan-4 at 84.289 S, 32.808 E, about 1 km across; a secondary report, the paper behind it was not found. The title here is from the page's address",
+  "read": "2026-12-25"
  }
 }

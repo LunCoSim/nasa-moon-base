@@ -165,13 +165,13 @@ column are sources in [REFERENCES.md](REFERENCES.md). Read on 25 December 2026.
 | Place | Latitude | Longitude (east) | Position is | Kind | Note | Sources |
 |---|---|---|---|---|---|---|
 | Shackleton Connecting Ridge | -89.421 | -149.472 | published | base | The ridge between Shackleton and de Gerlache. NASA names it as the landing place of its first Moon Base mission but gives no coordinates and has not chosen a site for the base; the pin is candidate site CR05 of a 2026 paper, about 8 km from Shackleton's rim and sunlit for more than 10 days at a time in midsummer. | [36](REFERENCES.md), [22](REFERENCES.md), [3](REFERENCES.md) |
-| Connecting Ridge, LUPEX tentative site | -89.45 | -137.15 | published | landing | Tentative, not final. Given as 222.85 E. | [70](REFERENCES.md) |
+| Connecting Ridge, LUPEX tentative site | -89.45 | -137.15 | estimated | landing | Tentative, not final. Given as 222.85 E. Tentative: a point shown in a 2024 conference talk, about 0.5 km from one of the 2026 paper's sunlit sites; not an announced target. | [113](REFERENCES.md), [70](REFERENCES.md) |
 | Where the ridge meets Shackleton's rim | -89.684 | -163.261 | published | feature | A point of an LROC picture (given there as 196.739 E), not a mission target. | [37](REFERENCES.md) |
 | Shackleton crater | -89.67 | 129.78 | feature | feature | 21 km across; its floor never sees the Sun. | [38](REFERENCES.md) |
-| de Gerlache crater | -88.5 | -87.1 | feature | feature | 32 km across. | [38](REFERENCES.md) |
+| de Gerlache crater | -88.48 | -88.34 | feature | feature | 32 km across. | [38](REFERENCES.md) |
 | Haworth crater | -87.45 | -5.17 | feature | feature | 51 km across. | [38](REFERENCES.md) |
-| Shoemaker crater | -88.1 | 44.9 | feature | feature | 52 km across. | [38](REFERENCES.md) |
-| Faustini crater | -87.3 | 77.0 | feature | feature | 39 km across. | [38](REFERENCES.md) |
+| Shoemaker crater | -88.14 | 45.91 | feature | feature | 52 km across. | [38](REFERENCES.md) |
+| Faustini crater | -87.18 | 84.31 | feature | feature | 39 km across. | [38](REFERENCES.md) |
 | Nobile crater | -85.28 | 53.27 | feature | feature | 79 km across. | [38](REFERENCES.md), [64](REFERENCES.md) |
 | Cabeus crater | -85.33 | -42.13 | feature | feature | About 100 km across; LCROSS struck here in 2009 and found water. | [38](REFERENCES.md) |
 | Mons Mouton | -84.6 | 31.0 | feature | landing | A flat-topped mountain. Several missions aim at it or at the plains beside it; none has published a point. | [38](REFERENCES.md), [63](REFERENCES.md) |
@@ -186,18 +186,18 @@ column are sources in [REFERENCES.md](REFERENCES.md). Read on 25 December 2026.
 | Nobile Rim 2 | -84.04 | 59.29 | estimated | candidate | One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands. | [30](REFERENCES.md), [32](REFERENCES.md), [31](REFERENCES.md) |
 | de Gerlache Rim 2 | -88.31 | -62.1 | estimated | candidate | One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands. | [30](REFERENCES.md), [32](REFERENCES.md), [31](REFERENCES.md) |
 | Slater Plain | -87.22 | 127.31 | estimated | candidate | One of NASA's nine candidate regions of October 2024. NASA publishes outlines on a map, not coordinates: this is a third party's analysis point, the best-lit gentle spot within 4 km of the region's centre. The regions were chosen for an earlier plan and do not fix where Artemis IV lands. | [30](REFERENCES.md), [32](REFERENCES.md), [31](REFERENCES.md) |
-| IM-2 Athena landing | -84.7906 | 29.1957 | published | landing | Landed on 6 March 2025 and fell on its side. | [50](REFERENCES.md) |
-| Chang'e-7 provisional site | -88.8 | 123.4 | published | landing | A peak near the south-east ridge of Shackleton. China has not published a final site. | [66](REFERENCES.md) |
-| Chandrayaan-4 site MM4 | -84.289 | 32.808 | published | landing | Plains near Mons Mouton. | [69](REFERENCES.md) |
-| Mare Crisium, Blue Ghost Mission 1 | 18.56 | 61.81 | published | landing | Landed on 2 March 2025 near Mons Latreille. | [53](REFERENCES.md) |
-| Mare Frigoris, Resilience impact | 60.5 | -4.6 | published | landing | ispace's lander crashed here on 5 June 2025. | [58](REFERENCES.md) |
+| IM-2 Athena landing | -84.7906 | 29.1957 | published | landing | Landed on 6 March 2025 and fell on its side. | [112](REFERENCES.md), [50](REFERENCES.md) |
+| Chang'e-7 provisional site | -88.8 | 123.4 | estimated | landing | A peak near the south-east ridge of Shackleton. China has not published a final site. Weak: from an encyclopedia entry citing a 2023 social media post. China has published no point and is to choose the spot from orbit. | [66](REFERENCES.md) |
+| Chandrayaan-4 site MM4 | -84.289 | 32.808 | published | landing | Plains near Mons Mouton. | [114](REFERENCES.md), [69](REFERENCES.md) |
+| Mare Crisium, Blue Ghost Mission 1 | 18.5623 | 61.8103 | published | landing | Landed on 2 March 2025 near Mons Latreille. | [111](REFERENCES.md), [53](REFERENCES.md) |
+| Mare Frigoris, Resilience impact | 60.4445 | -4.588 | published | landing | ispace's lander crashed here on 5 June 2025. The point is where the lander struck the surface; the planned area was 60.5 N, 4.6 W. | [110](REFERENCES.md), [58](REFERENCES.md) |
 | Reiner Gamma | 7.585 | -58.725 | published | landing | A bright swirl with its own magnetic field; target of IM-3. | [41](REFERENCES.md) |
-| Nassau crater (far side) | -24.9 | 177.4 | feature | landing | Area of Blue Ghost Mission 2; no point is published. | [65](REFERENCES.md), [54](REFERENCES.md) |
+| Nassau crater (far side) | -24.91 | 177.34 | feature | landing | Area of Blue Ghost Mission 2; no point is published. | [38](REFERENCES.md), [65](REFERENCES.md), [54](REFERENCES.md) |
 | Mons Gruithuisen Gamma | 36.45715 | -40.79602 | published | landing | A volcanic dome; site of Blue Ghost Mission 3. | [40](REFERENCES.md) |
-| Schrödinger basin | -75.0 | 132.4 | feature | landing | Site of a delivery cancelled in July 2026; its instruments wait for another lander. | [38](REFERENCES.md), [87](REFERENCES.md) |
-| Rimae Bode | 10.0 | -4.0 | feature | landing | Proposed in a 2026 paper for China's first crewed landing; not an agency decision. | [38](REFERENCES.md), [94](REFERENCES.md) |
-| Chang'e-6 landing | -41.6385 | -153.9852 | published | landing | Far side samples, June 2024. For orientation. | [48](REFERENCES.md) |
-| Chandrayaan-3 landing (Statio Shiv Shakti) | -69.373 | 32.319 | published | landing | August 2023. For orientation. | [48](REFERENCES.md) |
-| SLIM landing | -13.316 | 25.251 | published | landing | January 2024, near Shioli crater. For orientation. | [48](REFERENCES.md) |
+| Schrödinger basin | -74.73 | 132.93 | feature | landing | Site of a delivery cancelled in July 2026; its instruments wait for another lander. | [38](REFERENCES.md), [87](REFERENCES.md) |
+| Rimae Bode | 9.54 | -3.22 | feature | landing | Proposed in a 2026 paper for China's first crewed landing; not an agency decision. The four landing sites studied inside the region have no coordinates in the sources read. | [38](REFERENCES.md), [94](REFERENCES.md) |
+| Chang'e-6 landing | -41.6385 | -153.9852 | published | landing | Far side samples, June 2024. For orientation. | [110](REFERENCES.md), [48](REFERENCES.md) |
+| Chandrayaan-3 landing (Statio Shiv Shakti) | -69.3741 | 32.32 | published | landing | August 2023. For orientation. | [110](REFERENCES.md), [48](REFERENCES.md) |
+| SLIM landing | -13.316 | 25.251 | published | landing | January 2024, near Shioli crater. For orientation. | [110](REFERENCES.md), [48](REFERENCES.md) |
 | Lacus Mortis | 45.13 | 27.32 | feature | candidate | One of 29 candidate sites for Korea's 2032 lander. | [38](REFERENCES.md), [106](REFERENCES.md) |
 | Clavius | -58.62 | -14.73 | feature | candidate | One of 29 candidate sites for Korea's 2032 lander. | [38](REFERENCES.md), [106](REFERENCES.md) |

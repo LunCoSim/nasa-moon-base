@@ -19,12 +19,13 @@
    "name": "Connecting Ridge, LUPEX tentative site",
    "lat": -89.45,
    "lon": -137.15,
-   "position": "published",
+   "position": "estimated",
    "kind": "landing",
    "sources": [
+    "jatan-lupex-site",
     "wiki-lupex"
    ],
-   "note": "Tentative, not final. Given as 222.85 E."
+   "note": "Tentative, not final. Given as 222.85 E. Tentative: a point shown in a 2024 conference talk, about 0.5 km from one of the 2026 paper's sunlit sites; not an announced target."
   },
   {
    "id": "connecting-ridge-rim",
@@ -48,19 +49,21 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "21 km across; its floor never sees the Sun."
+   "note": "21 km across; its floor never sees the Sun.",
+   "diameter_km": 20.92
   },
   {
    "id": "de-gerlache-crater",
    "name": "de Gerlache crater",
-   "lat": -88.5,
-   "lon": -87.1,
+   "lat": -88.48,
+   "lon": -88.34,
    "position": "feature",
    "kind": "feature",
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "32 km across."
+   "note": "32 km across.",
+   "diameter_km": 32.71
   },
   {
    "id": "haworth-crater",
@@ -72,31 +75,34 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "51 km across."
+   "note": "51 km across.",
+   "diameter_km": 51.42
   },
   {
    "id": "shoemaker-crater",
    "name": "Shoemaker crater",
-   "lat": -88.1,
-   "lon": 44.9,
+   "lat": -88.14,
+   "lon": 45.91,
    "position": "feature",
    "kind": "feature",
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "52 km across."
+   "note": "52 km across.",
+   "diameter_km": 51.82
   },
   {
    "id": "faustini-crater",
    "name": "Faustini crater",
-   "lat": -87.3,
-   "lon": 77.0,
+   "lat": -87.18,
+   "lon": 84.31,
    "position": "feature",
    "kind": "feature",
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "39 km across."
+   "note": "39 km across.",
+   "diameter_km": 42.48
   },
   {
    "id": "nobile-crater",
@@ -109,7 +115,8 @@
     "usgs-gazetteer",
     "wiki-nobile"
    ],
-   "note": "79 km across."
+   "note": "79 km across.",
+   "diameter_km": 79.27
   },
   {
    "id": "cabeus-crater",
@@ -121,7 +128,8 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "About 100 km across; LCROSS struck here in 2009 and found water."
+   "note": "About 100 km across; LCROSS struck here in 2009 and found water.",
+   "diameter_km": 100.58
   },
   {
    "id": "mons-mouton",
@@ -134,7 +142,8 @@
     "usgs-gazetteer",
     "wiki-mons-mouton"
    ],
-   "note": "A flat-topped mountain. Several missions aim at it or at the plains beside it; none has published a point."
+   "note": "A flat-topped mountain. Several missions aim at it or at the plains beside it; none has published a point.",
+   "diameter_km": 130.0
   },
   {
    "id": "mons-malapert",
@@ -147,7 +156,8 @@
     "usgs-mons-malapert",
     "nasa-im5-award"
    ],
-   "note": "Site of IM-5 in 2030."
+   "note": "Site of IM-5 in 2030.",
+   "diameter_km": 67.0
   },
   {
    "id": "haworth-rim-ipex",
@@ -296,6 +306,7 @@
    "position": "published",
    "kind": "landing",
    "sources": [
+    "lroc-1408",
     "wiki-im-2"
    ],
    "note": "Landed on 6 March 2025 and fell on its side."
@@ -305,12 +316,12 @@
    "name": "Chang'e-7 provisional site",
    "lat": -88.8,
    "lon": 123.4,
-   "position": "published",
+   "position": "estimated",
    "kind": "landing",
    "sources": [
     "wiki-change-7"
    ],
-   "note": "A peak near the south-east ridge of Shackleton. China has not published a final site."
+   "note": "A peak near the south-east ridge of Shackleton. China has not published a final site. Weak: from an encyclopedia entry citing a 2023 social media post. China has published no point and is to choose the spot from orbit."
   },
   {
    "id": "chandrayaan-4-mm4",
@@ -320,6 +331,7 @@
    "position": "published",
    "kind": "landing",
    "sources": [
+    "gktoday-chandrayaan-4-site",
     "wiki-chandrayaan-4"
    ],
    "note": "Plains near Mons Mouton."
@@ -327,11 +339,12 @@
   {
    "id": "mare-crisium",
    "name": "Mare Crisium, Blue Ghost Mission 1",
-   "lat": 18.56,
-   "lon": 61.81,
+   "lat": 18.5623,
+   "lon": 61.8103,
    "position": "published",
    "kind": "landing",
    "sources": [
+    "lroc-1407",
     "wiki-blue-ghost-m1"
    ],
    "note": "Landed on 2 March 2025 near Mons Latreille."
@@ -339,14 +352,15 @@
   {
    "id": "mare-frigoris",
    "name": "Mare Frigoris, Resilience impact",
-   "lat": 60.5,
-   "lon": -4.6,
+   "lat": 60.4445,
+   "lon": -4.588,
    "position": "published",
    "kind": "landing",
    "sources": [
+    "nssdca-impact-sites",
     "wiki-hakuto-r-m2"
    ],
-   "note": "ispace's lander crashed here on 5 June 2025."
+   "note": "ispace's lander crashed here on 5 June 2025. The point is where the lander struck the surface; the planned area was 60.5 N, 4.6 W."
   },
   {
    "id": "reiner-gamma",
@@ -363,15 +377,17 @@
   {
    "id": "nassau-crater",
    "name": "Nassau crater (far side)",
-   "lat": -24.9,
-   "lon": 177.4,
+   "lat": -24.91,
+   "lon": 177.34,
    "position": "feature",
    "kind": "landing",
    "sources": [
+    "usgs-gazetteer",
     "wiki-nassau",
     "wiki-blue-ghost-m2"
    ],
-   "note": "Area of Blue Ghost Mission 2; no point is published."
+   "note": "Area of Blue Ghost Mission 2; no point is published.",
+   "diameter_km": 75.8
   },
   {
    "id": "gruithuisen-gamma",
@@ -388,28 +404,30 @@
   {
    "id": "schrodinger-basin",
    "name": "Schrödinger basin",
-   "lat": -75.0,
-   "lon": 132.4,
+   "lat": -74.73,
+   "lon": 132.93,
    "position": "feature",
    "kind": "landing",
    "sources": [
     "usgs-gazetteer",
     "ispace-cp12-notice"
    ],
-   "note": "Site of a delivery cancelled in July 2026; its instruments wait for another lander."
+   "note": "Site of a delivery cancelled in July 2026; its instruments wait for another lander.",
+   "diameter_km": 316.39
   },
   {
    "id": "rimae-bode",
    "name": "Rimae Bode",
-   "lat": 10.0,
-   "lon": -4.0,
+   "lat": 9.54,
+   "lon": -3.22,
    "position": "feature",
    "kind": "landing",
    "sources": [
     "usgs-gazetteer",
     "natureasia-rimae-bode"
    ],
-   "note": "Proposed in a 2026 paper for China's first crewed landing; not an agency decision."
+   "note": "Proposed in a 2026 paper for China's first crewed landing; not an agency decision. The four landing sites studied inside the region have no coordinates in the sources read.",
+   "diameter_km": 233.0
   },
   {
    "id": "change-6-landing",
@@ -419,6 +437,7 @@
    "position": "published",
    "kind": "landing",
    "sources": [
+    "nssdca-impact-sites",
     "wiki-moon-missions"
    ],
    "note": "Far side samples, June 2024. For orientation."
@@ -426,11 +445,12 @@
   {
    "id": "chandrayaan-3-landing",
    "name": "Chandrayaan-3 landing (Statio Shiv Shakti)",
-   "lat": -69.373,
-   "lon": 32.319,
+   "lat": -69.3741,
+   "lon": 32.32,
    "position": "published",
    "kind": "landing",
    "sources": [
+    "nssdca-impact-sites",
     "wiki-moon-missions"
    ],
    "note": "August 2023. For orientation."
@@ -443,6 +463,7 @@
    "position": "published",
    "kind": "landing",
    "sources": [
+    "nssdca-impact-sites",
     "wiki-moon-missions"
    ],
    "note": "January 2024, near Shioli crater. For orientation."
@@ -458,7 +479,8 @@
     "usgs-gazetteer",
     "koreatimes-sites"
    ],
-   "note": "One of 29 candidate sites for Korea's 2032 lander."
+   "note": "One of 29 candidate sites for Korea's 2032 lander.",
+   "diameter_km": 158.78
   },
   {
    "id": "clavius",
@@ -471,7 +493,8 @@
     "usgs-gazetteer",
     "koreatimes-sites"
    ],
-   "note": "One of 29 candidate sites for Korea's 2032 lander."
+   "note": "One of 29 candidate sites for Korea's 2032 lander.",
+   "diameter_km": 230.77
   }
  ]
 }
