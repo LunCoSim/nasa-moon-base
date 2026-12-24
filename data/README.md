@@ -6,10 +6,10 @@ date, a position or a size. `tools/check_data.py` checks them.
 | File | Holds |
 |---|---|
 | `references/*.json` | Sources. One object per file: `"key": {"title", "publisher", "url", "date", "read", "used_for"}`. Keys are lower-case words joined by hyphens and unique across the files. `docs/REFERENCES.md` is made from them by `tools/make_references.py`. |
-| `agencies.json` | Who: `"id": {"name", "country", "kind": "agency" or "company", "color": [r, g, b]}`, colours from 0 to 1. |
+| `agencies.json` | Who: `{"groups": {"id": {"name", "color": [r, g, b]}}, "agencies": {"id": {"name", "country", "kind": "agency" or "company", "group"}}}`. Pins and lists are coloured by group; colours run from 0 to 1. |
 | `sites.json` | Places: `{"sites": [{"id", "name", "lat", "lon", "position", "kind", "sources", "note"}]}`. |
-| `missions.json` | Who goes where and when: `{"missions": [{"id", "name", "programme", "who", "lander", "launch_vehicle", "date", "year", "site", "type", "crew", "payloads", "status", "phase", "sources", "note"}]}`. |
-| `phases.json` | The plan's phases: `{"phases": [{"id", "name", "from", "to", "goal", "crew", "delivers": [{"hardware", "count", "sources"}], "sources"}]}`. |
+| `missions.json` | Who goes where and when: `{"missions": [{"id", "name", "programme", "who", "lander", "lander_name", "launch_vehicle", "date", "year", "site", "region", "type", "crew", "payloads", "status", "phase", "sources", "note"}]}`. `site` is an id of `sites.json`, or null with `region` saying in words where it goes; `lander` is an id of `hardware/*.json` or null; `phase` is the Moon Base phase NASA counts it in, or null. |
+| `phases.json` | The plan as a whole (`"plan"`: totals, cost, what NASA says about the site, pace, Gateway, partners) and its phases: `"phases": [{"id", "name", "other_names", "from", "to", "goal", "launches", "landings", "crew", "criteria", "delivers": [{"hardware", "count", "sources", "note"}], "also", "sources"}]`. A `count` of null means NASA gives no number. |
 | `hardware/*.json` | The hardware, one file per group (`landers.json`, `surface.json`): `{"hardware": [{"id", "name", "maker", "kind", "height_m", "width_m", "length_m", "mass_kg", "specs", "assumed", "component", "sources", "note"}]}`. Ids are unique across the files. |
 
 ## Rules

@@ -1,14 +1,477 @@
 {
-  "_note": "PROVISIONAL: a few well-known places so that builders have something to read. Positions and sources are replaced when the research is merged.",
-  "sites": [
-    {"id": "shackleton-connecting-ridge", "name": "Shackleton Connecting Ridge", "lat": -89.45, "lon": -137.3, "position": "estimated", "kind": "base", "sources": [], "note": ""},
-    {"id": "shackleton-crater", "name": "Shackleton crater", "lat": -89.67, "lon": 129.78, "position": "feature", "kind": "feature", "sources": [], "note": "21 km across"},
-    {"id": "de-gerlache-crater", "name": "de Gerlache crater", "lat": -88.5, "lon": -87.1, "position": "feature", "kind": "feature", "sources": [], "note": "32 km across"},
-    {"id": "malapert-massif", "name": "Malapert Massif", "lat": -85.99, "lon": -2.93, "position": "feature", "kind": "candidate", "sources": [], "note": ""},
-    {"id": "mons-mouton", "name": "Mons Mouton", "lat": -84.6, "lon": 31.0, "position": "feature", "kind": "candidate", "sources": [], "note": ""},
-    {"id": "nobile-rim-1", "name": "Nobile Rim 1", "lat": -85.4, "lon": 37.0, "position": "estimated", "kind": "candidate", "sources": [], "note": ""},
-    {"id": "haworth", "name": "Haworth", "lat": -87.45, "lon": -5.2, "position": "feature", "kind": "candidate", "sources": [], "note": ""},
-    {"id": "mare-crisium", "name": "Mare Crisium (Mons Latreille)", "lat": 18.56, "lon": 61.81, "position": "published", "kind": "landing", "sources": [], "note": "away from the pole, for the whole-Moon map"},
-    {"id": "reiner-gamma", "name": "Reiner Gamma", "lat": 7.5, "lon": -59.0, "position": "feature", "kind": "landing", "sources": [], "note": "away from the pole, for the whole-Moon map"}
-  ]
+ "sites": [
+  {
+   "id": "shackleton-connecting-ridge",
+   "name": "Shackleton Connecting Ridge",
+   "lat": -89.421,
+   "lon": -149.472,
+   "position": "published",
+   "kind": "base",
+   "sources": [
+    "jgr-connecting-ridge",
+    "nasa-event-blue-moon-mk1",
+    "nasa-moonbase-faq"
+   ],
+   "note": "The ridge between Shackleton and de Gerlache. NASA names it as the landing place of its first Moon Base mission but gives no coordinates and has not chosen a site for the base; the pin is a candidate site of a 2026 paper, about 8 km from Shackleton's rim."
+  },
+  {
+   "id": "connecting-ridge-lupex",
+   "name": "Connecting Ridge, LUPEX tentative site",
+   "lat": -89.45,
+   "lon": -137.15,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-lupex"
+   ],
+   "note": "Tentative, not final. Given as 222.85 E."
+  },
+  {
+   "id": "connecting-ridge-rim",
+   "name": "Where the ridge meets Shackleton's rim",
+   "lat": -89.684,
+   "lon": -163.261,
+   "position": "published",
+   "kind": "feature",
+   "sources": [
+    "lroc-1247"
+   ],
+   "note": "A point of an LROC picture, not a mission target."
+  },
+  {
+   "id": "shackleton-crater",
+   "name": "Shackleton crater",
+   "lat": -89.67,
+   "lon": 129.78,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "21 km across; its floor never sees the Sun."
+  },
+  {
+   "id": "de-gerlache-crater",
+   "name": "de Gerlache crater",
+   "lat": -88.5,
+   "lon": -87.1,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "32 km across."
+  },
+  {
+   "id": "haworth-crater",
+   "name": "Haworth crater",
+   "lat": -87.45,
+   "lon": -5.17,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "51 km across."
+  },
+  {
+   "id": "shoemaker-crater",
+   "name": "Shoemaker crater",
+   "lat": -88.1,
+   "lon": 44.9,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "52 km across."
+  },
+  {
+   "id": "faustini-crater",
+   "name": "Faustini crater",
+   "lat": -87.3,
+   "lon": 77.0,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "39 km across."
+  },
+  {
+   "id": "nobile-crater",
+   "name": "Nobile crater",
+   "lat": -85.28,
+   "lon": 53.27,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer",
+    "wiki-nobile"
+   ],
+   "note": "79 km across."
+  },
+  {
+   "id": "cabeus-crater",
+   "name": "Cabeus crater",
+   "lat": -85.33,
+   "lon": -42.13,
+   "position": "feature",
+   "kind": "feature",
+   "sources": [
+    "usgs-gazetteer"
+   ],
+   "note": "About 100 km across; LCROSS struck here in 2009 and found water."
+  },
+  {
+   "id": "mons-mouton",
+   "name": "Mons Mouton",
+   "lat": -84.6,
+   "lon": 31.0,
+   "position": "feature",
+   "kind": "landing",
+   "sources": [
+    "usgs-gazetteer",
+    "wiki-mons-mouton"
+   ],
+   "note": "A flat-topped mountain. Several missions aim at it or at the plains beside it; none has published a point."
+  },
+  {
+   "id": "mons-malapert",
+   "name": "Mons Malapert",
+   "lat": -85.98,
+   "lon": -1.67,
+   "position": "feature",
+   "kind": "landing",
+   "sources": [
+    "usgs-mons-malapert",
+    "nasa-im5-award"
+   ],
+   "note": "Site of IM-5 in 2030."
+  },
+  {
+   "id": "haworth-rim-ipex",
+   "name": "Haworth rim, IPEx site",
+   "lat": -86.8,
+   "lon": -4.0,
+   "position": "estimated",
+   "kind": "landing",
+   "sources": [
+    "nasa-moonbase-phases",
+    "wiki-clps"
+   ],
+   "note": "NASA names Haworth for Blue Ghost Mission 4 and the IPEx excavator; no point is published."
+  },
+  {
+   "id": "peak-near-cabeus-b",
+   "name": "Peak near Cabeus B",
+   "lat": -83.59,
+   "lon": -68.46,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "haworth-region",
+   "name": "Haworth (candidate region)",
+   "lat": -86.77,
+   "lon": -20.59,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "malapert-massif",
+   "name": "Malapert Massif",
+   "lat": -85.99,
+   "lon": 0.25,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "mons-mouton-plateau",
+   "name": "Mons Mouton Plateau",
+   "lat": -84.28,
+   "lon": 29.92,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "mons-mouton-region",
+   "name": "Mons Mouton (candidate region)",
+   "lat": -85.48,
+   "lon": 31.4,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "nobile-rim-1",
+   "name": "Nobile Rim 1",
+   "lat": -85.54,
+   "lon": 37.59,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "nobile-rim-2",
+   "name": "Nobile Rim 2",
+   "lat": -84.04,
+   "lon": 59.29,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "de-gerlache-rim-2",
+   "name": "de Gerlache Rim 2",
+   "lat": -88.31,
+   "lon": -62.1,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "slater-plain",
+   "name": "Slater Plain",
+   "lat": -87.22,
+   "lon": 127.31,
+   "position": "estimated",
+   "kind": "candidate",
+   "sources": [
+    "nasa-landing-regions-2024",
+    "lunar-lookout",
+    "lpsc-2026-1901"
+   ],
+   "note": "One of NASA's nine candidate regions of October 2024. NASA gives no coordinates: this is a representative point read off its map by a third party. The regions were chosen for an earlier plan and do not fix where Artemis IV lands."
+  },
+  {
+   "id": "im-2-landing",
+   "name": "IM-2 Athena landing",
+   "lat": -84.7906,
+   "lon": 29.1957,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-im-2"
+   ],
+   "note": "Landed on 6 March 2025 and fell on its side."
+  },
+  {
+   "id": "change-7-site",
+   "name": "Chang'e-7 provisional site",
+   "lat": -88.8,
+   "lon": 123.4,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-change-7"
+   ],
+   "note": "A peak near the south-east ridge of Shackleton. China has not published a final site."
+  },
+  {
+   "id": "chandrayaan-4-mm4",
+   "name": "Chandrayaan-4 site MM4",
+   "lat": -84.289,
+   "lon": 32.808,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-chandrayaan-4"
+   ],
+   "note": "Plains near Mons Mouton."
+  },
+  {
+   "id": "mare-crisium",
+   "name": "Mare Crisium, Blue Ghost Mission 1",
+   "lat": 18.56,
+   "lon": 61.81,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-blue-ghost-m1"
+   ],
+   "note": "Landed on 2 March 2025 near Mons Latreille."
+  },
+  {
+   "id": "mare-frigoris",
+   "name": "Mare Frigoris, Resilience impact",
+   "lat": 60.5,
+   "lon": -4.6,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-hakuto-r-m2"
+   ],
+   "note": "ispace's lander crashed here on 5 June 2025."
+  },
+  {
+   "id": "reiner-gamma",
+   "name": "Reiner Gamma",
+   "lat": 7.585,
+   "lon": -58.725,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "ntrs-lunar-vertex-site"
+   ],
+   "note": "A bright swirl with its own magnetic field; target of IM-3."
+  },
+  {
+   "id": "nassau-crater",
+   "name": "Nassau crater (far side)",
+   "lat": -24.9,
+   "lon": 177.4,
+   "position": "feature",
+   "kind": "landing",
+   "sources": [
+    "wiki-nassau",
+    "wiki-blue-ghost-m2"
+   ],
+   "note": "Area of Blue Ghost Mission 2; no point is published."
+  },
+  {
+   "id": "gruithuisen-gamma",
+   "name": "Mons Gruithuisen Gamma",
+   "lat": 36.45715,
+   "lon": -40.79602,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "usgs-lunar-vise-site"
+   ],
+   "note": "A volcanic dome; site of Blue Ghost Mission 3."
+  },
+  {
+   "id": "schrodinger-basin",
+   "name": "Schrödinger basin",
+   "lat": -75.0,
+   "lon": 132.4,
+   "position": "feature",
+   "kind": "landing",
+   "sources": [
+    "usgs-gazetteer",
+    "ispace-cp12-notice"
+   ],
+   "note": "Site of a delivery cancelled in July 2026; its instruments wait for another lander."
+  },
+  {
+   "id": "rimae-bode",
+   "name": "Rimae Bode",
+   "lat": 10.0,
+   "lon": -4.0,
+   "position": "feature",
+   "kind": "landing",
+   "sources": [
+    "usgs-gazetteer",
+    "natureasia-rimae-bode"
+   ],
+   "note": "Proposed in a 2026 paper for China's first crewed landing; not an agency decision."
+  },
+  {
+   "id": "change-6-landing",
+   "name": "Chang'e-6 landing",
+   "lat": -41.6385,
+   "lon": -153.9852,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": "Far side samples, June 2024. For orientation."
+  },
+  {
+   "id": "chandrayaan-3-landing",
+   "name": "Chandrayaan-3 landing (Statio Shiv Shakti)",
+   "lat": -69.373,
+   "lon": 32.319,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": "August 2023. For orientation."
+  },
+  {
+   "id": "slim-landing",
+   "name": "SLIM landing",
+   "lat": -13.316,
+   "lon": 25.251,
+   "position": "published",
+   "kind": "landing",
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": "January 2024, near Shioli crater. For orientation."
+  },
+  {
+   "id": "lacus-mortis",
+   "name": "Lacus Mortis",
+   "lat": 45.13,
+   "lon": 27.32,
+   "position": "feature",
+   "kind": "candidate",
+   "sources": [
+    "usgs-gazetteer",
+    "koreatimes-sites"
+   ],
+   "note": "One of 29 candidate sites for Korea's 2032 lander."
+  },
+  {
+   "id": "clavius",
+   "name": "Clavius",
+   "lat": -58.62,
+   "lon": -14.73,
+   "position": "feature",
+   "kind": "candidate",
+   "sources": [
+    "usgs-gazetteer",
+    "koreatimes-sites"
+   ],
+   "note": "One of 29 candidate sites for Korea's 2032 lander."
+  }
+ ]
 }

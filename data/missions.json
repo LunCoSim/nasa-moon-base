@@ -1,0 +1,1556 @@
+{
+ "missions": [
+  {
+   "id": "chandrayaan-3",
+   "name": "Chandrayaan-3",
+   "programme": "Chandrayaan",
+   "who": [
+    "isro"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2023-08-23",
+   "year": 2023,
+   "site": "chandrayaan-3-landing",
+   "region": "",
+   "type": "lander and rover",
+   "crew": [],
+   "payloads": [],
+   "status": "landed",
+   "phase": null,
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "slim",
+   "name": "SLIM",
+   "programme": "JAXA",
+   "who": [
+    "jaxa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2024-01-19",
+   "year": 2024,
+   "site": "slim-landing",
+   "region": "",
+   "type": "lander",
+   "crew": [],
+   "payloads": [],
+   "status": "landed",
+   "phase": null,
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "change-6",
+   "name": "Chang'e-6",
+   "programme": "Chang'e",
+   "who": [
+    "cnsa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2024-06-01",
+   "year": 2024,
+   "site": "change-6-landing",
+   "region": "",
+   "type": "sample return from the far side",
+   "crew": [],
+   "payloads": [],
+   "status": "landed",
+   "phase": null,
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "blue-ghost-m1",
+   "name": "Blue Ghost Mission 1",
+   "programme": "CLPS",
+   "who": [
+    "firefly",
+    "nasa"
+   ],
+   "lander": "blue-ghost",
+   "lander_name": "Blue Ghost",
+   "launch_vehicle": "Falcon 9",
+   "date": "2025-03-02",
+   "year": 2025,
+   "site": "mare-crisium",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "10 NASA instruments, among them LEXI, LISTER, LuGRE, NGLR and SCALPSS"
+   ],
+   "status": "landed",
+   "phase": null,
+   "sources": [
+    "wiki-blue-ghost-m1",
+    "wiki-clps"
+   ],
+   "note": "Worked for two weeks, to 16 March 2025."
+  },
+  {
+   "id": "im-2",
+   "name": "IM-2 Athena",
+   "programme": "CLPS",
+   "who": [
+    "intuitive-machines",
+    "nasa"
+   ],
+   "lander": "nova-c",
+   "lander_name": "Nova-C Athena",
+   "launch_vehicle": "Falcon 9",
+   "date": "2025-03-06",
+   "year": 2025,
+   "site": "im-2-landing",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "PRIME-1 drill",
+    "MAPP rover",
+    "Micro-Nova hopper",
+    "Nokia 4G network"
+   ],
+   "status": "failed",
+   "phase": null,
+   "sources": [
+    "wiki-im-2",
+    "wiki-clps"
+   ],
+   "note": "Reached the surface but fell on its side and ended the next day."
+  },
+  {
+   "id": "hakuto-r-m2",
+   "name": "Hakuto-R Mission 2 Resilience",
+   "programme": "ispace",
+   "who": [
+    "ispace"
+   ],
+   "lander": null,
+   "lander_name": "Resilience",
+   "launch_vehicle": "Falcon 9",
+   "date": "2025-06-05",
+   "year": 2025,
+   "site": "mare-frigoris",
+   "region": "",
+   "type": "lander and rover",
+   "crew": [],
+   "payloads": [
+    "Tenacious rover"
+   ],
+   "status": "failed",
+   "phase": null,
+   "sources": [
+    "wiki-hakuto-r-m2"
+   ],
+   "note": "Crashed on landing."
+  },
+  {
+   "id": "artemis-ii",
+   "name": "Artemis II",
+   "programme": "Artemis",
+   "who": [
+    "nasa",
+    "csa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "SLS Block 1 with Orion Integrity",
+   "date": "2026-04-01",
+   "year": 2026,
+   "site": null,
+   "region": "Round the Moon without landing",
+   "type": "crewed flight round the Moon",
+   "crew": [
+    "Reid Wiseman (NASA)",
+    "Victor Glover (NASA)",
+    "Christina Koch (NASA)",
+    "Jeremy Hansen (CSA)"
+   ],
+   "payloads": [],
+   "status": "flown",
+   "phase": null,
+   "sources": [
+    "wiki-artemis-program",
+    "wiki-artemis-missions"
+   ],
+   "note": "Launched 1 April 2026, passed the Moon on 6 April at 406 771 km from Earth, splashed down on 11 April. No lunar landing happened in 2026: every robotic landing planned for the year slipped to 2027."
+  },
+  {
+   "id": "cp-12",
+   "name": "CP-12, APEX 1.0",
+   "programme": "CLPS",
+   "who": [
+    "draper",
+    "ispace",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "APEX 1.0",
+   "launch_vehicle": "Falcon 9",
+   "date": "cancelled 2026-07-09",
+   "year": 2026,
+   "site": "schrodinger-basin",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "Farside Seismic Suite",
+    "LITMS",
+    "LuSEE-Lite"
+   ],
+   "status": "cancelled",
+   "phase": null,
+   "sources": [
+    "ispace-cp12-notice",
+    "wiki-clps",
+    "nasa-clps-deliveries"
+   ],
+   "note": "Cancelled. NASA lists the instruments again as CS-11 with no provider or date."
+  },
+  {
+   "id": "moon-base-1",
+   "name": "Moon Base I: Blue Moon Mark 1 Endurance",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "blue-origin",
+    "nasa"
+   ],
+   "lander": "blue-moon-mk1",
+   "lander_name": "Blue Moon Mark 1 Endurance",
+   "launch_vehicle": "New Glenn",
+   "date": "2027",
+   "year": 2027,
+   "site": "shackleton-connecting-ridge",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "SCALPSS cameras",
+    "Laser Retroreflector Array"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-update-rovers-landers",
+    "nasa-event-blue-moon-mk1",
+    "wiki-blue-moon-pathfinder-1",
+    "wiki-new-glenn-explosion",
+    "azmth-blue-moon-mk1"
+   ],
+   "note": "NASA's first Moon Base mission. Was due in autumn 2026; a New Glenn exploded on its pad on 28 May 2026, and NASA now says 2027 (other sources: first quarter). Aims to land within 100 m of its target on the Connecting Ridge. NASA gives no coordinates: the pin is the base pin."
+  },
+  {
+   "id": "moon-base-2",
+   "name": "Moon Base II: Griffin Mission One",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "voyager",
+    "nasa"
+   ],
+   "lander": "griffin",
+   "lander_name": "Griffin",
+   "launch_vehicle": "Falcon Heavy",
+   "date": "2027",
+   "year": 2027,
+   "site": "mons-mouton",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "Astrolab FLIP rover with five NASA instruments",
+    "CubeRover",
+    "LandCam-X",
+    "LDES",
+    "two retroreflectors"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-update-rovers-landers",
+    "nasa-cargo-landers-tech-demos",
+    "nasa-event-griffin",
+    "nasa-moonbase-phases",
+    "wiki-griffin-1"
+   ],
+   "note": "Early 2027. Sources disagree on the site: NASA's flight page says Nobile crater, NASA's phase page says Mons Mouton, Wikipedia says the Nobile region near Mons Mouton. No point is published; the pin is the mountain."
+  },
+  {
+   "id": "moon-base-3",
+   "name": "Moon Base III: IM-3 Trinity",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "intuitive-machines",
+    "nasa"
+   ],
+   "lander": "nova-c",
+   "lander_name": "Nova-C Trinity",
+   "launch_vehicle": "Falcon 9",
+   "date": "2027",
+   "year": 2027,
+   "site": "reiner-gamma",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "Lunar Vertex with its rover",
+    "CADRE rovers (Wikipedia only)",
+    "ESA MPAc",
+    "KASI LUSEM",
+    "Altus-1 relay satellite"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-update-rovers-landers",
+    "wiki-im-3",
+    "ntrs-lunar-vertex-site",
+    "nasa-moonbase-phases"
+   ],
+   "note": "First quarter of 2027. Counted as a Moon Base mission although Reiner Gamma is far from the south pole."
+  },
+  {
+   "id": "blue-ghost-m2",
+   "name": "Blue Ghost Mission 2",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "firefly",
+    "nasa",
+    "esa",
+    "mbrsc"
+   ],
+   "lander": "blue-ghost",
+   "lander_name": "Blue Ghost with the Elytra orbiter",
+   "launch_vehicle": "Falcon 9",
+   "date": "2027",
+   "year": 2027,
+   "site": "nassau-crater",
+   "region": "",
+   "type": "cargo lander on the far side",
+   "crew": [],
+   "payloads": [
+    "LuSEE-Night radio telescope",
+    "User Terminal",
+    "ESA Lunar Pathfinder relay satellite",
+    "Rashid 2 rover (UAE)"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "wiki-blue-ghost-m2",
+    "firefly-blue-ghost-m2",
+    "nasa-moonbase-phases",
+    "wiki-emirates-lunar"
+   ],
+   "note": "Later in 2027."
+  },
+  {
+   "id": "artemis-iii",
+   "name": "Artemis III",
+   "programme": "Artemis",
+   "who": [
+    "nasa",
+    "esa",
+    "spacex",
+    "blue-origin"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "SLS Block 1 with Orion",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "Earth orbit, about 430 km; does not go to the Moon",
+   "type": "crewed docking test in Earth orbit",
+   "crew": [
+    "Randy Bresnik (NASA, commander)",
+    "Luca Parmitano (ESA, pilot)",
+    "Frank Rubio (NASA)",
+    "Andre Douglas (NASA)"
+   ],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "nasa-artemis-iii",
+    "wiki-artemis-iii",
+    "wiki-artemis-missions",
+    "nasa-artemis-iii-prep"
+   ],
+   "note": "Changed on 27 February 2026 from a landing to a test of docking with both crew landers' test vehicles. Sources give mid-2027 to late 2027. The rocket rolls out on 28 December 2026."
+  },
+  {
+   "id": "change-7",
+   "name": "Chang'e-7",
+   "programme": "Chang'e / ILRS",
+   "who": [
+    "cnsa"
+   ],
+   "lander": "change-7",
+   "lander_name": "Chang'e-7",
+   "launch_vehicle": "Long March 5",
+   "date": "2027",
+   "year": 2027,
+   "site": "change-7-site",
+   "region": "",
+   "type": "orbiter, lander, rover and hopper",
+   "crew": [],
+   "payloads": [
+    "instruments from Russia, Italy, Egypt, Bahrain and Thailand",
+    "a hopping probe to look for ice in shadow"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-change-7",
+    "sciam-change-7",
+    "starlust-isaacman"
+   ],
+   "note": "Was to launch on 24 August 2026 and was called off the day before; no new date. The site is provisional: about 40 km from the Connecting Ridge, on the other side of Shackleton."
+  },
+  {
+   "id": "blue-moon-viper",
+   "name": "Blue Moon Pathfinder Mission 2 with VIPER",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "blue-origin",
+    "nasa"
+   ],
+   "lander": "blue-moon-mk1",
+   "lander_name": "Blue Moon Mark 1",
+   "launch_vehicle": "New Glenn",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "cargo lander with rover",
+   "crew": [],
+   "payloads": [
+    "VIPER ice-prospecting rover, 450 kg, with a 1 m drill"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "wiki-blue-moon-pathfinder-2",
+    "nasa-moonbase-phases"
+   ],
+   "note": "Late 2027, and only after the first Mark 1 has flown."
+  },
+  {
+   "id": "im-4",
+   "name": "IM-4",
+   "programme": "CLPS",
+   "who": [
+    "intuitive-machines",
+    "nasa",
+    "esa",
+    "jaxa"
+   ],
+   "lander": "nova-c",
+   "lander_name": "Nova-C",
+   "launch_vehicle": "Falcon 9",
+   "date": "2027",
+   "year": 2027,
+   "site": "mons-mouton",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "ESA PROSPECT drill and laboratory",
+    "JAXA RISE",
+    "LUNA",
+    "two relay satellites"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-im-4",
+    "planetary-clps",
+    "wiki-clps"
+   ],
+   "note": "2027; the Planetary Society says 2028. Mons Mouton plateau, no point published. Not on NASA's list of Phase 1 missions."
+  },
+  {
+   "id": "starship-hls-demo",
+   "name": "Starship HLS landing without crew",
+   "programme": "Artemis",
+   "who": [
+    "spacex",
+    "nasa"
+   ],
+   "lander": "starship-hls",
+   "lander_name": "Starship HLS",
+   "launch_vehicle": "Starship",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "No site published",
+   "type": "crew lander test",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "nasa-readiness-oct-2026",
+    "wiki-starship-hls"
+   ],
+   "note": "Late 2027 on NASA's October 2026 schedule. Moving propellant from ship to ship in orbit comes first, in early 2027."
+  },
+  {
+   "id": "blue-moon-mk2-demo",
+   "name": "Blue Moon Mark 2 landing without crew",
+   "programme": "Artemis",
+   "who": [
+    "blue-origin",
+    "nasa"
+   ],
+   "lander": "blue-moon-mk2",
+   "lander_name": "Blue Moon Mark 2",
+   "launch_vehicle": "New Glenn",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "No site published",
+   "type": "crew lander test",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-blue-moon"
+   ],
+   "note": "2027 according to Wikipedia; NASA gives no date."
+  },
+  {
+   "id": "ayap-1",
+   "name": "AYAP-1",
+   "programme": "Turkish lunar programme",
+   "who": [
+    "tua"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "Falcon 9",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "No site published",
+   "type": "orbiter that ends in a hard landing",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-ayap-1",
+    "aa-ayap"
+   ],
+   "note": ""
+  },
+  {
+   "id": "zeusx",
+   "name": "ZeusX with the LIBER rover",
+   "programme": "Qosmosys",
+   "who": [
+    "qosmosys"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2027",
+   "year": 2027,
+   "site": null,
+   "region": "No site published",
+   "type": "lander and rover",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": "Fourth quarter of 2027; named only in Wikipedia's list."
+  },
+  {
+   "id": "artemis-iv",
+   "name": "Artemis IV",
+   "programme": "Artemis / Moon Base",
+   "who": [
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "SLS with Orion",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole; site not chosen (the nine candidate regions are the nearest thing to a list)",
+   "type": "first crewed landing",
+   "crew": [
+    "Four, not named; two go down to the surface"
+   ],
+   "payloads": [],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-artemis-iv",
+    "wiki-artemis-iv",
+    "wiki-artemis-missions",
+    "nasa-moonbase-phases",
+    "lpsc-2026-1901",
+    "nasa-kick-stage"
+   ],
+   "note": "Early 2028, about a week on the surface. The lander, Starship HLS or Blue Moon Mark 2, is chosen after Artemis III. The first crewed mission of the Moon Base."
+  },
+  {
+   "id": "ltv-delivery",
+   "name": "Delivery of the two Lunar Terrain Vehicles",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "blue-origin",
+    "astrolab",
+    "lunar-outpost",
+    "nasa"
+   ],
+   "lander": "blue-moon-mk1",
+   "lander_name": "Blue Moon Mark 1",
+   "launch_vehicle": "New Glenn",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "cargo lander with crew rovers",
+   "crew": [],
+   "payloads": [
+    "Astrolab CLV-1",
+    "Lunar Outpost Pegasus"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-update-rovers-landers",
+    "nasa-moonbase-phases",
+    "spaceflightnow-ltv",
+    "wiki-ltv"
+   ],
+   "note": "NASA chose the two vehicles on 26 May 2026. NASA's phase page says 2028; the makers aim to be there before the first crew."
+  },
+  {
+   "id": "moonfall",
+   "name": "MoonFall",
+   "programme": "Moon Base",
+   "who": [
+    "jpl",
+    "firefly",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "Firefly Elytra Dark carrier",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "four hopping drones",
+   "crew": [],
+   "payloads": [
+    "Four drones of about 250 kg, six engines each, hopping up to 50 km in all"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-update-rovers-landers",
+    "jpl-moonfall",
+    "nasa-moonbase-phases"
+   ],
+   "note": "The drones survey the places where crews will land."
+  },
+  {
+   "id": "chandrayaan-4",
+   "name": "Chandrayaan-4",
+   "programme": "Chandrayaan",
+   "who": [
+    "isro"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "Two LVM3",
+   "date": "2028",
+   "year": 2028,
+   "site": "chandrayaan-4-mm4",
+   "region": "",
+   "type": "sample return",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-chandrayaan-4",
+    "wiki-moon-missions"
+   ],
+   "note": "2028; Wikipedia's list says 2027 to 2028."
+  },
+  {
+   "id": "lupex",
+   "name": "LUPEX / Chandrayaan-5",
+   "programme": "JAXA and ISRO",
+   "who": [
+    "jaxa",
+    "isro"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "H3",
+   "date": "2028",
+   "year": 2028,
+   "site": "connecting-ridge-lupex",
+   "region": "",
+   "type": "lander and 350 kg rover",
+   "crew": [],
+   "payloads": [
+    "instruments from NASA and ESA"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-lupex"
+   ],
+   "note": "2028 to 2029. The site is tentative."
+  },
+  {
+   "id": "blue-ghost-m3",
+   "name": "Blue Ghost Mission 3",
+   "programme": "CLPS",
+   "who": [
+    "firefly",
+    "nasa"
+   ],
+   "lander": "blue-ghost",
+   "lander_name": "Blue Ghost",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": "gruithuisen-gamma",
+   "region": "",
+   "type": "cargo lander and rover",
+   "crew": [],
+   "payloads": [
+    "Lunar-VISE on the lander and a rover"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "usgs-lunar-vise-site",
+    "wiki-blue-ghost",
+    "wiki-clps"
+   ],
+   "note": "Not on NASA's list of Phase 1 missions."
+  },
+  {
+   "id": "artemis-v",
+   "name": "Artemis V",
+   "programme": "Artemis / Moon Base",
+   "who": [
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "SLS with Orion",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole; site not chosen",
+   "type": "second crewed landing",
+   "crew": [
+    "Not named"
+   ],
+   "payloads": [],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "wiki-artemis-v",
+    "wiki-artemis-missions",
+    "nasa-release-initiatives"
+   ],
+   "note": "Late 2028. Lander not chosen."
+  },
+  {
+   "id": "peregrine-2",
+   "name": "Peregrine-2",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "voyager",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "Peregrine",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": "gruithuisen-gamma",
+   "region": "",
+   "type": "science lander",
+   "crew": [],
+   "payloads": [
+    "SCALPSS cameras",
+    "retroreflector",
+    "LETS radiation monitor"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-more-science",
+    "astrobotic-two-contracts",
+    "wiki-clps"
+   ],
+   "note": "Late 2028, near the Gruithuisen Domes. No point is published: the pin is that of Blue Ghost Mission 3."
+  },
+  {
+   "id": "peregrine-3",
+   "name": "Peregrine-3",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "voyager",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "Peregrine",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": "gruithuisen-gamma",
+   "region": "",
+   "type": "science lander",
+   "crew": [],
+   "payloads": [
+    "SCALPSS cameras",
+    "retroreflector",
+    "LETS radiation monitor"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-more-science",
+    "astrobotic-two-contracts",
+    "wiki-clps"
+   ],
+   "note": "Late 2028, near the Gruithuisen Domes. No point is published: the pin is that of Blue Ghost Mission 3."
+  },
+  {
+   "id": "im-6",
+   "name": "IM-6",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "intuitive-machines",
+    "nasa"
+   ],
+   "lander": "nova-c",
+   "lander_name": "Nova-C",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "No site published",
+   "type": "science lander",
+   "crew": [],
+   "payloads": [
+    "SCALPSS cameras",
+    "retroreflector",
+    "LETS radiation monitor"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-more-science",
+    "wiki-clps"
+   ],
+   "note": "By the end of 2028."
+  },
+  {
+   "id": "blue-ghost-m5",
+   "name": "Blue Ghost science lander of 2028",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "firefly",
+    "nasa"
+   ],
+   "lander": "blue-ghost",
+   "lander_name": "Blue Ghost",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Near side, in a place like Mission 1's; no site published",
+   "type": "science lander",
+   "crew": [],
+   "payloads": [
+    "SCALPSS cameras",
+    "retroreflector",
+    "LETS radiation monitor"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-more-science",
+    "wiki-blue-ghost"
+   ],
+   "note": "Late 2028. Wikipedia calls it Mission 5; Firefly's own numbering differs."
+  },
+  {
+   "id": "promise",
+   "name": "PROMISE rover",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "blue-origin",
+    "jpl",
+    "nasa"
+   ],
+   "lander": "blue-moon-mk1",
+   "lander_name": "Blue Moon Mark 1",
+   "launch_vehicle": "New Glenn",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole, into permanently shadowed ground; no site published",
+   "type": "cargo lander with rover",
+   "crew": [],
+   "payloads": [
+    "PROMISE: a six-wheeled rover with radioisotope power, to work for 18 months"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-expand-development",
+    "nasa-moonbase-phases"
+   ],
+   "note": "Late 2028."
+  },
+  {
+   "id": "luna-26",
+   "name": "Luna-26",
+   "programme": "Luna",
+   "who": [
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar orbit",
+   "type": "orbiter",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-luna-27",
+    "meduza-luna"
+   ],
+   "note": "Late 2028, likely 2029. Scouts the landing places of Luna-27."
+  },
+  {
+   "id": "ispace-m3",
+   "name": "ispace Mission 3",
+   "programme": "ispace",
+   "who": [
+    "ispace"
+   ],
+   "lander": null,
+   "lander_name": "ULTRA",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "No site published",
+   "type": "lander",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "ispace-mission-3"
+   ],
+   "note": "First flight of the ULTRA lander."
+  },
+  {
+   "id": "rashid-3",
+   "name": "Rashid 3",
+   "programme": "Emirates Lunar Mission",
+   "who": [
+    "mbrsc"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "Lunar south pole region; lander not named",
+   "type": "rover",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-emirates-lunar"
+   ],
+   "note": "2028 or 2029."
+  },
+  {
+   "id": "ayap-2",
+   "name": "AYAP-2",
+   "programme": "Turkish lunar programme",
+   "who": [
+    "tua"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2028",
+   "year": 2028,
+   "site": null,
+   "region": "No site published",
+   "type": "lander and rover",
+   "crew": [],
+   "payloads": [],
+   "status": "proposed",
+   "phase": null,
+   "sources": [
+    "wiki-moon-missions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "artemis-vi-on",
+   "name": "Artemis VI and later",
+   "programme": "Artemis / Moon Base",
+   "who": [
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": null,
+   "region": "Lunar south pole; no mission has a date, crew or site",
+   "type": "crewed landings about every six months",
+   "crew": [
+    "Japan, Italy, Canada and ESA have been promised seats; none is assigned"
+   ],
+   "payloads": [],
+   "status": "proposed",
+   "phase": 2,
+   "sources": [
+    "nasa-release-initiatives",
+    "wiki-artemis-missions",
+    "nasa-moonbase-phases"
+   ],
+   "note": "NASA has stated only the pace: at least one landing a year from 2028, aiming for two. Stays grow from weeks for two people (Phase 2) to four people all year round (Phase 3)."
+  },
+  {
+   "id": "blue-ghost-m4",
+   "name": "Blue Ghost Mission 4 with IPEx",
+   "programme": "Moon Base / CLPS",
+   "who": [
+    "firefly",
+    "nasa"
+   ],
+   "lander": "blue-ghost",
+   "lander_name": "Blue Ghost",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": "haworth-rim-ipex",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "IPEx excavator",
+    "MoonRanger rover",
+    "three instruments"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-moonbase-phases",
+    "wiki-clps",
+    "wiki-blue-ghost"
+   ],
+   "note": "The Canadian rover that was to fly here lost its funding in March 2026."
+  },
+  {
+   "id": "lid-1",
+   "name": "LID-1 night-survival demonstration",
+   "programme": "Moon Base",
+   "who": [
+    "voyager",
+    "northrop-grumman",
+    "nasa"
+   ],
+   "lander": "griffin",
+   "lander_name": "Voyager lander",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "Northrop Grumman demonstration of living through the lunar night, built from Gateway hardware"
+   ],
+   "status": "planned",
+   "phase": 1,
+   "sources": [
+    "nasa-cargo-landers-tech-demos",
+    "satellitetoday-lid1"
+   ],
+   "note": "By 2029. Awarded on 21 December 2026."
+  },
+  {
+   "id": "change-8",
+   "name": "Chang'e-8",
+   "programme": "Chang'e / ILRS",
+   "who": [
+    "cnsa",
+    "suparco"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": "mons-mouton",
+   "region": "",
+   "type": "lander, rover and robot; tests building with lunar soil",
+   "crew": [],
+   "payloads": [
+    "Pakistan's Jinnah-1 rover, 35 kg",
+    "payloads from Türkiye and others"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-change-8",
+    "wiki-mons-mouton"
+   ],
+   "note": "About 2029; some sources say 2028. A plateau near Mons Mouton; no point published."
+  },
+  {
+   "id": "luna-27a",
+   "name": "Luna-27A",
+   "programme": "Luna",
+   "who": [
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": null,
+   "region": "South polar region; no site published",
+   "type": "lander",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-luna-27",
+    "meduza-luna"
+   ],
+   "note": ""
+  },
+  {
+   "id": "ispace-m4",
+   "name": "ispace Mission 4",
+   "programme": "ispace",
+   "who": [
+    "ispace",
+    "esa"
+   ],
+   "lander": null,
+   "lander_name": "ULTRA",
+   "launch_vehicle": "",
+   "date": "2029",
+   "year": 2029,
+   "site": null,
+   "region": "Lunar polar region; no site published",
+   "type": "lander",
+   "crew": [],
+   "payloads": [
+    "ESA MAGPIE"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "ispace-mission-4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "im-5",
+   "name": "IM-5",
+   "programme": "CLPS",
+   "who": [
+    "intuitive-machines",
+    "nasa",
+    "asa"
+   ],
+   "lander": "nova-d",
+   "lander_name": "Nova-D",
+   "launch_vehicle": "",
+   "date": "2030",
+   "year": 2030,
+   "site": "mons-malapert",
+   "region": "",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [
+    "Roo-ver, Australia's 20 kg rover",
+    "Honeybee rover",
+    "NIRVSS",
+    "MSolo",
+    "LVRaD",
+    "SCALPSS"
+   ],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "nasa-im5-award",
+    "space-gov-au-roo-ver",
+    "usgs-mons-malapert"
+   ],
+   "note": "Awarded on 24 March 2026. Not on NASA's list of Phase 1 missions."
+  },
+  {
+   "id": "lunar-reactor-1",
+   "name": "Lunar Reactor-1",
+   "programme": "Moon Base",
+   "who": [
+    "nasa",
+    "doe"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2030",
+   "year": 2030,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "fission power plant",
+   "crew": [],
+   "payloads": [
+    "20 kW reactor to work for at least five years"
+   ],
+   "status": "planned",
+   "phase": 2,
+   "sources": [
+    "nasa-ignition-slides",
+    "nasa-moonbase-phases",
+    "nasa-architecture-update-2026"
+   ],
+   "note": "To be ready for launch by 2030. No builder chosen at the end of 2026."
+  },
+  {
+   "id": "china-crewed",
+   "name": "China's first crewed landing",
+   "programme": "China Manned Space",
+   "who": [
+    "cmsa"
+   ],
+   "lander": "lanyue",
+   "lander_name": "Lanyue",
+   "launch_vehicle": "Two Long March 10",
+   "date": "2030",
+   "year": 2030,
+   "site": "rimae-bode",
+   "region": "",
+   "type": "crewed landing",
+   "crew": [
+    "Two to the surface"
+   ],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "cgtn-crewed-2030",
+    "natureasia-rimae-bode",
+    "wiki-mengzhou-1"
+   ],
+   "note": "By 2030, with the Mengzhou spacecraft and the Lanyue lander. No official site: Rimae Bode was proposed in a March 2026 paper."
+  },
+  {
+   "id": "argonaut-1",
+   "name": "Argonaut 1",
+   "programme": "ESA",
+   "who": [
+    "esa"
+   ],
+   "lander": "argonaut",
+   "lander_name": "Argonaut",
+   "launch_vehicle": "Ariane 64",
+   "date": "2030",
+   "year": 2030,
+   "site": null,
+   "region": "South polar region; no site published",
+   "type": "cargo lander",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "esa-argonaut"
+   ],
+   "note": "By the end of 2030. No part in NASA's Moon Base is agreed."
+  },
+  {
+   "id": "luna-27b",
+   "name": "Luna-27B",
+   "programme": "Luna",
+   "who": [
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2030",
+   "year": 2030,
+   "site": null,
+   "region": "North polar region; no site published",
+   "type": "lander",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-luna-27",
+    "meduza-luna"
+   ],
+   "note": ""
+  },
+  {
+   "id": "pressurized-rover",
+   "name": "Pressurised rover",
+   "programme": "Moon Base",
+   "who": [
+    "jaxa",
+    "toyota",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2031",
+   "year": 2031,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "crew rover delivered by a cargo lander",
+   "crew": [],
+   "payloads": [
+    "A rover in which two people live and drive for up to 28 days; about 15 t"
+   ],
+   "status": "planned",
+   "phase": 2,
+   "sources": [
+    "nasa-moonbase-phases",
+    "collectspace-japan",
+    "nasa-ignition-slides"
+   ],
+   "note": "NASA places it in Phase 2 (2029 to 2032); JAXA aims at 2031. In return Japan gets two astronaut landings."
+  },
+  {
+   "id": "ilrs",
+   "name": "International Lunar Research Station, basic station",
+   "programme": "ILRS",
+   "who": [
+    "cnsa",
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2031-2035",
+   "year": 2031,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "base built by five missions",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wiki-ilrs",
+    "azmth-ilrs"
+   ],
+   "note": "Five build missions from 2031 to 2035; a larger station by 2045 or 2050. Thirteen countries: China, Russia, Venezuela, South Africa, Azerbaijan, Pakistan, Belarus, Egypt, Thailand, Nicaragua, Serbia, Kazakhstan, Senegal."
+  },
+  {
+   "id": "korea-lander",
+   "name": "Korean lunar lander",
+   "programme": "Korean lunar programme",
+   "who": [
+    "kasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2032",
+   "year": 2032,
+   "site": null,
+   "region": "Site not chosen: 29 candidates, among them Lacus Mortis and Clavius",
+   "type": "lander and rover",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "koreatimes-sites"
+   ],
+   "note": "A demonstrator in the first half of 2032, the main lander in the second."
+  },
+  {
+   "id": "habitat-mph",
+   "name": "Multi-Purpose Habitation module",
+   "programme": "Moon Base",
+   "who": [
+    "asi",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2033",
+   "year": 2033,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "habitat delivered by a cargo lander",
+   "crew": [],
+   "payloads": [
+    "A home for stays of up to 30 days"
+   ],
+   "status": "planned",
+   "phase": 3,
+   "sources": [
+    "nasa-asi-habitat",
+    "europeanspaceflight-mph",
+    "nasa-moonbase-phases"
+   ],
+   "note": "Agreement of 8 December 2026; NASA gives no date, 2033 is the Italian target. Italy gets two astronaut flights."
+  },
+  {
+   "id": "lunar-utility-vehicle",
+   "name": "Lunar Utility Vehicle",
+   "programme": "Moon Base",
+   "who": [
+    "csa",
+    "nasa"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2033",
+   "year": 2033,
+   "site": null,
+   "region": "Lunar south pole; no site published",
+   "type": "cargo rover",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": 3,
+   "sources": [
+    "csa-utility-rover",
+    "spaceq-canada",
+    "nasa-ignition-slides"
+   ],
+   "note": "No earlier than 2033."
+  },
+  {
+   "id": "russia-reactor",
+   "name": "Russian lunar power station",
+   "programme": "ILRS",
+   "who": [
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2033-2035",
+   "year": 2033,
+   "site": null,
+   "region": "No site published",
+   "type": "reactor for the ILRS",
+   "crew": [],
+   "payloads": [],
+   "status": "planned",
+   "phase": null,
+   "sources": [
+    "wnn-russia-reactor"
+   ],
+   "note": "Missions from 2033 to 2035, ready by 2036."
+  },
+  {
+   "id": "luna-28",
+   "name": "Luna-28",
+   "programme": "Luna",
+   "who": [
+    "roscosmos"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "2034",
+   "year": 2034,
+   "site": null,
+   "region": "No site published",
+   "type": "sample return",
+   "crew": [],
+   "payloads": [],
+   "status": "proposed",
+   "phase": null,
+   "sources": [
+    "wiki-luna-27",
+    "meduza-luna"
+   ],
+   "note": "2034 according to Wikipedia, 2036 according to Meduza."
+  },
+  {
+   "id": "beresheet-2",
+   "name": "Beresheet 2",
+   "programme": "SpaceIL",
+   "who": [
+    "spaceil"
+   ],
+   "lander": null,
+   "lander_name": "",
+   "launch_vehicle": "",
+   "date": "no date",
+   "year": null,
+   "site": null,
+   "region": "No site published",
+   "type": "orbiter and two landers",
+   "crew": [],
+   "payloads": [],
+   "status": "cancelled",
+   "phase": null,
+   "sources": [
+    "ynet-beresheet-2"
+   ],
+   "note": "Suspended in April 2025 for lack of money. Listed so that it is not looked for."
+  }
+ ]
+}

@@ -1,3 +1,248 @@
 {
-  "nasa": {"name": "NASA", "country": "United States", "kind": "agency", "color": [0.11, 0.38, 0.86]}
+ "groups": {
+  "usa": {
+   "name": "United States",
+   "color": [
+    0.16,
+    0.45,
+    0.95
+   ]
+  },
+  "china": {
+   "name": "China and ILRS partners",
+   "color": [
+    0.9,
+    0.16,
+    0.14
+   ]
+  },
+  "india": {
+   "name": "India",
+   "color": [
+    1.0,
+    0.55,
+    0.1
+   ]
+  },
+  "japan": {
+   "name": "Japan",
+   "color": [
+    0.95,
+    0.4,
+    0.7
+   ]
+  },
+  "europe": {
+   "name": "Europe",
+   "color": [
+    0.2,
+    0.75,
+    0.55
+   ]
+  },
+  "russia": {
+   "name": "Russia",
+   "color": [
+    0.6,
+    0.35,
+    0.85
+   ]
+  },
+  "other": {
+   "name": "Other countries",
+   "color": [
+    0.95,
+    0.85,
+    0.25
+   ]
+  }
+ },
+ "agencies": {
+  "nasa": {
+   "name": "NASA",
+   "country": "United States",
+   "kind": "agency",
+   "group": "usa"
+  },
+  "jpl": {
+   "name": "NASA Jet Propulsion Laboratory",
+   "country": "United States",
+   "kind": "agency",
+   "group": "usa"
+  },
+  "doe": {
+   "name": "US Department of Energy",
+   "country": "United States",
+   "kind": "agency",
+   "group": "usa"
+  },
+  "blue-origin": {
+   "name": "Blue Origin",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "spacex": {
+   "name": "SpaceX",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "voyager": {
+   "name": "Voyager Technologies (Astrobotic)",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "intuitive-machines": {
+   "name": "Intuitive Machines",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "firefly": {
+   "name": "Firefly Aerospace",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "astrolab": {
+   "name": "Astrolab",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "lunar-outpost": {
+   "name": "Lunar Outpost",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "axiom": {
+   "name": "Axiom Space",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "northrop-grumman": {
+   "name": "Northrop Grumman",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "draper": {
+   "name": "Draper",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "advanced-space": {
+   "name": "Advanced Space",
+   "country": "United States",
+   "kind": "company",
+   "group": "usa"
+  },
+  "cnsa": {
+   "name": "China National Space Administration",
+   "country": "China",
+   "kind": "agency",
+   "group": "china"
+  },
+  "cmsa": {
+   "name": "China Manned Space Agency",
+   "country": "China",
+   "kind": "agency",
+   "group": "china"
+  },
+  "suparco": {
+   "name": "SUPARCO",
+   "country": "Pakistan",
+   "kind": "agency",
+   "group": "china"
+  },
+  "isro": {
+   "name": "ISRO",
+   "country": "India",
+   "kind": "agency",
+   "group": "india"
+  },
+  "jaxa": {
+   "name": "JAXA",
+   "country": "Japan",
+   "kind": "agency",
+   "group": "japan"
+  },
+  "toyota": {
+   "name": "Toyota",
+   "country": "Japan",
+   "kind": "company",
+   "group": "japan"
+  },
+  "ispace": {
+   "name": "ispace",
+   "country": "Japan",
+   "kind": "company",
+   "group": "japan"
+  },
+  "esa": {
+   "name": "European Space Agency",
+   "country": "Europe",
+   "kind": "agency",
+   "group": "europe"
+  },
+  "asi": {
+   "name": "Italian Space Agency",
+   "country": "Italy",
+   "kind": "agency",
+   "group": "europe"
+  },
+  "roscosmos": {
+   "name": "Roscosmos",
+   "country": "Russia",
+   "kind": "agency",
+   "group": "russia"
+  },
+  "csa": {
+   "name": "Canadian Space Agency",
+   "country": "Canada",
+   "kind": "agency",
+   "group": "other"
+  },
+  "mbrsc": {
+   "name": "Mohammed Bin Rashid Space Centre",
+   "country": "United Arab Emirates",
+   "kind": "agency",
+   "group": "other"
+  },
+  "kasa": {
+   "name": "Korea AeroSpace Administration",
+   "country": "South Korea",
+   "kind": "agency",
+   "group": "other"
+  },
+  "asa": {
+   "name": "Australian Space Agency",
+   "country": "Australia",
+   "kind": "agency",
+   "group": "other"
+  },
+  "tua": {
+   "name": "Turkish Space Agency",
+   "country": "Türkiye",
+   "kind": "agency",
+   "group": "other"
+  },
+  "spaceil": {
+   "name": "SpaceIL",
+   "country": "Israel",
+   "kind": "company",
+   "group": "other"
+  },
+  "qosmosys": {
+   "name": "Qosmosys",
+   "country": "Singapore",
+   "kind": "company",
+   "group": "other"
+  }
+ }
 }

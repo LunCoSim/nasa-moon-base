@@ -1,0 +1,487 @@
+{
+ "plan": {
+  "name": "Moon Base",
+  "announced": "2026-03-24",
+  "by": "NASA, at its Ignition event",
+  "totals": {
+   "launches": 81,
+   "landings": 73,
+   "payload_to_surface_t": 214,
+   "sources": [
+    "nasa-ignition-slides",
+    "nasa-users-guide"
+   ],
+   "note": "25 + 27 + 29 launches and 21 + 24 + 28 landings. The '79 launches' of some press reports is an adding mistake."
+  },
+  "cost": [
+   {
+    "value": "about $20 billion over 7 years, about $10 billion a phase",
+    "who": "Administrator Isaacman, speaking on 24 March 2026",
+    "sources": [
+     "cbs-moon-base",
+     "spaceflightnow-moon-base"
+    ],
+    "note": "In no NASA document."
+   },
+   {
+    "value": "$30 billion over 11 years",
+    "who": "Tech Times and Astronomy magazine",
+    "sources": [
+     "techtimes-moon-base",
+     "astronomy-moon-base"
+    ],
+    "note": "NASA gave no total at its 26 May briefing."
+   }
+  ],
+  "site": {
+   "text": "Near the lunar south pole. NASA has chosen no site and publishes no coordinates: it studies several areas, says the base will not occupy a single site, and plans power at three or more sites in Phase 2. The only places it has named are the Shackleton Connecting Ridge (first Moon Base mission), Mons Mouton (Griffin) and Haworth crater (IPEx).",
+   "sources": [
+    "nasa-moonbase-faq",
+    "nasa-moonbase-environment",
+    "nasa-moonbase-phases",
+    "nasa-architecture-update-2026"
+   ],
+   "pin": "shackleton-connecting-ridge",
+   "why": [
+    "Ice in ground that never sees the Sun; Shackleton is called a leading target",
+    "Ridges in sunlight most of the time, for solar power",
+    "Very old terrain of the South Pole-Aitken basin",
+    "Sight of Earth for communications"
+   ]
+  },
+  "pace": {
+   "text": "Crewed landings at least once a year from 2028, aiming for every six months.",
+   "sources": [
+    "nasa-release-initiatives"
+   ]
+  },
+  "gateway": {
+   "text": "The Gateway station was paused 'in its current form' on 24 March 2026, not formally cancelled. Its power and propulsion module goes to other missions; power and avionics of its HALO module go into Northrop Grumman's surface demonstrations; its communications hardware goes to the Moon Base.",
+   "sources": [
+    "nasa-release-initiatives",
+    "nasa-ignition-slides",
+    "flightglobal-gateway"
+   ]
+  },
+  "partners": [
+   {
+    "who": "asi",
+    "role": "Multi-Purpose Habitation module, Phase 3; two Italian astronaut flights",
+    "sources": [
+     "nasa-asi-habitat"
+    ]
+   },
+   {
+    "who": "jaxa",
+    "role": "Pressurised rover, Phase 2; two Japanese astronaut landings under the 2024 agreement",
+    "sources": [
+     "nasa-moonbase-phases",
+     "collectspace-japan"
+    ]
+   },
+   {
+    "who": "csa",
+    "role": "Lunar Utility Vehicle, Phase 3; one more flight to the Moon owed for Canadarm3",
+    "sources": [
+     "csa-utility-rover",
+     "csa-artemis"
+    ]
+   },
+   {
+    "who": "esa",
+    "role": "No Moon Base element agreed; three Gateway seats to be renegotiated; instruments on IM-3 and Griffin",
+    "sources": [
+     "flightglobal-gateway",
+     "phys-esa-seats"
+    ]
+   },
+   {
+    "who": "mbrsc",
+    "role": "Rashid rover on the Phase 1 mobility slide",
+    "sources": [
+     "nasa-ignition-slides"
+    ]
+   }
+  ]
+ },
+ "phases": [
+  {
+   "id": 1,
+   "name": "Gain Reliable Access, Experiment, and Learn",
+   "other_names": [
+    {
+     "name": "Experiment, Learn",
+     "sources": [
+      "nasa-moonbase-factsheet"
+     ]
+    },
+    {
+     "name": "Build, Test, Learn",
+     "sources": [
+      "nasa-release-initiatives"
+     ]
+    }
+   ],
+   "from": 2026,
+   "to": 2029,
+   "dates_note": "Now to 2029 on NASA's web pages and fact sheet; 'now through 2028' on the Ignition slides.",
+   "goal": "Land often and learn: robotic landers of several companies, rovers and drones scout the pole, and the first crews land at the end.",
+   "launches": 25,
+   "landings": 21,
+   "payload_to_surface_kg": 4000,
+   "lander_capability": "Today's commercial landers",
+   "crew": "First crewed Moon Base mission: Artemis IV in 2028, two people on the surface for about a week.",
+   "criteria": [
+    "At least three different companies each land twice",
+    "At least two power systems of more than 1 kW live through more than 120 hours of night"
+   ],
+   "delivers": [
+    {
+     "hardware": "blue-moon-mk1",
+     "count": null,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-event-blue-moon-mk1"
+     ],
+     "note": "Cargo lander of Moon Base I, VIPER, the terrain vehicles and PROMISE"
+    },
+    {
+     "hardware": "griffin",
+     "count": null,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-cargo-landers-tech-demos"
+     ],
+     "note": "Cargo lander of Moon Base II and LID-1"
+    },
+    {
+     "hardware": "nova-c",
+     "count": null,
+     "sources": [
+      "nasa-moonbase-phases"
+     ],
+     "note": "Cargo lander of Moon Base III"
+    },
+    {
+     "hardware": "blue-ghost",
+     "count": null,
+     "sources": [
+      "nasa-moonbase-phases"
+     ],
+     "note": "Cargo lander of Blue Ghost Missions 2 and 4"
+    },
+    {
+     "hardware": "viper",
+     "count": 1,
+     "sources": [
+      "nasa-moonbase-phases"
+     ],
+     "note": "Ice-prospecting rover"
+    },
+    {
+     "hardware": "moonfall-drone",
+     "count": 4,
+     "sources": [
+      "nasa-update-rovers-landers",
+      "jpl-moonfall"
+     ],
+     "note": "Hopping drones"
+    },
+    {
+     "hardware": "promise-rover",
+     "count": 1,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-expand-development"
+     ],
+     "note": "Rover with radioisotope power"
+    },
+    {
+     "hardware": "flip-rover",
+     "count": 1,
+     "sources": [
+      "wiki-griffin-1"
+     ],
+     "note": "On Griffin Mission One"
+    },
+    {
+     "hardware": "ltv-clv1",
+     "count": 1,
+     "sources": [
+      "nasa-update-rovers-landers",
+      "nasa-moonbase-phases"
+     ],
+     "note": "First two Lunar Terrain Vehicles"
+    },
+    {
+     "hardware": "ltv-pegasus",
+     "count": 1,
+     "sources": [
+      "nasa-update-rovers-landers",
+      "nasa-moonbase-phases"
+     ],
+     "note": "First two Lunar Terrain Vehicles"
+    },
+    {
+     "hardware": "starship-hls",
+     "count": null,
+     "sources": [
+      "nasa-artemis-iv"
+     ],
+     "note": "Crew lander of Artemis IV or V; which one is not decided"
+    },
+    {
+     "hardware": "blue-moon-mk2",
+     "count": null,
+     "sources": [
+      "nasa-artemis-iv"
+     ],
+     "note": "Crew lander of Artemis IV or V; which one is not decided"
+    },
+    {
+     "hardware": "astronaut",
+     "count": 2,
+     "sources": [
+      "nasa-artemis-iv"
+     ],
+     "note": "Two of the four crew go down to the surface"
+    }
+   ],
+   "also": [
+    "Radioisotope heater demonstrations",
+    "Two constellations of relay satellites",
+    "CAPSTONE 02 navigation satellites"
+   ],
+   "sources": [
+    "nasa-moonbase-phases",
+    "nasa-ignition-slides",
+    "nasa-moonbase-factsheet",
+    "nasa-users-guide",
+    "nasa-architecture-update-2026"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Build and Expand",
+   "other_names": [
+    {
+     "name": "Early Habitation",
+     "sources": [
+      "nasa-moonbase-factsheet"
+     ]
+    },
+    {
+     "name": "Establish Early Infrastructure",
+     "sources": [
+      "nasa-release-initiatives"
+     ]
+    }
+   ],
+   "from": 2029,
+   "to": 2032,
+   "dates_note": "2029 to 2032 on NASA's web pages and fact sheet; 2029 to 2033 on the Ignition slides.",
+   "goal": "First infrastructure: power, communications and a rover to live in, at more than one site; crews come twice a year and stay for weeks.",
+   "launches": 27,
+   "landings": 24,
+   "payload_to_surface_kg": 60000,
+   "lander_capability": "Commercial landers of up to 5 t",
+   "crew": "Crewed missions twice a year; two people for weeks.",
+   "criteria": [
+    "Power grids at three or more sites giving 3 to 5 kW through shadows of 120 to 354 hours",
+    "Crews drive more than 10 km on one charge"
+   ],
+   "rovers": 7,
+   "delivers": [
+    {
+     "hardware": "pressurized-rover",
+     "count": 1,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-ignition-slides"
+     ],
+     "note": "JAXA and Toyota"
+    },
+    {
+     "hardware": "solar-station",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides",
+      "nasa-architecture-update-2026"
+     ],
+     "note": "More than 10 kW in sunlight, 360 kWh stored for shadow; at three or more sites"
+    },
+    {
+     "hardware": "rtg-station",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides"
+     ],
+     "note": "Radioisotope generator stations"
+    },
+    {
+     "hardware": "lunar-reactor-1",
+     "count": 1,
+     "sources": [
+      "nasa-ignition-slides",
+      "nasa-moonbase-phases"
+     ],
+     "note": "20 kW, ready for launch by 2030"
+    },
+    {
+     "hardware": "comm-tower",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides"
+     ],
+     "note": "'Cell towers' with a range of about 10 km"
+    },
+    {
+     "hardware": "ipex-excavator",
+     "count": null,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-ignition-slides"
+     ],
+     "note": "Excavator rovers"
+    },
+    {
+     "hardware": "ltv-clv1",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides"
+     ],
+     "note": "Second generation of terrain vehicles; design not chosen"
+    },
+    {
+     "hardware": "landing-pad",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides"
+     ],
+     "note": "Prepared landing surfaces and protective berms; no design named"
+    }
+   ],
+   "also": [
+    "Logistics rovers",
+    "Deliveries of 0.5 to 1.5 t",
+    "Lunar navigation and clock demonstration"
+   ],
+   "sources": [
+    "nasa-moonbase-phases",
+    "nasa-ignition-slides",
+    "nasa-moonbase-factsheet",
+    "nasa-users-guide",
+    "nasa-architecture-update-2026"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Live and Work on the Moon",
+   "other_names": [
+    {
+     "name": "Sustained Human Presence",
+     "sources": [
+      "nasa-moonbase-factsheet"
+     ]
+    },
+    {
+     "name": "Enable Long-Duration Human Presence",
+     "sources": [
+      "nasa-release-initiatives"
+     ]
+    }
+   ],
+   "from": 2032,
+   "to": 2036,
+   "dates_note": "'2032 and beyond' on NASA's web pages and fact sheet; 2033 to 2036 on the Ignition slides. NASA does not say the base is complete in 2036: that is only the last year on the slides.",
+   "goal": "People live there: habitats, nuclear power and use of local resources, growing to four people all year round.",
+   "launches": 29,
+   "landings": 28,
+   "payload_to_surface_kg": 150000,
+   "lander_capability": "Commercial landers of up to 8 t, and cargo landers derived from the crew landers",
+   "crew": "Two people for 28 days, then four for 28 days, then four all year round.",
+   "criteria": [
+    "Two crew for 28 days, then four for 28 days, then four continuously",
+    "More than 20 kW of nuclear power",
+    "Modules of more than 10 t delivered"
+   ],
+   "rovers": 4,
+   "delivers": [
+    {
+     "hardware": "habitat-mph",
+     "count": 1,
+     "sources": [
+      "nasa-asi-habitat",
+      "nasa-ignition-slides"
+     ],
+     "note": "Italy's Multi-Purpose Habitation module"
+    },
+    {
+     "hardware": "habitat-us",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides"
+     ],
+     "note": "US habitats of more than 100 cubic metres, airlocks and nodes; no design chosen"
+    },
+    {
+     "hardware": "lunar-reactor-1",
+     "count": null,
+     "sources": [
+      "nasa-architecture-update-2026",
+      "nasa-ignition-slides"
+     ],
+     "note": "Fission power of more than 20 kW in all"
+    },
+    {
+     "hardware": "lunar-utility-vehicle",
+     "count": 1,
+     "sources": [
+      "csa-utility-rover",
+      "nasa-ignition-slides"
+     ],
+     "note": "Canada"
+    },
+    {
+     "hardware": "starship-hls",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides",
+      "nasa-users-guide"
+     ],
+     "note": "Cargo landers derived from the crew landers"
+    },
+    {
+     "hardware": "blue-moon-mk2",
+     "count": null,
+     "sources": [
+      "nasa-ignition-slides",
+      "nasa-users-guide"
+     ],
+     "note": "Cargo landers derived from the crew landers"
+    },
+    {
+     "hardware": "astronaut",
+     "count": 4,
+     "sources": [
+      "nasa-architecture-update-2026"
+     ],
+     "note": "Four people all year round at the end"
+    }
+   ],
+   "also": [
+    "Power distribution",
+    "Making oxygen, water and hydrogen from lunar material; sintering and printing with lunar soil",
+    "Up to 38 t a year to the surface; about 8 t for each stay of four people for 28 days",
+    "500 kg of cargo back to Earth"
+   ],
+   "sources": [
+    "nasa-moonbase-phases",
+    "nasa-ignition-slides",
+    "nasa-moonbase-factsheet",
+    "nasa-users-guide",
+    "nasa-architecture-update-2026"
+   ]
+  }
+ ]
+}

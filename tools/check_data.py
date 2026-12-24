@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Check the twin's facts: every record names sources that exist, every pin is on
+the Moon, every id that one file uses is defined in another.
+
+    tools/check_data.py              check data/; exit 1 on any error
+    tools/check_data.py --strict     also fail when hardware or its model is missing
+    tools/check_data.py --self-test  show that broken data is caught
+"""
+import copy, glob, json, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+POSITIONS = {"published", "feature", "estimated"}
+SITE_KINDS = {"base", "landing", "candidate", "feature"}
+STATUSES = {"landed", "failed", "flown", "in-flight", "planned", "proposed", "cancelled"}
+
+def load(root=ROOT):
+    d = root / "data"
+    data = {"references": {}, "duplicate_references": [], "hardware": [], "root": root}
+    for f in sorted(glob.glob(str(d / "references" / "*.json"))):
+        for key, value in json.load(open(f)).items():
+            if key in data["references"]: data["duplicate_references"].append(key)
+            data["references"][key] = value
+    for f in sorted(glob.glob(str(d / "hardware" / "*.json"))):
+        data["hardware"] += json.load(open(f))["hardware"]
+    for name in ("agencies", "sites", "missions", "phases"):
+        data[name] = json.load(open(d / f"{name}.json"))
+    return data
+
+def check(data, strict=False):
+    """Return (errors, warnings) as lists of sentences."""
+    errors, warnings = [], []
+    refs = data["references"]
+    def sources(where, record):
+        got = record.get("sources")
+        if not got: errors.append(f"{where}: no sources")
+        for key in got or []:
+            if key not in refs: errors.append(f"{where}: source '{key}' is not in data/references/")
+    def unique(where, ids):
+        seen = set()
+        for i in ids:
+            if i in seen: errors.append(f"{where}: id '{i}' is used twice")
+            seen.add(i)
+        return seen
+    for key in data["duplicate_references"]: errors.append(f"references: key '{key}' is defined twice")
+    for key, r in refs.items():
+        for field in ("title", "publisher", "url", "used_for"):
+            if not r.get(field): errors.append(f"reference {key}: no {field}")
+        if not str(r.get("url", "")).startswith("http"): errors.append(f"reference {key}: url is not a web address")
+
+    groups, agencies = data["agencies"]["groups"], data["agencies"]["agencies"]
+    for key, a in agencies.items():
+        if a.get("group") not in groups: errors.append(f"agency {key}: group '{a.get('group')}' is not defined")
+
+    sites = unique("sites", [s["id"] for s in data["sites"]["sites"]])
+    for s in data["sites"]["sites"]:
+        w = f"site {s['id']}"
+        sources(w, s)
+        if not -90 <= s["lat"] <= 90: errors.append(f"{w}: latitude {s['lat']} is off the Moon")
+        if not -180 <= s["lon"] <= 180: errors.append(f"{w}: longitude {s['lon']} is not between -180 and 180")
+        if s["position"] not in POSITIONS: errors.append(f"{w}: position '{s['position']}' is not one of {sorted(POSITIONS)}")
+        if s["kind"] not in SITE_KINDS: errors.append(f"{w}: kind '{s['kind']}' is not one of {sorted(SITE_KINDS)}")
+
+    hardware = unique("hardware", [h["id"] for h in data["hardware"]])
+    for h in data["hardware"]:
+        w = f"hardware {h['id']}"
+        sources(w, h)
+        for field in ("height_m", "width_m", "length_m"):
+            if not isinstance(h.get(field), (int, float)) or h[field] <= 0: errors.append(f"{w}: {field} is missing or not positive")
+        for maker in h.get("maker", []):
+            if maker not in agencies: errors.append(f"{w}: maker '{maker}' is not in data/agencies.json")
+        if not (data["root"] / h.get("component", "missing")).exists():
+            (errors if strict else warnings).append(f"{w}: model {h.get('component')} does not exist")
+    def known_hardware(where, id):
+        if id not in hardware: (errors if strict else warnings).append(f"{where}: hardware '{id}' is not in data/hardware/")
+
+    unique("missions", [m["id"] for m in data["missions"]["missions"]])
+    for m in data["missions"]["missions"]:
+        w = f"mission {m['id']}"
+        sources(w, m)
+        for a in m["who"]:
+            if a not in agencies: errors.append(f"{w}: '{a}' is not in data/agencies.json")
+        if not m["who"]: errors.append(f"{w}: nobody is named")
+        if m["site"] is None:
+            if not m.get("region"): errors.append(f"{w}: neither a site nor a region")
+        elif m["site"] not in sites: errors.append(f"{w}: site '{m['site']}' is not in data/sites.json")
+        if m["status"] not in STATUSES: errors.append(f"{w}: status '{m['status']}' is not one of {sorted(STATUSES)}")
+        if m["year"] is not None and not 2020 <= m["year"] <= 2045: errors.append(f"{w}: year {m['year']} is out of range")
+        if m["phase"] not in (None, 1, 2, 3): errors.append(f"{w}: phase {m['phase']} is not 1, 2 or 3")
+        if m["lander"]: known_hardware(w, m["lander"])
+
+    plan = data["phases"]["plan"]
+    for part in ("totals", "site", "pace", "gateway"): sources(f"plan {part}", plan[part])
+    if plan["site"]["pin"] not in sites: errors.append(f"plan site: pin '{plan['site']['pin']}' is not in data/sites.json")
+    for i, c in enumerate(plan["cost"]): sources(f"plan cost {i + 1}", c)
+    for p in plan["partners"]:
+        sources(f"plan partner {p['who']}", p)
+        if p["who"] not in agencies: errors.append(f"plan partner '{p['who']}' is not in data/agencies.json")
+    for p in data["phases"]["phases"]:
+        w = f"phase {p['id']}"
+        sources(w, p)
+        if p["from"] > p["to"]: errors.append(f"{w}: ends before it begins")
+        for item in p["delivers"]:
+            sources(f"{w} delivers {item['hardware']}", item)
+            known_hardware(w, item["hardware"])
+    return errors, warnings
+
+def self_test():
+    """Break a copy of the data in known ways; each must be reported."""
+    good = load()
+    def broken(change, expect):
+        data = copy.deepcopy(good); change(data)
+        errors, _ = check(data)
+        hit = any(expect in e for e in errors)
+        print(("PASS" if hit else "FAIL"), "caught:" if hit else "missed:", expect)
+        return hit
+    results = [
+        broken(lambda d: d["sites"]["sites"][0].update(sources=[]), "no sources"),
+        broken(lambda d: d["sites"]["sites"][0].update(lat=-95.0), "is off the Moon"),
+        broken(lambda d: d["sites"]["sites"][1].update(lon=222.85), "is not between -180 and 180"),
+        broken(lambda d: d["missions"]["missions"][0].update(site="nowhere"), "is not in data/sites.json"),
+        broken(lambda d: d["missions"]["missions"][0].update(sources=["made-up"]), "is not in data/references/"),
+        broken(lambda d: d["missions"]["missions"][0].update(who=["nobody"]), "is not in data/agencies.json"),
+    ]
+    return all(results)
+
+if __name__ == "__main__":
+    if "--self-test" in sys.argv: sys.exit(0 if self_test() else 1)
+    data = load()
+    errors, warnings = check(data, strict="--strict" in sys.argv)
+    for w in warnings: print("warning:", w)
+    for e in errors: print("ERROR:", e)
+    print(f"{len(data['references'])} references, {len(data['sites']['sites'])} sites, {len(data['missions']['missions'])} missions, "
+          f"{len(data['phases']['phases'])} phases, {len(data['hardware'])} pieces of hardware: {len(errors)} errors, {len(warnings)} warnings")
+    sys.exit(1 if errors else 0)

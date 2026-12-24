@@ -1,0 +1,874 @@
+{
+ "nasa-moonbase-phases": {
+  "title": "Moon Base phases",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/moonbase-phases/",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Names and dates of the three phases, what each delivers, the missions NASA counts in Phase 1, terrain vehicles on the Moon in 2028, pressurised rover in Phase 2"
+ },
+ "nasa-moonbase-about": {
+  "title": "Moon Base",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/reference/moonbase-about/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "That the plan was announced at the Ignition event on 24 March 2026 and is built step by step"
+ },
+ "nasa-moonbase-faq": {
+  "title": "Moon Base frequently asked questions",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/moon-base-frequently-asked-questions/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "That no site is chosen: several areas near the south pole are studied and the base will not occupy a single site"
+ },
+ "nasa-moonbase-systems": {
+  "title": "Moon Base systems",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/moonbase-systems/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "The systems of the base: landers, mobility, power, communications, habitats"
+ },
+ "nasa-moonbase-environment": {
+  "title": "Moon Base environment",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/reference/moonbase-environment/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Why the south pole: ice in permanently shadowed regions, long sunlight on ridges, old terrain"
+ },
+ "nasa-ignition": {
+  "title": "Ignition",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/ignition/",
+  "date": "2026-03-24",
+  "read": "2026-12-25",
+  "used_for": "The announcement; the wording 'permanent lunar outpost by 2030'"
+ },
+ "nasa-ignition-slides": {
+  "title": "Building the Moon Base (slides)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/03/2-building-the-moon-base.pdf",
+  "date": "2026-03-24",
+  "read": "2026-12-25",
+  "used_for": "Launches and landings per phase (25/21, 27/24, 29/28), payload to the surface per phase, rovers per phase, the second set of phase dates (to 2028, 2029 to 2033, 2033 to 2036), reuse of Gateway hardware"
+ },
+ "nasa-moonbase-factsheet": {
+  "title": "Building the Moon Base (fact sheet)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/03/building-the-moon-base-1.pdf",
+  "date": "2026-03",
+  "read": "2026-12-25",
+  "used_for": "Phase names of March 2026, phase dates (now to 2029, 2029 to 2032, 2032 on), up to 38 t a year in Phase 3"
+ },
+ "nasa-users-guide": {
+  "title": "Moon Base architecture user's guide",
+  "publisher": "NASA",
+  "url": "https://nasa.gov/wp-content/uploads/2026/04/moon-base-architecture-users-guide.pdf",
+  "date": "2026-04",
+  "read": "2026-12-25",
+  "used_for": "81 launches, 73 landings and about 214 t to the surface through Phase 3; lander capability per phase; logistics"
+ },
+ "nasa-architecture-update-2026": {
+  "title": "2026 architecture update",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/2026-architecture-update.pdf",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "Sub-phases and their success criteria: vendors landing twice, power through the night, microgrids at three or more sites, crew of 2 then 4 for 28 days, more than 20 kW nuclear"
+ },
+ "nasa-architecture-definition": {
+  "title": "Architecture definition documents",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/architecture-definition/",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "Where the Artemis and Moon Base volumes of the December 2026 architecture are published (not read in full)"
+ },
+ "nasa-release-initiatives": {
+  "title": "NASA unveils initiatives to achieve America's national space policy",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/",
+  "date": "2026-03-24",
+  "read": "2026-12-25",
+  "used_for": "Phase names in the release, crewed landings at least once a year from 2028 aiming for every six months, Gateway paused in its current form"
+ },
+ "nasa-update-rovers-landers": {
+  "title": "NASA provides update on Moon Base rovers, landers, missions",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+  "date": "2026-05-26",
+  "read": "2026-12-25",
+  "used_for": "The names Moon Base I, II and III; the two terrain vehicle providers; MoonFall; Blue Origin's delivery of the terrain vehicles"
+ },
+ "nasa-more-science": {
+  "title": "NASA awards more Moon Base science, previews new opportunities",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+  "date": "2026-06-30",
+  "read": "2026-12-25",
+  "used_for": "Four science landers for late 2028 and their contract values; 17 surface deliveries on contract"
+ },
+ "nasa-expand-development": {
+  "title": "NASA awards contracts to expand Moon Base development",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Contracts for landers of Phases 2 and 3, the PROMISE rover delivery and the communications demonstration"
+ },
+ "nasa-transport-tech-science": {
+  "title": "NASA awards Moon Base transportation, technology, science projects",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Lander contract ceilings, launch task orders, technology projects"
+ },
+ "nasa-cargo-landers-tech-demos": {
+  "title": "NASA provides updates on Moon Base cargo landers, tech demonstrations",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/",
+  "date": "2026-12-21",
+  "read": "2026-12-25",
+  "used_for": "Griffin Mission One in early 2027; the LID-1 night-survival demonstration by 2029"
+ },
+ "nasa-new-science-investigations": {
+  "title": "NASA adds new science investigations for Moon Base",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-adds-new-science-investigations-for-moon-base/",
+  "date": "2026-09-30",
+  "read": "2026-12-25",
+  "used_for": "The LEMS-SP, GIMLI and DISCO investigations, not yet given a lander"
+ },
+ "nasa-progress-rovers": {
+  "title": "NASA provides progress update on Moon Base rovers",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Progress of the terrain vehicles"
+ },
+ "nasa-asi-habitat": {
+  "title": "NASA, Italian Space Agency partner to build, launch Moon Base habitat",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+  "date": "2026-12-08",
+  "read": "2026-12-25",
+  "used_for": "Italy builds the Multi-Purpose Habitation module for stays of up to 30 days; two Italian flight opportunities"
+ },
+ "jpl-moonfall": {
+  "title": "MoonFall",
+  "publisher": "NASA Jet Propulsion Laboratory",
+  "url": "https://www.jpl.nasa.gov/missions/moonfall/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "The MoonFall hopping drones: number, mass, engines, range"
+ },
+ "nasa-event-blue-moon-mk1": {
+  "title": "CLPS flight: Blue Origin's Blue Moon Mark 1",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/event/clps-flight-blue-origins-blue-moon-mark-1/",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Moon Base I: lander, launch in 2027, Shackleton Connecting Ridge, payloads"
+ },
+ "nasa-event-griffin": {
+  "title": "CLPS flight: Astrobotic's Griffin Mission One",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/event/clps-flight-astrobotics-griffin-mission-one/",
+  "date": "2026-12-08",
+  "read": "2026-12-25",
+  "used_for": "Griffin Mission One; this page names Nobile crater as the site"
+ },
+ "nasa-im5-award": {
+  "title": "NASA selects Intuitive Machines to deliver Artemis science, tech to Moon",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/missions/artemis/clps/nasa-selects-intuitive-machines-to-deliver-artemis-science-tech-to-moon/",
+  "date": "2026-03-24",
+  "read": "2026-12-25",
+  "used_for": "IM-5 to Mons Malapert in 2030 with Australia's Roo-ver"
+ },
+ "nasa-clps-deliveries": {
+  "title": "CLPS deliveries",
+  "publisher": "NASA Science",
+  "url": "https://science.nasa.gov/lunar-science/clps-deliveries/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "The list of robotic deliveries, their task order names and payloads"
+ },
+ "nasa-hls-2028": {
+  "title": "NASA, partners accelerate lander development for 2028 Moon missions",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "State of the two crew landers"
+ },
+ "nasa-artemis-iii": {
+  "title": "Artemis III",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/mission/artemis-iii/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Artemis III as a crewed docking test in Earth orbit in 2027"
+ },
+ "nasa-artemis-iv": {
+  "title": "Artemis IV",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/mission/artemis-iv",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Artemis IV as the first crewed landing, early 2028, about a week on the surface, south pole"
+ },
+ "nasa-readiness-oct-2026": {
+  "title": "Artemis acceleration readiness, October 2026",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/artemis-acceleration-readiness-oct-2026.pdf",
+  "date": "2026-10",
+  "read": "2026-12-25",
+  "used_for": "Schedule of the crew landers: propellant transfer in early 2027, Starship's uncrewed landing in late 2027; suit schedule"
+ },
+ "nasa-landing-regions-2024": {
+  "title": "NASA provides update on Artemis III Moon landing regions",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-artemis-iii-moon-landing-regions/",
+  "date": "2024-10-28",
+  "read": "2026-12-25",
+  "used_for": "The nine candidate landing regions near the south pole (names only; NASA gives no coordinates)"
+ },
+ "lpsc-2026-1901": {
+  "title": "Artemis landing region down-selection (abstract 1901)",
+  "publisher": "Lunar and Planetary Science Conference 2026",
+  "url": "https://www.hou.usra.edu/meetings/lpsc2026/pdf/1901.pdf",
+  "date": "2026-03",
+  "read": "2026-12-25",
+  "used_for": "That the nine regions were chosen for the earlier Artemis III plan and do not fix the sites of Artemis IV and later"
+ },
+ "lunar-lookout": {
+  "title": "lunar-lookout: Artemis candidate regions digitised",
+  "publisher": "M. Kalra (GitHub)",
+  "url": "https://github.com/manitkalr1/lunar-lookout",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "A representative point in each of the nine regions, read off NASA's map to about 0.5 km; not NASA positions"
+ },
+ "nasa-kick-stage": {
+  "title": "NASA, Northrop Grumman work toward extra kick for Artemis",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+  "date": "2026-12-12",
+  "read": "2026-12-25",
+  "used_for": "A kick stage to put Orion into low lunar orbit for the landings"
+ },
+ "nasa-artemis-iii-prep": {
+  "title": "NASA advances Artemis III rocket test preparations, spacecraft build",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+  "date": "2026-12-23",
+  "read": "2026-12-25",
+  "used_for": "Artemis III hardware: rollout on 28 December 2026, tanking test on 6 January 2027"
+ },
+ "nasa-oig-hls": {
+  "title": "NASA's management of the Human Landing System contracts (IG-26-004)",
+  "publisher": "NASA Office of Inspector General",
+  "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+  "date": "2026-03",
+  "read": "2026-12-25",
+  "used_for": "State and risks of the crew lander contracts"
+ },
+ "jgr-connecting-ridge": {
+  "title": "Candidate site on the Shackleton-de Gerlache connecting ridge",
+  "publisher": "Journal of Geophysical Research: Planets",
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009434",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "A candidate site on the Connecting Ridge at 89.421 S, 149.472 W, about 8 km from Shackleton's rim: the position of the base pin"
+ },
+ "lroc-1247": {
+  "title": "Where the Connecting Ridge meets Shackleton's rim",
+  "publisher": "LROC, Arizona State University",
+  "url": "https://www.lroc.asu.edu/images/1247",
+  "date": "",
+  "read": "2026-12-25",
+  "used_for": "A point where the ridge meets the rim of Shackleton, 89.684 S, 163.261 W"
+ },
+ "usgs-gazetteer": {
+  "title": "Gazetteer of Planetary Nomenclature",
+  "publisher": "IAU / USGS",
+  "url": "https://planetarynames.wr.usgs.gov/",
+  "date": "",
+  "read": "2026-12-25",
+  "used_for": "Centre positions and diameters of named craters and mountains"
+ },
+ "usgs-mons-malapert": {
+  "title": "Mons Malapert",
+  "publisher": "IAU / USGS Gazetteer",
+  "url": "https://planetarynames.wr.usgs.gov/Feature/16338",
+  "date": "",
+  "read": "2026-12-25",
+  "used_for": "Position of Mons Malapert, the site of IM-5"
+ },
+ "usgs-lunar-vise-site": {
+  "title": "Lunar-VISE landing site selection and characterization, Mons Gruithuisen Gamma",
+  "publisher": "USGS",
+  "url": "https://www.usgs.gov/publications/lunar-vise-landing-site-selection-and-characterization-mons-gruithuisen-gamma",
+  "date": "",
+  "read": "2026-12-25",
+  "used_for": "Blue Ghost Mission 3's site on Mons Gruithuisen Gamma, 36.45715 N, 40.79602 W"
+ },
+ "ntrs-lunar-vertex-site": {
+  "title": "Lunar Vertex landing site at Reiner Gamma (LPSC 2023, abstract 1780)",
+  "publisher": "NASA Technical Reports Server",
+  "url": "https://ntrs.nasa.gov/api/citations/20230000531/downloads/Blewett_LVx-CP11_landingsite_LPSC2023_abstr1780.pdf",
+  "date": "2023",
+  "read": "2026-12-25",
+  "used_for": "IM-3's target at Reiner Gamma, 7.585 N, 58.725 W"
+ },
+ "wiki-artemis-missions": {
+  "title": "List of Artemis missions",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/List_of_Artemis_missions",
+  "date": "2026-12-22",
+  "read": "2026-12-25",
+  "used_for": "Dates, crews and vehicles of Artemis II to V"
+ },
+ "wiki-artemis-program": {
+  "title": "Artemis program",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Artemis_program",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Artemis II: launch 1 April 2026, flyby 6 April, splashdown 11 April"
+ },
+ "wiki-artemis-iii": {
+  "title": "Artemis III",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Artemis_III",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Artemis III crew, orbit and date"
+ },
+ "wiki-artemis-iv": {
+  "title": "Artemis IV",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Artemis_IV",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Artemis IV plan"
+ },
+ "wiki-artemis-v": {
+  "title": "Artemis V",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Artemis_V",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Artemis V plan"
+ },
+ "wiki-clps": {
+  "title": "Commercial Lunar Payload Services",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Commercial_Lunar_Payload_Services",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "The table of robotic deliveries with dates and sites"
+ },
+ "wiki-moon-missions": {
+  "title": "List of missions to the Moon",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/List_of_missions_to_the_Moon",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Dates and status of past and planned missions of every country"
+ },
+ "wiki-griffin-1": {
+  "title": "Griffin Mission One",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Griffin_Mission_One",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Griffin Mission One: site in the Nobile region near Mons Mouton, payloads"
+ },
+ "wiki-im-2": {
+  "title": "IM-2",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/IM-2",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "IM-2 landing on 6 March 2025 at 84.7906 S, 29.1957 E, on its side"
+ },
+ "wiki-im-3": {
+  "title": "IM-3",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/IM-3",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "IM-3: first quarter of 2027, payloads"
+ },
+ "wiki-im-4": {
+  "title": "IM-4",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/IM-4",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "IM-4: Mons Mouton plateau, payloads, relay satellites"
+ },
+ "wiki-blue-ghost-m1": {
+  "title": "Blue Ghost Mission 1",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Ghost_Mission_1",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Landing on 2 March 2025 at 18.56 N, 61.81 E"
+ },
+ "wiki-blue-ghost-m2": {
+  "title": "Blue Ghost Mission 2",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Ghost_Mission_2",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Far side landing, payloads, Rashid 2"
+ },
+ "wiki-blue-ghost": {
+  "title": "Firefly Aerospace Blue Ghost",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Firefly_Aerospace_Blue_Ghost",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Blue Ghost missions 3 to 5"
+ },
+ "wiki-blue-moon-pathfinder-1": {
+  "title": "Blue Moon Pathfinder Mission 1",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Moon_Pathfinder_Mission_1",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Endurance: no earlier than the first quarter of 2027"
+ },
+ "wiki-blue-moon-pathfinder-2": {
+  "title": "Blue Moon Pathfinder Mission 2",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Moon_Pathfinder_Mission_2",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "The second Mark 1 with VIPER, late 2027"
+ },
+ "wiki-hakuto-r-m2": {
+  "title": "Hakuto-R Mission 2",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hakuto-R_Mission_2",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Resilience crashed in Mare Frigoris on 5 June 2025"
+ },
+ "wiki-starship-hls": {
+  "title": "Starship HLS",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Starship_HLS",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "State of Starship as a crew lander"
+ },
+ "wiki-blue-moon": {
+  "title": "Blue Moon (spacecraft)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Blue_Moon_(spacecraft)",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "State of Blue Moon Mark 1 and Mark 2"
+ },
+ "wiki-new-glenn-explosion": {
+  "title": "2026 New Glenn rocket explosion",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/2026_New_Glenn_rocket_explosion",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "The explosion of 28 May 2026 that delayed Endurance"
+ },
+ "wiki-ltv": {
+  "title": "Lunar Terrain Vehicle",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lunar_Terrain_Vehicle",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "The two terrain vehicles"
+ },
+ "wiki-mons-mouton": {
+  "title": "Mons Mouton",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mons_Mouton",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Position of Mons Mouton and the missions aimed at it"
+ },
+ "wiki-nobile": {
+  "title": "Nobile (crater)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nobile_(crater)",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Position of Nobile crater"
+ },
+ "wiki-nassau": {
+  "title": "Nassau (crater)",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nassau_(crater)",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Position of Nassau crater on the far side"
+ },
+ "wiki-change-7": {
+  "title": "Chang'e 7",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chang%27e_7",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Chang'e-7: scrubbed on 23 August 2026; provisional site near Shackleton's south-east ridge"
+ },
+ "wiki-change-8": {
+  "title": "Chang'e 8",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chang%27e_8",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Chang'e-8: about 2029, near Mons Mouton, partners"
+ },
+ "wiki-ilrs": {
+  "title": "International Lunar Research Station",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/International_Lunar_Research_Station",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "ILRS phases and partner countries"
+ },
+ "wiki-chandrayaan-4": {
+  "title": "Chandrayaan-4",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chandrayaan-4",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Chandrayaan-4: 2028, site MM4 at 84.289 S, 32.808 E"
+ },
+ "wiki-lupex": {
+  "title": "Lunar Polar Exploration Mission",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lunar_Polar_Exploration_Mission",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "LUPEX: 2028 to 2029, tentative site on the Shackleton-de Gerlache ridge at 89.45 S, 222.85 E"
+ },
+ "wiki-luna-27": {
+  "title": "Luna 27",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luna_27",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Russia's Luna-26 to Luna-28 dates"
+ },
+ "wiki-emirates-lunar": {
+  "title": "Emirates Lunar Mission",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Emirates_Lunar_Mission",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Rashid 2 and Rashid 3"
+ },
+ "wiki-ayap-1": {
+  "title": "AYAP-1",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/AYAP-1",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Turkey's first lunar mission"
+ },
+ "wiki-mengzhou-1": {
+  "title": "Mengzhou 1",
+  "publisher": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mengzhou_1",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "China's crew spacecraft test flights"
+ },
+ "spaceflightnow-moon-base": {
+  "title": "NASA outlines ambitious $20 billion plan for Moon base",
+  "publisher": "Spaceflight Now",
+  "url": "https://spaceflightnow.com/2026/03/25/nasa-outlines-ambitious-20-billion-plan-for-moon-base/",
+  "date": "2026-03-25",
+  "read": "2026-12-25",
+  "used_for": "Isaacman's figure of about $20 billion over seven years; 81 launches and 73 landings"
+ },
+ "cbs-moon-base": {
+  "title": "NASA unveils ambitious $20 billion plan to build moon base near lunar south pole",
+  "publisher": "CBS News",
+  "url": "https://www.cbsnews.com/news/nasa-moon-base-plan-lunar-south-pole/",
+  "date": "2026-03-24",
+  "read": "2026-12-25",
+  "used_for": "About $20 billion over seven years; Gateway paused"
+ },
+ "techtimes-moon-base": {
+  "title": "NASA Moon Base: $30B, 79-launch plan locks Shackleton crater by 2036",
+  "publisher": "Tech Times",
+  "url": "https://www.techtimes.com/articles/317212/20260526/nasa-moon-base-30b-79-launch-plan-locks-shackleton-crater-2036.htm",
+  "date": "2026-05-26",
+  "read": "2026-12-25",
+  "used_for": "The figures $30 billion, 11 years and 79 launches, which NASA's own documents do not give"
+ },
+ "astronomy-moon-base": {
+  "title": "How NASA plans to build a Moon Base",
+  "publisher": "Astronomy",
+  "url": "https://www.astronomy.com/space-exploration/how-nasa-plans-to-build-a-moon-base/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Calls the Shackleton Connecting Ridge the primary site, which NASA has not said"
+ },
+ "spacepolicyonline-progress": {
+  "title": "NASA shares Moon Base progress, contract awards",
+  "publisher": "SpacePolicyOnline",
+  "url": "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Contract awards and slips of 2026"
+ },
+ "zmescience-73-landings": {
+  "title": "Inside NASA's $20 billion plan to build a permanent Moon base involving a staggering 73 landings",
+  "publisher": "ZME Science",
+  "url": "https://www.zmescience.com/science/inside-nasas-20-billion-plan-to-build-a-permanent-moon-base-involving-a-staggering-73-landings/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "81 launches and 73 landings"
+ },
+ "spaceflightnow-ltv": {
+  "title": "Next-gen astronaut Moon rovers aim for deployment ahead of Artemis 4 crew arrival",
+  "publisher": "Spaceflight Now",
+  "url": "https://spaceflightnow.com/2026/06/26/next-gen-astronaut-moon-rovers-aim-for-deployment-ahead-of-artemis-4-crew-arrival/",
+  "date": "2026-06-26",
+  "read": "2026-12-25",
+  "used_for": "The terrain vehicles: hardware to NASA in 2027, aim to be on the Moon before the first crew"
+ },
+ "spaceexplored-suit": {
+  "title": "NASA and Axiom working on simplified suit for Artemis",
+  "publisher": "Space Explored",
+  "url": "https://spaceexplored.com/2026/09/22/nasa-and-axiom-working-on-simplified-suit-for-artemis/",
+  "date": "2026-09-22",
+  "read": "2026-12-25",
+  "used_for": "The lighter 'Sortie' suit for the first landings"
+ },
+ "planetary-clps": {
+  "title": "CLPS: NASA's commercial Moon landing missions",
+  "publisher": "The Planetary Society",
+  "url": "https://www.planetary.org/space-missions/clps",
+  "date": "2026-11",
+  "read": "2026-12-25",
+  "used_for": "Robotic delivery dates; gives 2028 for IM-4"
+ },
+ "firefly-blue-ghost-m2": {
+  "title": "Blue Ghost Mission 2",
+  "publisher": "Firefly Aerospace",
+  "url": "https://fireflyspace.com/blue-ghost-mission-2",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Blue Ghost Mission 2 payloads and the Elytra orbiter"
+ },
+ "astrobotic-two-contracts": {
+  "title": "Astrobotic awarded 2 NASA contracts for CLPS Moon Base missions",
+  "publisher": "Astrobotic",
+  "url": "https://www.astrobotic.com/astrobotic-awarded-2-nasa-contracts-for-clps-moon-base-missions/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Two Peregrine landers for late 2028 near the Gruithuisen Domes"
+ },
+ "satellitetoday-lid1": {
+  "title": "Voyager to deliver NASA mission to Moon Base under $160M award",
+  "publisher": "Via Satellite",
+  "url": "https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/",
+  "date": "2026-12-22",
+  "read": "2026-12-25",
+  "used_for": "The LID-1 delivery by Voyager"
+ },
+ "ispace-cp12-notice": {
+  "title": "Notice regarding NASA's CP-12 contract between ispace-U.S. and Draper",
+  "publisher": "ispace",
+  "url": "https://www.ispace-inc.com/wp-content/uploads/2026/07/Notice-Regarding-NASAs-CP-12-Contract-Between-ispace-U.S.-and-Draper.pdf",
+  "date": "2026-07-09",
+  "read": "2026-12-25",
+  "used_for": "Cancellation of the Schrödinger basin delivery"
+ },
+ "ispace-mission-3": {
+  "title": "Mission 3",
+  "publisher": "ispace",
+  "url": "https://www.ispace-inc.com/mission-3/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "ispace Mission 3 in 2028"
+ },
+ "ispace-mission-4": {
+  "title": "Mission 4",
+  "publisher": "ispace",
+  "url": "https://www.ispace-inc.com/mission-4/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "ispace Mission 4 in 2029, polar region"
+ },
+ "sciam-change-7": {
+  "title": "China delays ambitious Chang'e 7 Moon mission until 2027",
+  "publisher": "Scientific American",
+  "url": "https://scientificamerican.com/article/china-delays-ambitious-change-7-moon-mission-until-2027",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Chang'e-7's delay to 2027"
+ },
+ "azmth-ilrs": {
+  "title": "International Lunar Research Station",
+  "publisher": "azmth.space",
+  "url": "https://azmth.space/moon/missions/ilrs",
+  "date": "2026-12-18",
+  "read": "2026-12-25",
+  "used_for": "ILRS build missions from 2031 to 2035"
+ },
+ "azmth-blue-moon-mk1": {
+  "title": "Blue Moon Mark 1",
+  "publisher": "azmth.space",
+  "url": "https://azmth.space/moon/missions/blue-moon-mk1",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "Endurance's state and date"
+ },
+ "cgtn-crewed-2030": {
+  "title": "China gears up for crewed Moon landing by 2030",
+  "publisher": "CGTN",
+  "url": "https://news.cgtn.com/news/2026-02-28/China-gears-up-for-crewed-moon-landing-by-2030-1L7SwMwUaVa/p.html",
+  "date": "2026-02-28",
+  "read": "2026-12-25",
+  "used_for": "China's crewed landing by 2030 with Mengzhou and Lanyue"
+ },
+ "natureasia-rimae-bode": {
+  "title": "Candidate sites for China's first crewed lunar landing (press release)",
+  "publisher": "Nature Asia",
+  "url": "https://www.natureasia.com/en/info/press-releases/detail/9262",
+  "date": "2026-03",
+  "read": "2026-12-25",
+  "used_for": "Rimae Bode proposed for the Chinese crewed landing, in a paper and not by the agency"
+ },
+ "starlust-isaacman": {
+  "title": "'Dodged a bullet': NASA chief Isaacman relieved by delay in China's Chang'e-7 Moon mission",
+  "publisher": "Starlust",
+  "url": "https://starlust.org/dodged-a-bullet-nasa-chief-isaacman-relieved-by-delay-in-chinas-change-7-moon-mission/",
+  "date": "2026-09",
+  "read": "2026-12-25",
+  "used_for": "Isaacman's remark that China aims at the same place"
+ },
+ "meduza-luna": {
+  "title": "Russia revises launch timeline for Luna-28, Luna-29 and Luna-30",
+  "publisher": "Meduza",
+  "url": "https://meduza.io/en/news/2026/04/07/russia-revises-launch-timeline-for-luna-28-luna-29-and-luna-30-spacecraft",
+  "date": "2026-04-07",
+  "read": "2026-12-25",
+  "used_for": "Russia's later Luna dates"
+ },
+ "wnn-russia-reactor": {
+  "title": "Russia targeting lunar power station by 2036",
+  "publisher": "World Nuclear News",
+  "url": "https://www.world-nuclear-news.org/articles/russia-targeting-lunar-power-station-by-2036",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Russia's reactor for the ILRS by 2036"
+ },
+ "esa-argonaut": {
+  "title": "Argonaut: a first European lunar lander",
+  "publisher": "ESA",
+  "url": "https://esa.int/Science_Exploration/Human_and_Robotic_Exploration/Argonaut_a_first_European_lunar_lander",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Argonaut's first flight by the end of 2030"
+ },
+ "flightglobal-gateway": {
+  "title": "ESA looks to repurpose Gateway space station modules after NASA's lunar base shift",
+  "publisher": "FlightGlobal",
+  "url": "https://www.flightglobal.com/aerospace/2026/12/esa-looks-to-repurpose-gateway-space-station-modules-after-nasas-lunar-base-shift/",
+  "date": "2026-12",
+  "read": "2026-12-25",
+  "used_for": "What becomes of Europe's Gateway modules"
+ },
+ "europeanspaceflight-mph": {
+  "title": "Multi-Purpose Habitat passes review",
+  "publisher": "European Spaceflight",
+  "url": "https://europeanspaceflight.com/?p=6519",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "The Italian habitat's progress and its 2033 target"
+ },
+ "phys-esa-seats": {
+  "title": "Europe, NASA and lunar missions: ESA's seats",
+  "publisher": "Phys.org",
+  "url": "https://phys.org/news/2026-04-europe-nasa-lunar-missions-esa.html",
+  "date": "2026-04",
+  "read": "2026-12-25",
+  "used_for": "Europe's three Gateway seats, to be renegotiated for the surface"
+ },
+ "csa-artemis": {
+  "title": "Artemis missions",
+  "publisher": "Canadian Space Agency",
+  "url": "https://www.asc-csa.gc.ca/eng/astronomy/moon-exploration/artemis-missions.asp",
+  "date": "2026-10-15",
+  "read": "2026-12-25",
+  "used_for": "Canada's two flights to the Moon, one used on Artemis II"
+ },
+ "csa-utility-rover": {
+  "title": "Canadian utility rover on the Moon",
+  "publisher": "Canadian Space Agency",
+  "url": "https://www.asc-csa.gc.ca/eng/astronomy/moon-exploration/canadian-utility-rover-on-the-moon.asp",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Canada's Lunar Utility Vehicle"
+ },
+ "spaceq-canada": {
+  "title": "Canadian Moon rover",
+  "publisher": "SpaceQ",
+  "url": "https://spaceq.ca/tag/canadian-moon-rover/",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "End of the small Canadian rover; utility vehicle no earlier than 2033"
+ },
+ "collectspace-japan": {
+  "title": "Japan astronauts to land on the Moon under rover agreement",
+  "publisher": "collectSPACE",
+  "url": "https://www.collectspace.com/news/news-041024a-japan-astronauts-moon-rover-artemis-agreement.html",
+  "date": "2024-04-10",
+  "read": "2026-12-25",
+  "used_for": "Two Japanese astronaut landings in return for the pressurised rover"
+ },
+ "koreatimes-sites": {
+  "title": "From Lake of Death to Clavius: Korea searches Moon for 2032 landing sites",
+  "publisher": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/business/tech-science/20261101/from-lake-of-death-to-clavius-korea-searches-moon-for-2032-landing-sites",
+  "date": "2026-11-01",
+  "read": "2026-12-25",
+  "used_for": "Korea's 2032 lander and its candidate sites"
+ },
+ "space-gov-au-roo-ver": {
+  "title": "Meet Roo-ver",
+  "publisher": "Australian Space Agency",
+  "url": "https://www.space.gov.au/meet-roo-ver",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "Australia's rover on IM-5"
+ },
+ "ynet-beresheet-2": {
+  "title": "Beresheet 2 suspended",
+  "publisher": "Ynet",
+  "url": "https://www.ynetnews.com/health_science/article/rkuyuntayg",
+  "date": "2025-04",
+  "read": "2026-12-25",
+  "used_for": "Israel's Beresheet 2 suspended"
+ },
+ "aa-ayap": {
+  "title": "Türkiye plans to launch lunar spacecraft in early 2027",
+  "publisher": "Anadolu Agency",
+  "url": "https://aa.com.tr/en/turkiye/turkiye-plans-to-launch-lunar-spacecraft-in-early-2027/4026140",
+  "date": "2026",
+  "read": "2026-12-25",
+  "used_for": "AYAP-1 in early 2027"
+ }
+}
