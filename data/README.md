@@ -9,8 +9,8 @@ date, a position or a size. `tools/check_data.py` checks them.
 | `agencies.json` | Who: `"id": {"name", "country", "kind": "agency" or "company", "color": [r, g, b]}`, colours from 0 to 1. |
 | `sites.json` | Places: `{"sites": [{"id", "name", "lat", "lon", "position", "kind", "sources", "note"}]}`. |
 | `missions.json` | Who goes where and when: `{"missions": [{"id", "name", "programme", "who", "lander", "launch_vehicle", "date", "year", "site", "type", "crew", "payloads", "status", "phase", "sources", "note"}]}`. |
-| `phases.json` | The plan's phases: `{"phases": [{"id", "name", "from", "to", "goal", "crew", "delivers": [hardware ids with counts], "sources"}]}`. |
-| `hardware.json` | The hardware: `{"hardware": [{"id", "name", "maker", "kind", "height_m", "width_m", "length_m", "mass_kg", "specs", "assumed", "component", "sources", "note"}]}`. |
+| `phases.json` | The plan's phases: `{"phases": [{"id", "name", "from", "to", "goal", "crew", "delivers": [{"hardware", "count", "sources"}], "sources"}]}`. |
+| `hardware/*.json` | The hardware, one file per group (`landers.json`, `surface.json`): `{"hardware": [{"id", "name", "maker", "kind", "height_m", "width_m", "length_m", "mass_kg", "specs", "assumed", "component", "sources", "note"}]}`. Ids are unique across the files. |
 
 ## Rules
 
@@ -33,7 +33,7 @@ date, a position or a size. `tools/check_data.py` checks them.
 
 ## Hardware components
 
-Each item of `hardware.json` names its model, `sim/components/<id>.usda`:
+Each item of `hardware/*.json` names its model, `sim/components/<id>.usda`:
 
 - `defaultPrim` is the id in CamelCase; the origin is on the ground at the
   centre of the footprint; Y is up, -Z is forward; metres.

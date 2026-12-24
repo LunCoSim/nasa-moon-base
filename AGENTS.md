@@ -12,7 +12,7 @@ runbook for each kind of work.
 | Sources and what each is used for | `docs/REFERENCES.md` |
 | What is fact, what is assumed, what is left out | `docs/MODEL.md` |
 | Shared USD and API helpers | `tools/build/usd.py` |
-| Hardware models and the gallery | `tools/build/hardware.py`, which writes `sim/components/*.usda` |
+| Hardware models and the gallery | `tools/build/hardware_landers.py` and `hardware_surface.py`, which write `sim/components/*.usda` |
 | Moon and south pole maps, pins | `tools/build/sites.py`, terrain in `Assets.toml` |
 | The base at each phase | `tools/build/base.py` |
 | What is shown and when: phases, years, cameras, panel | `sim/scripts/*.rhai`, `ui/` |

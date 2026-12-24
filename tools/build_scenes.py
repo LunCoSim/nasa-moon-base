@@ -10,9 +10,10 @@ Start LunCoSim first (luncosim --no-ui --api 4177) or use tools/build.sh, which
 does both. Each module under tools/build/ owns a group of layers and offers
 LAYERS: a dict from the layer's path in the twin to a function returning its text.
 
-    hardware.py   sim/components/*.usda and the gallery scene
-    sites.py      the Moon and south pole maps with their pins
-    base.py       the base at each phase of the plan
+    hardware_landers.py   sim/components/*.usda of the landers
+    hardware_surface.py   sim/components/*.usda of rovers and base equipment, and the gallery scene
+    sites.py              the Moon and south pole maps with their pins
+    base.py               the base at each phase of the plan
 """
 import argparse, importlib, json, sys
 from pathlib import Path
@@ -20,7 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build.usd import Sim
 
-MODULES = ("hardware", "sites", "base")
+MODULES = ("hardware_landers", "hardware_surface", "sites", "base")
 
 def layers():
     out = {}
