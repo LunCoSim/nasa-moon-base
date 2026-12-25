@@ -16,6 +16,7 @@ def uses():
     def walk(node):
         if isinstance(node, dict):
             for key in node.get("sources", []) if isinstance(node.get("sources"), list) else []: count[key] = count.get(key, 0) + 1
+            if isinstance(node.get("source"), str): count[node["source"]] = count.get(node["source"], 0) + 1      # an element and its allocation name one source
             for v in node.values(): walk(v)
         elif isinstance(node, list):
             for v in node: walk(v)

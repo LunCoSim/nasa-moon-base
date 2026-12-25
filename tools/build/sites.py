@@ -87,7 +87,7 @@ class Terrain:
     def heights(self):
         """The prepared height map: rows from north to south, metres above the reference sphere."""
         if not self.file.exists():
-            raise SystemExit(f"{self.file} is missing: open the twin in LunCoSim and let it download and prepare "
+            raise SystemExit(f"{self.file} is missing: run tools/get_terrain.sh, which has LunCoSim download and prepare "
                              f"'{self.key}' (docs/TERRAIN.md, 'Getting the terrain').")
         with open(self.file, "rb") as f:
             head = f.read(8)

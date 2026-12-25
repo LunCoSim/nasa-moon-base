@@ -33,8 +33,18 @@ cut out.
 The ridge piece holds the three Connecting Ridge sites of `data/sites.json`;
 the builder stops if one of them is closer than 1 km to its edge.
 
+### Getting the terrain
+
 LunCoSim downloads and prepares the maps itself. The raw files are 231 MB
 together and go to `.cache/`, which is not in the repository. To fetch them once:
+
+```sh
+LUNCOSIM=/path/to/luncosim tools/get_terrain.sh
+```
+
+The script starts a LunCoSim without a window, asks it for each data set of
+`Assets.toml`, waits until LunCoSim reports them prepared, and stops it. What
+it does, by hand:
 
 ```sh
 $LUNCOSIM --no-ui --api 4181 --datasets &
@@ -66,8 +76,10 @@ Inside a scene, positions are metres from the map's centre:
 
 ## The date
 
-All scenes show **24 October 2027, 00:00** (Julian date 2461702.5, Barycentric
-Dynamical Time). It is set in `data/terrain.json` under `epoch`.
+The map scenes show **24 October 2027, 00:00** (Julian date 2461702.5, Barycentric
+Dynamical Time), set in `data/terrain.json` under `epoch`. The base scenes show
+1 November 2027, 09:36, set in `data/base.json` under `epoch`; [BASE.md](BASE.md)
+says why.
 
 Why this date: it is southern summer at the pole in 2027, the year of the plan's
 first Moon Base landing. The Sun stands 1.5° above the horizon at the pole, to

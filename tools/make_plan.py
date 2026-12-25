@@ -83,6 +83,10 @@ if __name__ == "__main__":
             "a dash means the volume does not list it as an element. Where NASA's spreadsheet of functions by phase (`nasa-lunar-decomposition-2026`)",
             "allocates the element functions in other phases than the volume ticks, the cell says so.", "",
             "| Hardware | Element in NASA's volume | Maker | Height m | Width × length m | Mass kg | Assumed | Sources |", "|---|---|---|---|---|---|---|---|"]
+    def mass(h):
+        if not h['mass_kg']: return 'not published'
+        what = (h.get('specs') or {}).get('mass_is')
+        return f"{h['mass_kg']} ({cell(what)})" if what else str(h['mass_kg'])
     def element(h):
         e = h.get("element")
         if not e: return "-"
@@ -93,7 +97,7 @@ if __name__ == "__main__":
         return text
     for h in data["hardware"]:
         makers = h["maker"] if isinstance(h["maker"], list) else [h["maker"]]
-        out.append(f"| {cell(h['name'])} | {cell(element(h))} | {cell(', '.join(agencies[m]['name'] for m in makers if m))} | {h['height_m']} | {h['width_m']} × {h['length_m']} | {h['mass_kg'] or 'not published'} | {cell(', '.join(h.get('assumed') or []) or 'nothing')} | {src(h)} |")
+        out.append(f"| {cell(h['name'])} | {cell(element(h))} | {cell(', '.join(agencies[m]['name'] for m in makers if m))} | {h['height_m']} | {h['width_m']} × {h['length_m']} | {mass(h)} | {cell(', '.join(h.get('assumed') or []) or 'nothing')} | {src(h)} |")
     out.append("")
     (ROOT / "docs" / "PLAN.md").write_text("\n".join(out))
     # The short form of the same tables, between two markers of README.md.

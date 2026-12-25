@@ -45,10 +45,10 @@ changes every few months.
 | Each of the nine candidate regions is one point | NASA publishes outlines on a map, not coordinates. The points were read off that map by a third party to about 0.5 km (`lunar-lookout`) | `data/sites.json`, kind `candidate` |
 | A mission aimed at a mountain or crater is pinned at the feature's catalogue centre | No target is published. The site's `position` says `feature` | `data/sites.json` |
 | A mission with no published place has no pin | It is listed with its region in words ("Lunar south pole; no site published") | `data/missions.json`, `site` null |
-| A mission's `year` is the earliest year its sources give | Dates slip; the note of each mission gives the range | `data/missions.json` |
+| A mission's `year` is the first year of its `date`, and the date is the one its main source gives | Dates slip and sources differ; the note of a mission gives the other dates (Chang'e-8: 2029, some say 2028; Chandrayaan-4: 2028, one list says 2027 to 2028) | `data/missions.json` |
 | The layout of the base: a central region of five zones (habitation at the pin, scouting, power, landing zone, reactor), a cargo field, four remote regions, every position, and the number of each item where NASA gives none | NASA has published what each phase delivers, distances to keep and notional layouts, not a site plan. The distances follow NASA's placement figure (`nasa-vol02-moon-base`, page 12): the reactor 1 km from people, landings more than 1 km and parked cargo landers more than 2 km from permanent infrastructure, remote regions 2 km or more away. The rules, their sources and what is assumed are in [BASE.md](BASE.md) | `data/base.json`, each item's `assumed` |
 | Where the four remote regions are (3.5 to 9.8 km from the pin) and what stands in each | NASA's layouts show two remote regions in Phase 2 and four in early Phase 3, each with its own power, on a "representational site". The twin puts them on the most level, best-lit ground of the detailed terrain; one is 0.5 km from where the LUPEX rover of Japan and India is expected, which a real plan would have to settle with them | `data/base.json`, zones with `remote` |
-| One cargo lander model (Blue Moon Mark 1) stands for every cargo lander of Phases 2 and 3 | NASA asks for landers of 2 to 5 t from at least three companies and names none | `data/phases.json`, `delivers` |
+| One cargo lander model (Blue Moon Mark 1) stands for every cargo lander of 2 to 5 t in Phases 2 and 3; the two heavy cargo landers of the cargo field use the crew landers' models (Starship, Blue Moon Mark 2) | NASA asks for landers of 2 to 5 t from at least three companies and names none | `data/phases.json`, `delivers` |
 | Hardware shapes | Built from published sizes and pictures. Only four surface pieces (CLV-1, the pressurised rover, MoonFall, VIPER) have all three sizes from a source; for the rest at least one size is read off pictures. The scale of Lanyue, the Chang'e-7 lander and Nova-D is a guess: no size is published. PROMISE uses the size of the Curiosity rover; the US habitat, the landing pad, the cargo container and the utility vehicle have no chosen design and are generic. What is assumed is named per piece in the hardware table of [PLAN.md](PLAN.md) | `data/hardware/*.json`, field `assumed` |
 | The date of the maps (24 October 2027) and of the base scenes (1 November 2027) | NASA gives no landing day. Both are moments of polar summer when the Sun, 1.5 degrees above the horizon, lights the places shown | `data/terrain.json`, `data/base.json`, `epoch` |
 | How the scenes look: exposure, a faint light in the shadows, the size and colour of pins, the rings round craters, camera places | Choices for a readable picture. The real Moon has no fill light and its craters are not round | `data/terrain.json`; [TERRAIN.md](TERRAIN.md) |
@@ -106,8 +106,8 @@ changes every few months.
   them.
 - The phase each element is ticked for in the volume was taken from where the
   tick stands on the page. Each was then compared with the spreadsheet's
-  element sheets: they agree for eight elements and differ for four (miniCAST,
-  MoonFall, VIPER, PROMISE), as `docs/PLAN.md` and the table above say.
+  element sheets: they agree for nine elements and differ for three (MoonFall,
+  VIPER, PROMISE), as `docs/PLAN.md` and the table above say.
 - NASA's spreadsheet has a column "Prospecting Rovers" (work on local resources
   from Phase 2) that the volume does not describe. The twin's IPEx excavator
   does that kind of work; NASA does not say they are the same, so the twin does
@@ -115,7 +115,7 @@ changes every few months.
 - Sources other than NASA's December documents and its user's guide were read
   through a summarising tool, so fine wording may differ from the page. Each
   number in `data/` was copied as the tool quoted it.
-- On 25 December 2026 all 195 source addresses were asked for by program. 186
+- On 25 December 2026 all 189 source addresses were asked for by program. 180
   answered. Nine did not, and none of them is known to be gone: five refuse
   programs (`spaceflightnow-moon-base`, `spaceflightnow-ltv`,
   `spaceflightnow-griffin-1-2026`, `phys-esa-seats`, `jgr-connecting-ridge`),

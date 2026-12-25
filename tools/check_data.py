@@ -6,7 +6,7 @@ the Moon, every id that one file uses is defined in another.
     tools/check_data.py --strict     also fail when hardware or its model is missing
     tools/check_data.py --self-test  show that broken data is caught
 """
-import copy, glob, json, sys
+import copy, glob, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -88,6 +88,11 @@ def check(data, strict=False):
         if m["year"] is not None and not 2020 <= m["year"] <= 2045: errors.append(f"{w}: year {m['year']} is out of range")
         if m["phase"] not in (None, 1, 2, 3): errors.append(f"{w}: phase {m['phase']} is not 1, 2 or 3")
         if m["lander"]: known_hardware(w, m["lander"])
+        first = re.search(r"\d{4}", str(m["date"]))           # the year of the timeline is the first year the date names
+        if first and m["year"] != int(first.group(0)): errors.append(f"{w}: the date '{m['date']}' begins in {first.group(0)}, but the year is {m['year']}")
+        span = {p["id"]: (p["from"], p["to"]) for p in data["phases"]["phases"]}.get(m["phase"])
+        if span and m["year"] is not None and not span[0] <= m["year"] <= span[1]:
+            errors.append(f"{w}: is counted in phase {m['phase']} ({span[0]} to {span[1]}), but flies in {m['year']}")
 
     plan = data["phases"]["plan"]
     for part in ("totals", "site", "pace", "gateway"): sources(f"plan {part}", plan[part])
@@ -96,13 +101,28 @@ def check(data, strict=False):
     for p in plan["partners"]:
         sources(f"plan partner {p['who']}", p)
         if p["who"] not in agencies: errors.append(f"plan partner '{p['who']}' is not in data/agencies.json")
-    for p in data["phases"]["phases"]:
+    phases = data["phases"]["phases"]
+    for p in phases:
         w = f"phase {p['id']}"
         sources(w, p)
         if p["from"] > p["to"]: errors.append(f"{w}: ends before it begins")
         for item in p["delivers"]:
             sources(f"{w} delivers {item['hardware']}", item)
             known_hardware(w, item["hardware"])
+            if item["count"] is not None and (not isinstance(item["count"], int) or item["count"] < 1):
+                errors.append(f"{w} delivers {item['hardware']}: the count {item['count']} is not a whole number of one or more")
+    for a, b in zip(phases, phases[1:]):
+        if b["from"] < a["to"] or b["id"] != a["id"] + 1: errors.append(f"phase {b['id']}: does not follow phase {a['id']} (it begins in {b['from']}, phase {a['id']} ends in {a['to']})")
+    totals = plan["totals"]                                 # the plan's totals are the sums of its phases
+    for key in ("launches", "landings"):
+        if sum(p[key] for p in phases) != totals[key]: errors.append(f"plan totals: {totals[key]} {key}, but the phases add up to {sum(p[key] for p in phases)}")
+    if abs(sum(p["payload_to_surface_kg"] for p in phases) / 1000 - totals["payload_to_surface_t"]) > 1:
+        errors.append(f"plan totals: {totals['payload_to_surface_t']} t to the surface, but the phases add up to {sum(p['payload_to_surface_kg'] for p in phases) / 1000:g} t")
+    for h in data["hardware"]:
+        if h.get("phase") not in (None, 1, 2, 3): errors.append(f"hardware {h['id']}: phase {h['phase']} is not 1, 2 or 3")
+        delivered_in = [p["id"] for p in phases if h["id"] in [d["hardware"] for d in p["delivers"]]]
+        if h.get("phase") is not None and delivered_in and h["phase"] != delivered_in[0]:
+            errors.append(f"hardware {h['id']}: its phase is {h['phase']}, but data/phases.json first delivers it in phase {delivered_in[0]}")
     # a page number belongs to one of the record's own sources; an element names a source that exists
     def paged(where, record):
         for key in record.get("pages", {}):
@@ -143,6 +163,12 @@ def self_test():
         broken(lambda d: d["missions"]["missions"][0].update(who=["nobody"]), "is not in data/agencies.json"),
         broken(lambda d: d["phases"]["phases"][0]["goals"][0].update(pages={"made-up": "1"}), "which is not among its sources"),
         broken(lambda d: next(h for h in d["hardware"] if h.get("element"))["element"].update(source="made-up"), "its element names the source"),
+        broken(lambda d: next(m for m in d["missions"]["missions"] if m["year"] == 2027).update(date="2031"), "but the year is"),
+        broken(lambda d: next(m for m in d["missions"]["missions"] if m["year"] == 2027).update(phase=3), "but flies in 2027"),
+        broken(lambda d: d["phases"]["phases"][1].update({"from": 2040, "to": 2041}), "does not follow phase"),
+        broken(lambda d: d["phases"]["plan"]["totals"].update(launches=99), "but the phases add up to 81"),
+        broken(lambda d: d["phases"]["phases"][0]["delivers"][0].update(count=-3), "is not a whole number of one or more"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "landing-pad").update(phase=3), "first delivers it in phase 2"),
         broken(lambda d: next(h for h in d["hardware"] if (h.get("element") or {}).get("allocated"))["element"]["allocated"].update(phases=[4]), "its element's allocation needs"),
     ]
     return all(results)

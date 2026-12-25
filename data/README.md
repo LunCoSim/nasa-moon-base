@@ -27,8 +27,10 @@ date, a position or a size. `tools/check_data.py` checks them.
 - `position` is `"published"` when a source gives the coordinates of the site
   itself, `"feature"` when they are the catalogue position of the named crater
   or mountain, `"estimated"` when read off a published map.
-- `date` is as precise as the source: `"2028"`, `"2028-03"` or `"2026-11-14"`.
-  `year` is the number used by the timeline.
+- `date` is as precise as the source: `"2028"`, `"2028-03"` or `"2026-11-14"`;
+  a span is `"2031-2035"`, a mission that is over may say `"ended 2026-07-09"`,
+  and one with no date says `"no date"` and has a `year` of null. `year` is the
+  number used by the timeline: the first year the date names.
 - `status` is one of `landed`, `failed`, `flown`, `in-flight`, `planned`,
   `proposed`, `cancelled`.
 - `who` and `maker` are lists of ids from `agencies.json`.

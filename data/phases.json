@@ -372,6 +372,15 @@
       "nasa-artemis-iv"
      ],
      "note": "Two of the four crew go down to the surface"
+    },
+    {
+     "hardware": "ipex-excavator",
+     "count": 1,
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-ipex"
+     ],
+     "note": "The first excavator, on Blue Ghost Mission 4 to the rim of Haworth crater, no earlier than 2029; it does not come to the base"
     }
    ],
    "also": [

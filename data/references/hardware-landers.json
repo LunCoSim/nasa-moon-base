@@ -1,12 +1,4 @@
 {
-  "wikipedia-blue-moon": {
-    "title": "Blue Moon (spacecraft)",
-    "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Blue_Moon_(spacecraft)",
-    "date": "2026",
-    "read": "2026-12-25",
-    "used_for": "Blue Moon Mark 1: 8.05 m tall, 3.08 m in diameter, 21,350 kg fuelled, up to 3.0 t to the surface, one BE-7 engine of 44 kN burning liquid hydrogen and liquid oxygen. Blue Moon Mark 2: 16 m tall, 16,000 kg dry, more than 45,000 kg at launch, three BE-7 engines, up to 4 astronauts, cargo version with 20 t reusable or 30 t one-way, fits a 7 m fairing."
-  },
   "gizmodo-blue-moon-mk1-2025": {
     "title": "Blue Origin Shows Off Its MK1 Lunar Lander - and It's Way Bigger Than Apollo's",
     "publisher": "Gizmodo (Ellyn Lapointe)",
@@ -87,14 +79,6 @@
     "read": "2026-12-25",
     "used_for": "Griffin is low and squat with the rover on top; the rover drives off over a fixed ramp; launch in January 2027 on a Falcon Heavy."
   },
-  "wikipedia-griffin-mission-one": {
-    "title": "Griffin Mission One",
-    "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Griffin_Mission_One",
-    "date": "2026",
-    "read": "2026-12-25",
-    "used_for": "Griffin is a 1,265 kg lander (the article does not say whether with or without propellant); launch no earlier than January 2027."
-  },
   "wikimedia-griffin-render": {
     "title": "Artist's rendering of Astrobotic's Griffin Mission One lunar lander on the surface of the Moon",
     "publisher": "Astrobotic, via Wikimedia Commons",
@@ -151,14 +135,6 @@
     "read": "2026-12-25",
     "used_for": "Firefly now offers up to 240 kg to the surface and more than 400 W for payloads on Blue Ghost."
   },
-  "wikipedia-blue-ghost": {
-    "title": "Firefly Aerospace Blue Ghost",
-    "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Firefly_Aerospace_Blue_Ghost",
-    "date": "2026",
-    "read": "2026-12-25",
-    "used_for": "Blue Ghost: four carbon composite landing legs, LEROS 4-ET main engine, eight Spectre thrusters; mission 2 in late 2026, mission 3 in 2028, mission 4 in 2029 at the rim of Haworth crater."
-  },
   "wikimedia-blue-ghost-render": {
     "title": "Blue Ghost Mission 1 rendering",
     "publisher": "Firefly Aerospace and NASA, via Wikimedia Commons",
@@ -166,14 +142,6 @@
     "date": "2024",
     "read": "2026-12-25",
     "used_for": "Outline of Blue Ghost: a gold-foil box, a solar panel on its side, a dish antenna on the top deck, a leg at each corner with a round footpad."
-  },
-  "wikipedia-starship-hls": {
-    "title": "Starship HLS",
-    "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Starship_HLS",
-    "date": "2026",
-    "read": "2026-12-25",
-    "used_for": "Starship HLS: 52 m tall, 9 m in diameter, mass 100,000 kg, crew of 2 to 4, three Raptor and three Raptor Vacuum engines burning methane and liquid oxygen, landing engines in the mid-body, a band of solar panels around the hull, no heat shield or fins; a cargo version (human-class delivery lander) expected by Artemis VII; Artemis IV in early 2028 is the first crewed landing."
   },
   "nasa-hls": {
     "title": "Human Landing System",
@@ -303,14 +271,6 @@
     "read": "2026-12-25",
     "used_for": "Outline of Lanyue: a white upright cabin with a square hatch, four yellow outriggers that each carry an engine, legs between them, a ladder, silver tanks. Proportions only: no size is published."
   },
-  "wikipedia-change-7": {
-    "title": "Chang'e 7",
-    "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Chang%27e_7",
-    "date": "2026-12-10",
-    "read": "2026-12-25",
-    "used_for": "Chang'e-7: 8,200 kg at launch for the orbiter, lander, rover and hopping probe together; launch now planned for 2027 after the August 2026 date was called off; landing near the rim of Shackleton crater."
-  },
   "gunter-change-7": {
     "title": "Chang'e 7 (CE 7)",
     "publisher": "Gunter's Space Page",
@@ -342,14 +302,6 @@
     "date": "2026-12-14",
     "read": "2026-12-25",
     "used_for": "Nova-D is Intuitive Machines' medium cargo lander, selected for its fifth mission, delivering about 500 kg. No size or mass is given. The heavy lander of 1,500 to 2,500 kg is now called Super Nova."
-  },
-  "nasa-im-5-2026": {
-    "title": "NASA Selects Intuitive Machines to Deliver Artemis Science, Tech to Moon",
-    "publisher": "NASA",
-    "url": "https://www.nasa.gov/missions/artemis/clps/nasa-selects-intuitive-machines-to-deliver-artemis-science-tech-to-moon/",
-    "date": "2026-03-27",
-    "read": "2026-12-25",
-    "used_for": "IM-5 lands in the south pole region in 2030 with seven NASA payloads of 75 kg in total; the picture of Nova-D gives the outline: a low wide drum of black solar panels in orange frames, a black tapered section with one engine below, four widely splayed legs, a dish and a mast on the deck."
   },
   "motley-fool-nova-d-2026": {
     "title": "Intuitive Machines Stock Went to the Moon Today",

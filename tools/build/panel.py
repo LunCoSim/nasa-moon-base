@@ -6,7 +6,7 @@
     python3 tools/build/panel.py --check       exit 1 when ui/panel_index.json is out of date
 
 The panel (sim/scripts/panel.rhai, ui/panel*.html) reads data/missions.json,
-sites.json, agencies.json and phases.json itself, each time a scene opens. Two
+sites.json, agencies.json and phases.json itself, each time a scene opens. Three
 things a script cannot do are done here and written to ui/panel_index.json:
 
   - number the sources as docs/REFERENCES.md does (a script cannot list the

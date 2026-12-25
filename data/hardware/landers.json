@@ -47,7 +47,7 @@
         }
       },
       "sources": [
-        "wikipedia-blue-moon",
+        "wiki-blue-moon",
         "gizmodo-blue-moon-mk1-2025",
         "nasa-clps-ct-3",
         "wikimedia-blue-moon-mk1-photo"
@@ -103,7 +103,7 @@
         "spacepolicyonline-griffin-moon-base-ii-2026",
         "spaceflightnow-griffin-1-2026",
         "aerospace-america-griffin-1-2026",
-        "wikipedia-griffin-mission-one",
+        "wiki-griffin-1",
         "wikimedia-griffin-render"
       ],
       "note": "Built by Astrobotic, which Voyager Technologies bought in 2026. The width and height are the labels 4.5 M and 2.0 M on two pictures of Astrobotic's page, which does not say what they measure: taken as the span of the legs and the height without payload. The length is assumed equal to the width. The rover ramps are modelled folded on the deck, so that the footprint stays that of the legs. Propellants and layout are from the 2021 user's guide, which listed five main engines; Astrobotic's page now says seven."
@@ -208,7 +208,7 @@
         "astronomy-blue-ghost-2025",
         "sciam-blue-ghost-2025",
         "firefly-blue-ghost",
-        "wikipedia-blue-ghost",
+        "wiki-blue-ghost",
         "wikimedia-blue-ghost-render"
       ],
       "note": "The 3.5 m is the span across the landing legs; the length is assumed equal to it. The payload of 150 kg is that of Mission 1; Firefly now offers up to 240 kg."
@@ -260,7 +260,7 @@
         }
       },
       "sources": [
-        "wikipedia-starship-hls",
+        "wiki-starship-hls",
         "nasa-hls",
         "wikimedia-starship-hls-render"
       ],
@@ -313,7 +313,7 @@
         }
       },
       "sources": [
-        "wikipedia-blue-moon",
+        "wiki-blue-moon",
         "nasa-blue-moon-training-cabin-2026",
         "wikimedia-blue-moon-mk2-render"
       ],
@@ -377,7 +377,7 @@
       ],
       "component": "sim/components/change-7.usda",
       "sources": [
-        "wikipedia-change-7",
+        "wiki-change-7",
         "gunter-change-7",
         "planetary-change-7",
         "wikimedia-change-7-art"
@@ -463,7 +463,7 @@
       },
       "sources": [
         "intuitive-machines-nova-d",
-        "nasa-im-5-2026",
+        "nasa-im5-award",
         "motley-fool-nova-d-2026",
         "wikipedia-nova-c"
       ],

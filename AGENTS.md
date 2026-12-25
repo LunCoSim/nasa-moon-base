@@ -21,11 +21,12 @@ runbook for each kind of work.
 - Do not edit `.usda` files as text. Change the builder and run
   `LUNCOSIM=/path/to/luncosim tools/build.sh`; it saves through LunCoSim's
   document API.
-- Every fact in `data/` names its sources by their number in
-  `docs/REFERENCES.md`. A number without a source is an assumption: list it in
+- Every fact in `data/` names its sources by their key in
+  `data/references/*.json`; `docs/REFERENCES.md` lists and numbers them. A number without a source is an assumption: list it in
   `docs/MODEL.md`.
 - Positions come from `data/sites.json`. Do not type a latitude or longitude
   into a builder or a script.
+- A fresh clone has no terrain: run `tools/get_terrain.sh` once.
 - Run `tools/test.sh` before every commit.
 - Look at a picture after every visible change: a headless check does not show
   that a scene looks right.

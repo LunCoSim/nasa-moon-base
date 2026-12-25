@@ -62,7 +62,7 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "32 km across.",
+   "note": "33 km across.",
    "diameter_km": 32.71
   },
   {
@@ -101,7 +101,7 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "39 km across.",
+   "note": "42 km across.",
    "diameter_km": 42.48
   },
   {
@@ -128,7 +128,7 @@
    "sources": [
     "usgs-gazetteer"
    ],
-   "note": "About 100 km across; LCROSS struck here in 2009 and found water.",
+   "note": "About 101 km across; LCROSS struck here in 2009 and found water.",
    "diameter_km": 100.58
   },
   {

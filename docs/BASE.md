@@ -50,7 +50,7 @@ The central region has five zones within 1.7 km of the pin:
 | Habitation | At the pin, 150 m round it | 1,553 to 1,561 m | The first lander, the terrain vehicles, later the pressurised rover, the radio tower, the habitats and the people |
 | Scouting | 330 m west | 1,529 to 1,545 m | VIPER, PROMISE and the four MoonFall drones |
 | Power | 600 m south | 1,582 to 1,594 m | Three solar towers and two radioisotope stations |
-| Landing zone | 1.2 to 1.7 km north | 1,487 to 1,498 m | A crew lander of each provider; later two pads with berms and two cargo landers |
+| Landing zone | 1.2 to 1.7 km north | 1,487 to 1,498 m | A crew lander of each provider; from Phase 2 two pads with berms and the two excavators that build them |
 | Reactor | 1.3 km south-east | 1,621 to 1,622 m | Lunar Reactor-1; a second unit in Phase 3 |
 
 Farther out, as NASA's figure and layouts ask:
@@ -103,7 +103,7 @@ landers inside the future habitation region.
 
 Where the terrain decided: the landing zone is the nearest flat bench more than
 1 km from the pin; it lies about 65 m lower than the base, so that even the top
-of a 52 m Starship is below the foot of every solar tower. The reactor stands on
+of a 52 m Starship is below the foot of every solar tower of the central region. The reactor stands on
 the nearest flat spot behind a rise: the ground between it and the habitats is 4
 to 10 m above the line of sight.
 
@@ -183,7 +183,7 @@ terrain; it does not need LunCoSim. For each phase it checks that:
   once anything stands there, and no lander's shadow can reach a solar tower.
 
 `--table` prints the height and slope under each item. `--self-test` breaks a
-copy of the layout in twenty ways and fails unless each is reported.
+copy of the layout in twenty-two ways and fails unless each is reported.
 
 ## The tests
 
@@ -216,7 +216,7 @@ behind them, so the hardware itself is lit.
 
 ## The pictures
 
-`media/base_phase<N>.jpg` is the Overview camera, 2.3 km west of the base and
+`media/base_phase<N>.jpg` is the Overview camera, 1.9 km west of the base and
 950 m up. `media/base_phase<N>_ground.jpg` is the Ground camera, a person's view
 from the south edge of the habitation zone. `media/base_phase<N>_habitation.jpg`
 is the Habitation camera; `media/base_phase3_scouting.jpg` and

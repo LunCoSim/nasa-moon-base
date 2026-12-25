@@ -131,7 +131,7 @@
    "specs": {"power_kw": 10, "storage_kwh": 360},
    "assumed": ["height_m", "width_m", "length_m"],
    "component": "sim/components/solar-station.usda",
-   "element": {"name": "Mini-Communications and Solar Tower (miniCAST)", "phases": [2], "source": "nasa-vol02-moon-base", "page": "87", "allocated": {"name": "miniCAST", "phases": [2], "source": "nasa-lunar-decomposition-2026", "note": "The Phase 3 sheet keeps its column but allocates it nothing."}, "note": "A combined upright solar array and communications relay."},
+   "element": {"name": "Mini-Communications and Solar Tower (miniCAST)", "phases": [2], "source": "nasa-vol02-moon-base", "page": "87", "allocated": {"name": "miniCAST", "phases": [2], "source": "nasa-lunar-decomposition-2026", "note": "The Phase 3 sheet keeps its column but allocates it nothing."}, "note": "A combined upright solar array and communications relay. The volume ticks Phase 2 only; the twin also adds towers in Phase 3, for the two remote regions the volume's Phase 3 layout shows with power of their own (page 19)."},
    "sources": ["nasa-ignition-slides", "nasa-architecture-update-2026", "payload-minicast", "nasa-vsat-2021"],
    "note": "A tall mast with an upright solar array that turns to follow the Sun, which stays near the horizon at the pole. The plan asks for more than 10 kW in sunlight and 360 kWh stored for the dark. NASA's miniCAST (Mini-Communications and Solar Tower) is the first step. No size of it is published: the height is the 32 feet NASA asked of its vertical solar array masts in 2021, the rest is assumed."
   },
@@ -239,7 +239,7 @@
    "name": "Prepared landing surface with berms",
    "maker": ["nasa"],
    "kind": "pad",
-   "phase": 3,
+   "phase": 2,
    "height_m": 2.5,
    "width_m": 50.0,
    "length_m": 50.0,

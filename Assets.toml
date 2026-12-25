@@ -8,10 +8,10 @@
 # is 16 bits; the label next to it says height in metres = sample * 0.5, above a
 # sphere of radius 1,737,400 m. Sources: data/references/terrain.json.
 #
-# LunCoSim downloads a source the first time a scene needs it (it asks first),
-# checks the sha256, and prepares the crop named under `process` into this
-# folder's `.cache/terrain/<name>/`. Nothing here is committed to the
-# repository. The scenes address a prepared terrain as `@terrain/<name>@`.
+# LunCoSim downloads a source when it is asked to (tools/get_terrain.sh, or
+# Settings > Data & libraries in a window), checks the sha256, and prepares the
+# crop named under `process` into this folder's `.cache/terrain/<name>/`.
+# Nothing here is committed to the repository. The scenes address a prepared terrain as `@terrain/<name>@`.
 #
 # `tools/build/sites.py` reads the crops below (centre, width, samples) to place
 # the pins and the cameras, so a crop is changed here and nowhere else.

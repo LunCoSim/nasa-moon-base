@@ -266,6 +266,20 @@ def Xform "World" (
                 double3 xformOp:rotateXYZ = (-171.29256, 69.74343, -170.23061)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
             }
+            def Xform "Container1" (
+                prepend references = @../components/cargo-container.usda@
+            )
+            {
+                custom string moonbase:hardware = "cargo-container"
+                custom int moonbase:phase = 3
+                custom string moonbase:zone = "Habitation"
+                custom string moonbase:from = "phase 3 of the plan"
+                custom string moonbase:assumed = "position, count"
+                custom string moonbase:note = "Two containers stand for the supplies of Phase 3."
+                double3 xformOp:translate = (171.9566, 1560.46745, -3560.05254)
+                double3 xformOp:rotateXYZ = (-1.12312, -19.98706, 1.40493)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+            }
             def Xform "Container2" (
                 prepend references = @../components/cargo-container.usda@
             )
@@ -275,21 +289,7 @@ def Xform "World" (
                 custom string moonbase:zone = "Habitation"
                 custom string moonbase:from = "phase 3 of the plan"
                 custom string moonbase:assumed = "position, count"
-                custom string moonbase:note = "Two more containers stand for the supplies of Phase 3."
-                double3 xformOp:translate = (171.9566, 1560.46745, -3560.05254)
-                double3 xformOp:rotateXYZ = (-1.12312, -19.98706, 1.40493)
-                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
-            }
-            def Xform "Container3" (
-                prepend references = @../components/cargo-container.usda@
-            )
-            {
-                custom string moonbase:hardware = "cargo-container"
-                custom int moonbase:phase = 3
-                custom string moonbase:zone = "Habitation"
-                custom string moonbase:from = "phase 3 of the plan"
-                custom string moonbase:assumed = "position, count"
-                custom string moonbase:note = "As Container2."
+                custom string moonbase:note = "As Container1."
                 double3 xformOp:translate = (143.9566, 1559.50121, -3556.05254)
                 double3 xformOp:rotateXYZ = (-1.67804, -19.95863, 3.00518)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]

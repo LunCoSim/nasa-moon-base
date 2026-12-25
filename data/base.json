@@ -919,6 +919,17 @@
       "wiki-griffin-1",
       "nasa-update-rovers-landers"
      ]
+    },
+    {
+     "hardware": "ipex-excavator",
+     "why": "It flies on Blue Ghost Mission 4 to the rim of Haworth crater.",
+     "missions": [
+      "blue-ghost-m4"
+     ],
+     "sources": [
+      "nasa-moonbase-phases",
+      "nasa-ipex"
+     ]
     }
    ]
   },
@@ -1460,7 +1471,7 @@
      "note": "Canada's cargo rover."
     },
     {
-     "name": "Container2",
+     "name": "Container1",
      "hardware": "cargo-container",
      "zone": "Habitation",
      "east_m": 50,
@@ -1478,13 +1489,13 @@
       "position",
       "count"
      ],
-     "note": "Two more containers stand for the supplies of Phase 3.",
+     "note": "Two containers stand for the supplies of Phase 3.",
      "pages": {
       "nasa-vol02-moon-base": "60, 63"
      }
     },
     {
-     "name": "Container3",
+     "name": "Container2",
      "hardware": "cargo-container",
      "zone": "Habitation",
      "east_m": 22,
@@ -1502,7 +1513,7 @@
       "position",
       "count"
      ],
-     "note": "As Container2.",
+     "note": "As Container1.",
      "pages": {
       "nasa-vol02-moon-base": "60, 63"
      }

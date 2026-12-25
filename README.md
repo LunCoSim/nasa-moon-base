@@ -162,18 +162,24 @@ the full tables with crews, payloads and sources are in [docs/PLAN.md](docs/PLAN
    luncosim --scene nasa-moon-base/sim/scenes/south_pole.usda
    ```
 
-The first time, the maps need two elevation maps from NASA's Planetary Data
-System (231 MB). LunCoSim does not fetch them by itself: the scene stays on
-"Scene loading" and the status line says "Scene data required". Open
-**Settings > Data & libraries** and download the two entries named "NASA LOLA
-south pole elevation". They are fetched, checked and prepared in about a
-minute, and the map appears.
+The first time, the scenes need two elevation maps from NASA's Planetary Data
+System (231 MB). Fetch them once, before opening the twin:
+
+```sh
+LUNCOSIM=/path/to/luncosim nasa-moon-base/tools/get_terrain.sh
+```
+
+It takes about a minute. Without it LunCoSim does not fetch them by itself: the
+scene stays on "Scene loading" and the status line says "Scene data required".
+The same can be done by hand in **Settings > Data & libraries**: download the
+two entries named "NASA LOLA south pole elevation".
 
 ![The twin as it opens: the south pole, the pins with their names, and the panel on 2026](media/south_pole_window.jpg)
 
-Tested with `luncosim 0.6.0-dev (a1b0458b)` on Linux, from a fresh clone: the
-twin validates, the default scene opens with its pins, names and panel, and the
-base scenes open from the panel's buttons.
+Tested with `luncosim 0.6.0-dev (a1b0458b)` on Linux, from a fresh clone:
+`tools/get_terrain.sh` prepares the terrain in under a minute, `tools/test.sh`
+passes, the default scene opens with its pins, names and panel, and the base
+scenes open from the panel's buttons.
 
 ## Change it
 
@@ -181,6 +187,7 @@ All facts are in `data/*.json`; the scenes, the panel and the pages in `docs/`
 are made from them.
 
 ```sh
+LUNCOSIM=/path/to/luncosim tools/get_terrain.sh  # once: fetch and prepare the terrain
 LUNCOSIM=/path/to/luncosim tools/build.sh    # regenerate pages, panel index and every scene
 LUNCOSIM=/path/to/luncosim tools/test.sh     # data checks, validation and the verification cases
 ```

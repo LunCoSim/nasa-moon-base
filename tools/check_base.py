@@ -176,13 +176,17 @@ def check(data, ground=None):
             origin = item.get("from", {})
             if "mission" in origin:
                 for m in origin["mission"] if isinstance(origin["mission"], list) else [origin["mission"]]:
-                    if m not in data["missions"]: errors.append(f"{w}: mission '{m}' is not in data/missions.json")
-                    elif data["missions"][m]["site"] not in (None, base["site"]):
+                    if m not in data["missions"]: errors.append(f"{w}: mission '{m}' is not in data/missions.json"); continue
+                    if data["missions"][m]["site"] not in (None, base["site"]):
                         errors.append(f"{w}: mission '{m}' goes to {data['missions'][m]['site']}, not to this site")
+                    if (data["missions"][m].get("phase") or 0) > p:      # nothing stands before the mission that brings it
+                        errors.append(f"{w}: mission '{m}' belongs to phase {data['missions'][m]['phase']}, later than this one")
             if "delivers" in origin:
                 q = data["phases"].get(origin["delivers"])
                 if q is None or item["hardware"] not in [d["hardware"] for d in q["delivers"]]:
                     errors.append(f"{w}: phase {origin['delivers']} does not deliver '{item['hardware']}' in data/phases.json")
+                if isinstance(origin["delivers"], int) and origin["delivers"] > p:
+                    errors.append(f"{w}: is said to come with phase {origin['delivers']}, later than this one")
             if "also" in origin and origin["also"] not in plan["also"]: errors.append(f"{w}: '{origin['also']}' is not under 'also' of phase {p} in data/phases.json")
             if not ({"mission", "delivers", "also"} & set(origin)): errors.append(f"{w}: 'from' names no mission and no entry of data/phases.json")
 
@@ -332,7 +336,8 @@ def self_test():
         return best
     def broken(what, change, expect):
         data = copy.deepcopy(good); change(data)
-        hit = any(expect in e for e in check(data, ground))
+        parts = expect if isinstance(expect, tuple) else (expect,)      # every part must be in one message
+        hit = any(all(x in e for x in parts) for e in check(data, ground))
         print("PASS caught:" if hit else "FAIL missed:", what); return hit
     hab = good["base"]["zones"]["Habitation"]
     def to_steep(d):
@@ -349,10 +354,14 @@ def self_test():
     def extra(d):
         i = copy.deepcopy(named(d, "moonfall-drone")); i.update(name="DroneFive", east_m=i["east_m"] + 15); d["base"]["phases"][0]["adds"].append(i)
     def unknown(d): named(d, "viper")["hardware"] = "no-such-rover"
+    def early(d):
+        i = named(d, "habitat-mph")
+        for ph in d["base"]["phases"]: ph["adds"] = [x for x in ph["adds"] if x is not i]
+        d["base"]["phases"][0]["adds"].append(i)
     results = [
         broken("a habitat on the steepest ground nearby", to_steep, "the ground slopes"),
         broken("a crew lander 280 m from the habitats", lander_at_base, "landing place"),
-        broken("the reactor 300 m from the habitats", reactor_at_base, "the rule asks for"),
+        broken("the reactor 300 m from the habitats", reactor_at_base, ("reactor", " m from ", "the rule asks for")),
         broken("a reactor that people can see", reactor_in_sight, "is in sight of"),
         broken("two habitats in the same place", overlap, "their footprints need"),
         broken("a phase without the VIPER rover NASA lists", drop, "the scene has 0"),
@@ -369,6 +378,8 @@ def self_test():
         broken("a remote region 1 km from the pin", lambda d: d["base"]["zones"]["RemoteSouth"].update(east_m=0, north_m=-1000), "remote region RemoteSouth is"),
         broken("a remote region without power of its own", lambda d: d["base"]["phases"][1].update(adds=[i for i in d["base"]["phases"][1]["adds"] if i["name"] != "SouthPower"]), "no power of its own"),
         broken("a solar tower in a lander's shadow", lambda d: item(d, "RidgeTopPower").update(east_m=3430), "can reach the solar tower"),
+        broken("a habitat standing two phases before its mission", early, "later than this one"),
+        broken("a landing pad of Phase 2 said to come with Phase 3", lambda d: named(d, "landing-pad").update({"from": {"delivers": 3}}), "is said to come with phase 3"),
         broken("leaving out a lander that NASA sends to this site", lambda d: d["base"]["phases"][0]["not_drawn"].append({"hardware": "blue-moon-mk1", "why": "test", "sources": ["nasa-moonbase-phases"], "missions": []}), "so it must be drawn"),
     ]
     return all(results)
