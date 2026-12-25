@@ -717,10 +717,6 @@ def gallery(view="All", only=None, without=(), shown=None, extra="", up="../", d
         cams += camera(name, *poses[name])
     if only: poses[view] = frame(spots, lift=0.22, side=0.55, margin=1.02)   # a few items alone, seen closer: for checking the models and for pictures
     if only or view != VIEWS[0]: cams = camera("AShot", *poses[view]) + cams   # a picture through another view: a camera that sorts first
-    else:                                                           # the camera the user flies starts at the first view: left to itself LunCoSim
-        here, look = poses[VIEWS[0]]                                # stands back to see the whole floor, and the models are a dot on it
-        cams += prim("Camera", "Avatar", f"uniform bool lunco:avatar = true\ndouble3 lunco:cameraLookAt = {vec(look)}\nfloat focalLength = {num(FOCAL)}\n" + xform(here),
-                     ["LunCoCameraAPI", "LunCoAvatarAPI"], refs="@lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>")
     body += cams
     if extra: return layer("World", prim("Xform", "World", body + extra), doc)
     if not only:                                                    # the twin's panel (years, missions, views), as in every scene a viewer opens

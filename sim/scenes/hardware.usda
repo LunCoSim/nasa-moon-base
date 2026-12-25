@@ -620,17 +620,6 @@ def Xform "World"
         double3 xformOp:translate = (47.24876, 95.92014, 83.84482)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
-    def Camera "Avatar" (
-        prepend apiSchemas = ["LunCoCameraAPI", "LunCoAvatarAPI"]
-        prepend references = @lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>
-    )
-    {
-        uniform bool lunco:avatar = true
-        double3 lunco:cameraLookAt = (-4.47725, 13.58147, -41.80756)
-        float focalLength = 24.0
-        double3 xformOp:translate = (46.84563, 99.11962, 129.26872)
-        uniform token[] xformOpOrder = ["xformOp:translate"]
-    }
     def Scope "Panel" (
         prepend apiSchemas = ["LunCoProgramAPI"]
     )

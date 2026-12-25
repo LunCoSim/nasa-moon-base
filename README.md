@@ -37,6 +37,18 @@ do, from the same row of buttons). All vehicles
 steer like a tank. Level ground at the pole looks speckled: LunCoSim adds
 that ground detail itself.
 
+In a window the **Hardware** button sometimes fails: LunCoSim says "The
+simulation stopped ... hardware.usda could not be prepared" and stays in the
+scene it was in. In 46 tries from other scenes it failed 27 times, mostly
+whole sessions at a time; version 0.3.0 does it too (2 of 8), and without a
+window it never happened (5 of 5 opened). The cause is not found and LunCoSim's message does not give
+it. If it happens, close LunCoSim and open that scene by itself, which worked
+every time:
+
+```sh
+luncosim --scene nasa-moon-base/sim/scenes/hardware.usda
+```
+
 ## The facts
 
 The facts were read on 25 December 2026. Three of them shape everything else:

@@ -126,6 +126,13 @@ fn scene_vehicles() {
     out
 }
 
+// Put the camera the user flies where a camera of the scene stands, looking the same way, and look through it:
+// the user goes on from the view they had.
+fn stand_at(name) {
+    let c = find_path("/World/" + name);
+    if known(c) { cmd("MoveAvatarToCamera", #{ camera: c }); } else { cmd("ObserveAvatar", #{}); }
+}
+
 // Give the vehicle that is driven back: the user's camera is free again, and the vehicle holds its brake.
 // LunCoSim does not put a brake back by itself when control is given up.
 fn let_go() {
@@ -415,7 +422,17 @@ fn render() {
 
     // The cameras of this scene: a press looks through one; "Fly freely" gives the camera back to the user.
     let cams = [];
-    if this.cameras.len() == 0 { this.cameras = scene_cameras(); }      // the scene may load after the panel
+    if this.cameras.len() == 0 {                                        // the scene may load after the panel
+        this.cameras = scene_cameras();
+        // A scene without a camera of its own for the user (the gallery) would start wherever LunCoSim puts one:
+        // so far back that the whole floor is in view and the models are a dot. Start looking through the scene's
+        // first camera; "Fly freely" then lets the user go on from there. (The user's camera cannot be moved
+        // there now: LunCoSim makes it after the scene, and says "no local avatar to move" before that.)
+        if this.cameras.len() > 0 && !known(find_path(AVATAR)) {
+            cmd("SetActiveCamera", #{ name: this.cameras[0] });
+            this.camera = this.cameras[0];
+        }
+    }
     if this.cameras.len() > 0 {
         cams.push(chip(FLY, "Fly freely", "plan.camera", this.camera == "", true, ""));
         for name in this.cameras { cams.push(chip(name, spaced(name), "plan.camera", this.camera == name, true, "")); }
@@ -631,7 +648,11 @@ fn on_event(me, evt, ctx) {
             }
         }
         "plan.camera" => {
-            if key == FLY { this.let_go(); cmd("ObserveAvatar", #{}); this.camera = ""; }
+            if key == FLY {
+                this.let_go();
+                if this.camera != "" { this.stand_at(this.camera); } else { cmd("ObserveAvatar", #{}); }
+                this.camera = "";
+            }
             else if !this.cameras.contains(key) { this.message = "This scene has no camera '" + key + "'."; }
             else { cmd("SetActiveCamera", #{ name: key }); this.camera = key; }
         }
