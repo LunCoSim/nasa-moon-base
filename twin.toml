@@ -1,5 +1,5 @@
 name = "Moon Base Plan"
-version = "0.3.0"
+version = "0.4.0"
 description = "NASA's Moon Base plan on the real lunar south pole: every landing site pinned with who goes there and when, the base as it grows through the plan's three phases, and a model of each piece of hardware."
 
 [documents]
@@ -129,3 +129,27 @@ name = "MoonBasePlan::BodyThatFallsThroughFound"
 scene = "sim/scenes/tests/settle_falls_through.usda"
 script = "sim/scripts/tests/settle.rhai"
 verdict_channel = "BODIES_SETTLE"
+
+[[verification.cases]]
+name = "MoonBasePlan::VehiclesDrive"
+scene = "sim/scenes/tests/drive.usda"
+script = "sim/scripts/tests/drive.rhai"
+verdict_channel = "VEHICLES_DRIVE"
+
+[[verification.cases]]
+name = "MoonBasePlan::VehicleWithoutPowerFound"
+scene = "sim/scenes/tests/drive_no_power.usda"
+script = "sim/scripts/tests/drive.rhai"
+verdict_channel = "VEHICLES_DRIVE"
+
+[[verification.cases]]
+name = "MoonBasePlan::VehiclesDriveOnTerrain"
+scene = "sim/scenes/tests/drive_terrain.usda"
+script = "sim/scripts/tests/drive.rhai"
+verdict_channel = "VEHICLES_DRIVE"
+
+[[verification.cases]]
+name = "MoonBasePlan::PanelDrives"
+scene = "sim/scenes/tests/panel_drive.usda"
+script = "sim/scripts/tests/panel_drive.rhai"
+verdict_channel = "PLAN_PANEL_DRIVE"

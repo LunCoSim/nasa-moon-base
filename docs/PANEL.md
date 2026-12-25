@@ -7,13 +7,16 @@ goes where and when. It shows facts and moves the camera. It changes no file.
 
 Pictures: [the list](../media/panel.jpg), [a mission](../media/panel_mission.jpg),
 [the whole Moon](../media/panel_moon.jpg),
+[a base scene with its camera buttons](../media/panel_base.jpg), [at the wheel in the Drive view](../media/panel_drive.jpg),
 [the three phases](../media/panel_phases.jpg), [colours](../media/panel_colours.jpg).
 
 ## What it shows
 
 | Part | What it does |
 |---|---|
-| Views | Whole Moon, South pole, Base 1 to 3, Hardware. A press opens that scene. A scene that is not built is dimmed, and a press says so. |
+| Views | Whole Moon, South pole, Base 1 to 3, Hardware, Drive. A press opens that scene. A scene that is not built is dimmed, and a press says so. |
+| Cameras | One button for each camera of the open scene (in a base scene: Overview, Habitation, Habitats, Crew, From north, the zones, Regions). A press looks through it; "Fly freely" gives the camera back to you. The panel finds the cameras in the scene itself, so a scene with new cameras needs no change here. |
+| Vehicles | One button for each vehicle of the scene that can be driven: all eight in the Drive view, the two excavators in Base 2 and Base 3, none elsewhere. A press puts you at its wheel and the panel says the keys; "Fly freely" lets go and puts the vehicle's brake back on. The scene's builder lists them on `/World/Drivable`. |
 | Years | "before" (the years before 2025), 2025 to the last year of the plan, and "no date". Each button shows how many missions it has. The panel opens on the year the plan was announced. |
 | Only this year / Up to this year | Lists the missions of the chosen year, or every dated mission so far. |
 | Missions | Name, date as the source writes it, status, who (in the colour of the first organisation's group), lander, and where. Where is the site's name, or the region as the source words it. |

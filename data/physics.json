@@ -47,5 +47,68 @@
       "slope_share_of_tip"
     ],
     "note": "A margin of two against tipping; no source gives one."
+  },
+  "vehicles": {
+    "what": "The rules by which tools/build/rovers.py sizes the parts of a wheeled vehicle from its mass, its wheels and its top speed. The wheels' places and sizes come from the model, the mass from the record's `physics.mass_kg`, the top speed from `specs.speed_kmh` or `physics.drive.speed_kmh`. LunCoSim's components own the equations and every number not named here.",
+    "wheel_mass_share": 0.037,
+    "sag_share_of_radius": 0.12,
+    "damping_ratio": 0.5,
+    "rest_length_radii": 1.75,
+    "travel_radii": 0.5,
+    "stall_thrust_share_of_weight": 1.0,
+    "current_limit_share_of_stall": 0.5,
+    "gear_efficiency": 0.85,
+    "torque_rating_margin": 2.6,
+    "motor_no_load_rad_s": 2400,
+    "bus_v": 28,
+    "rolling_drag_share_of_load": 0.033,
+    "brake_torque_loads": 9.4,
+    "tire_longitudinal_stiffness_loads": 20,
+    "tire_lateral_stiffness_loads": 2.9,
+    "brake_holds_below": 0.9,
+    "step_s": 0.016666666666666666,
+    "spin_step_share": 0.5,
+    "luncosim_limits": {
+      "moi_kg_m2": 50,
+      "damping_n_m_s": 50,
+      "brake_n_m": 5000,
+      "tire_longitudinal_n": 30000,
+      "spring_n_m": 100000,
+      "damper_n_s_m": 20000,
+      "note": "The largest values LunCoSim's wheel reader accepts (its schema, physxSchema.usda). A number the rules would put above one takes the limit instead; only the 15 t pressurised rover reaches any."
+    },
+    "assumed": [
+      "wheel_mass_share",
+      "sag_share_of_radius",
+      "damping_ratio",
+      "rest_length_radii",
+      "travel_radii",
+      "stall_thrust_share_of_weight",
+      "current_limit_share_of_stall",
+      "gear_efficiency",
+      "torque_rating_margin",
+      "rolling_drag_share_of_load",
+      "brake_torque_loads",
+      "tire_longitudinal_stiffness_loads",
+      "tire_lateral_stiffness_loads",
+      "spin_step_share",
+      "brake_holds_below"
+    ],
+    "note": "No maker publishes these for its rover. Most are the proportions of LunCoSim's own 1000 kg skid rover, kept so that a 30 kg and a 15 t vehicle behave like that rover at their own size: a wheel with its motor and gear of 37 kg, a strut 1.75 wheel radii long, a tyre rated at the wheel's load, a brake of 9.4 times load times radius, bearing drag of 3.3 % of the load at top speed, a gear of 85 % efficiency rated at 2.6 times its stall torque, a damper at half of critical. Five are the twin's: the spring gives way by 12 % of the wheel radius under the standing load and stops after half a radius; the motors together push with the vehicle's lunar weight at standstill, and their current limit halves that; the axle's inertia is at least the motor's resistance to a change of speed times the step, divided by spin_step_share, or LunCoSim's motor and wheel, which exchange torque and speed once a step, overshoot; and the vehicle is the record's component only if m h^2 / I is below brake_holds_below about both level axes (m the mass, h the height of the centre of mass, I the moment of inertia): above 1 LunCoSim's parking brake makes the vehicle rock and creep, and 0.9 leaves a margin (measured: 0.66 holds, 0.94 creeps 9 cm a minute on 4 degrees). motor_no_load_rad_s and bus_v are LunCoSim's motor and source as they are (2400 rad/s, 28 V): the gear ratio is chosen so that this motor speed is the vehicle's top speed. step_s is LunCoSim's step."
+  },
+  "drive_test": {
+    "settle_s": 6,
+    "forward_s": 10,
+    "back_s": 6,
+    "turn_s": 6,
+    "stop_s": 8,
+    "least_share_of_speed": 0.5,
+    "most_share_of_speed": 1.2,
+    "turn_deg": 10,
+    "tilt_deg": 10,
+    "rest_m": 0.03,
+    "stop_m_s": 0.05,
+    "height_m": 0.02,
+    "what": "The drive test (sim/scripts/tests/drive.rhai), on a flat floor. Each vehicle stands for settle_s with its brake on: its lowest point must then be within height_m of the floor, and one whose brake holds may not have moved more than rest_m. It drives forward at full throttle for forward_s and must cover between least_share_of_speed and most_share_of_speed of its top speed times that time; brakes for stop_s; drives back for back_s; brakes; turns to the right on the spot for turn_s, by at least turn_deg; brakes. At the end of each braking it must be slower than stop_m_s. It may never lean more than tilt_deg."
   }
 }

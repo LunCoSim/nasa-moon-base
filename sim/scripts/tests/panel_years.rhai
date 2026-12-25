@@ -17,6 +17,7 @@
 //     stays as it was.
 const TIMEOUT_TICKS = 2400;
 const YEAR = 2027;
+const CAMERA = "FromAbove";            // the second camera of the plain test scene (tools/build/panel.py)
 
 fn simulation_dependencies(me, ctx) {
     #{ modelica_entities: [], entity_reads: [], entity_writes: [], query_reads: [], required_inputs: [] }
@@ -142,6 +143,37 @@ fn on_tick(me, ctx) {
     if this.phase == "refused" {
         this.checks.push(t_true(seen.message.contains("no-such-mission") && seen.chosen == "" && same(seen.listed, this.kept),
             "a mission that is not in the data is refused with a message: " + seen.message));
+        // The scene's cameras are offered, without the one the user flies.
+        this.checks.push(t_true(seen.cameras.len() == 1 && seen.cameras[0] == CAMERA && seen.camera == "",
+            "the panel offers the scene's camera " + CAMERA + " and starts with the user's own: " + seen.cameras + ", '" + seen.camera + "'"));
+        this.press("plan.camera", CAMERA);
+        this.phase = "camera";
+        return;
+    }
+    if this.phase == "camera" {
+        if seen.camera != CAMERA { return; }
+        this.press("plan.camera", "NoSuchCamera");
+        this.phase = "no camera";
+        return;
+    }
+    if this.phase == "no camera" {
+        this.checks.push(t_true(seen.message.contains("NoSuchCamera") && seen.camera == CAMERA,
+            "a camera the scene does not have is refused with a message: " + seen.message));
+        this.press("plan.camera", "~fly");
+        this.phase = "fly";
+        return;
+    }
+    if this.phase == "fly" {
+        this.checks.push(t_true(seen.camera == "", "\"Fly freely\" gives the camera back to the user"));
+        // This scene is not made for driving: no vehicle is offered, and one that is asked for is refused.
+        this.checks.push(t_true(seen.vehicles.len() == 0, "a scene without /World/Drivable offers no vehicle: " + seen.vehicles));
+        this.press("plan.drive", "/World/Vehicles/NoSuchRover");
+        this.phase = "no vehicle";
+        return;
+    }
+    if this.phase == "no vehicle" {
+        this.checks.push(t_true(seen.message.contains("NoSuchRover") && seen.driving == "",
+            "a vehicle the scene does not have is refused with a message: " + seen.message));
         this.finish("");
     }
 }

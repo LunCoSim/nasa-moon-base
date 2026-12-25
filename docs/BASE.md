@@ -226,11 +226,19 @@ behind them, so the hardware itself is lit.
 `media/base_phase<N>.jpg` is the Overview camera, 1.9 km west of the base and
 950 m up. `media/base_phase<N>_ground.jpg` is the Ground camera, a person's view
 from the south edge of the habitation zone. `media/base_phase<N>_habitation.jpg`
-is the Habitation camera; `media/base_phase3_scouting.jpg` and
+is the Habitation camera; `media/base_phase3_habitats.jpg`,
+`media/base_phase3_crew.jpg` and `media/base_phase3_from_north.jpg` are the
+three cameras among the hardware; `media/base_phase3_scouting.jpg` and
 `media/base_phase3_reactor.jpg` are two of the zone cameras. The cameras are the same in the three scenes:
-`Overview`, `Habitation`, `Scouting`, `Power`, `LandingZone`, `Reactor`,
-`Ground`, `CargoField`, `RidgeTop` and `Regions`; `Avatar` is the camera the
-user flies, and starts at the Overview. `media/base_phase<N>_regions.jpg` is the
+`Overview`, `Habitation`, `Habitats`, `Crew`, `FromNorth`, `Scouting`, `Power`,
+`LandingZone`, `Reactor`, `Ground`, `CargoField`, `RidgeTop` and `Regions`;
+the panel has a button for each. `Habitats`, `Crew` and `FromNorth` stand at
+eye height among the hardware: the first looks at the two habitats and the
+pressurised rover (in Phase 1 the ground where they will stand), the second at
+the terrain vehicles, two astronauts and the first lander, the third from the
+north across the habitats to the radio tower and the solar towers. `Avatar` is the camera
+the user flies; it starts at the Habitation view, 140 m from the habitats,
+because from the Overview nothing of the base can be made out. `media/base_phase<N>_regions.jpg` is the
 Regions camera, 14.5 km up, which shows the central region and the remote
 regions together; `media/base_phase3_cargo_field.jpg` and
 `media/base_phase2_ridge_top.jpg` are the two new zone cameras.

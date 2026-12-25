@@ -151,10 +151,20 @@ def check(data, strict=False):
         if ph.get("assumed") and not ph.get("why"): errors.append(f"{w}: physics.mass_kg is assumed without saying why")
         if isinstance(h.get("mass_kg"), (int, float)) and mass > h["mass_kg"] + specs.get("payload_to_surface_kg", 0) + 0.5:
             errors.append(f"{w}: physics.mass_kg {mass} is more than the published mass {h['mass_kg']} with its cargo")
+        drive = ph.get("drive")
+        if drive is not None:
+            speed = drive.get("speed_kmh") if isinstance(drive, dict) else None
+            if not isinstance(drive, dict): errors.append(f"{w}: physics.drive must be a block: its top speed and where that comes from")
+            elif drive.get("speed_from") == "specs.speed_kmh":
+                if not isinstance(specs.get("speed_kmh"), (int, float)) or specs["speed_kmh"] <= 0: errors.append(f"{w}: physics.drive takes its speed from specs.speed_kmh, which the record lacks")
+                if "specs.speed_kmh" in h.get("assumed", []): errors.append(f"{w}: physics.drive takes specs.speed_kmh as published, but the record lists it as assumed")
+            elif not isinstance(speed, (int, float)) or isinstance(speed, bool) or speed <= 0: errors.append(f"{w}: physics.drive needs a top speed: `speed_from` 'specs.speed_kmh' or a `speed_kmh` above zero")
+            elif not drive.get("assumed") or not drive.get("why"): errors.append(f"{w}: physics.drive.speed_kmh is the twin's own number: it must say `assumed` and `why`")
+            if not isinstance(specs.get("wheels"), int) or specs["wheels"] < 4 or specs["wheels"] % 2: errors.append(f"{w}: a record that drives needs specs.wheels, an even number of four or more")
         com = ph.get("centre_of_mass_m")
         if com is not None and (not isinstance(com, list) or len(com) != 3 or not ph.get("why")): errors.append(f"{w}: physics.centre_of_mass_m must be three numbers with a reason")
     if rules:
-        for key in ("contact", "landed_mass"):
+        for key in ("contact", "landed_mass", "vehicles"):
             for name in rules[key].get("assumed", []):
                 if name not in rules[key]: errors.append(f"data/physics.json {key}: 'assumed' names '{name}', which is not there")
 
@@ -209,6 +219,8 @@ def self_test():
         broken(lambda d: next(h for h in d["hardware"] if h["id"] == "habitat-us")["physics"].pop("assumed"), "neither a rule"),
         broken(lambda d: next(h for h in d["hardware"] if h["id"] == "nova-c")["physics"].update(mass_kg=5000, **{"from": "mass_kg"}), "but 'mass_kg' gives 1908"),
         broken(lambda d: next(h for h in d["hardware"] if h["id"] == "landing-pad")["physics"].update(mass_kg=10), "so it needs no mass"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "viper")["physics"]["drive"].pop("why"), "must say `assumed` and `why`"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "ltv-clv1")["specs"].pop("speed_kmh"), "which the record lacks"),
     ]
     return all(results)
 

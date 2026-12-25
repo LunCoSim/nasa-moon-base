@@ -325,10 +325,10 @@ def Xform "World" (
     )
     {
         uniform bool lunco:avatar = true
-        float focalLength = 20.0
+        float focalLength = 24.0
         float2 clippingRange = (1.0, 2000000.0)
-        double3 lunco:cameraLookAt = (541.9566, 1569.51678, -3908.05254)
-        double3 xformOp:translate = (-1778.0434, 2309.61257, -3908.05254)
+        double3 lunco:cameraLookAt = (126.9566, 1559.52591, -3608.05254)
+        double3 xformOp:translate = (16.9566, 1574.25044, -3513.05254)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Camera "Overview" (
@@ -347,8 +347,38 @@ def Xform "World" (
     {
         float focalLength = 24.0
         float2 clippingRange = (1.0, 2000000.0)
-        double3 lunco:cameraLookAt = (101.9566, 1558.42997, -3608.05254)
-        double3 xformOp:translate = (-28.0434, 1594.14296, -3498.05254)
+        double3 lunco:cameraLookAt = (126.9566, 1559.52591, -3608.05254)
+        double3 xformOp:translate = (16.9566, 1574.25044, -3513.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Habitats" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 22.0
+        float2 clippingRange = (0.3, 2000000.0)
+        double3 lunco:cameraLookAt = (135.9566, 1561.29605, -3612.05254)
+        double3 xformOp:translate = (155.9566, 1562.95787, -3530.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Crew" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 22.0
+        float2 clippingRange = (0.3, 2000000.0)
+        double3 lunco:cameraLookAt = (68.9566, 1555.68378, -3610.05254)
+        double3 xformOp:translate = (37.9566, 1554.24963, -3560.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "FromNorth" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 30.0
+        float2 clippingRange = (0.3, 2000000.0)
+        double3 lunco:cameraLookAt = (120.9566, 1565.57227, -3598.05254)
+        double3 xformOp:translate = (69.9566, 1556.30654, -3684.05254)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Camera "Scouting" (

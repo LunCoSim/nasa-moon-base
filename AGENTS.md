@@ -13,6 +13,7 @@ runbook for each kind of work.
 | What is fact, what is assumed, what is left out | `docs/MODEL.md` |
 | Shared USD and API helpers | `tools/build/usd.py` |
 | Hardware models and the gallery | `tools/build/hardware_landers.py` and `hardware_surface.py`, which write `sim/components/*.usda` |
+| The wheeled vehicles: wheels, springs, motors, the Drive scene | `tools/build/rovers.py`, the `drive` block of a record's `physics`, `data/physics.json` (`vehicles`), `data/base.json` (`drive_yard`); `docs/PHYSICS.md`, "Vehicles" |
 | Bodies, masses and collision shapes | `tools/build/physics.py`, `data/physics.json`, each record's `physics`; `tools/check_physics.py` checks them, `docs/PHYSICS.md` explains them |
 | Moon and south pole maps, pins | `tools/build/sites.py`, terrain in `Assets.toml` |
 | The base at each phase | `tools/build/base.py` |

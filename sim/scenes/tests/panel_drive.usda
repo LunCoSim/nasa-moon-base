@@ -1,0 +1,23 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Test: the panel's vehicle buttons put the user at the wheel of a vehicle, and the Fly freely button gives it back with its brake on."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../drive.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/panel_drive.rhai@
+        }
+    }
+}

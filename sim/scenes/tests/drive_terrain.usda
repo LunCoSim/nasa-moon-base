@@ -1,0 +1,40 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Test: every wheeled vehicle of the twin drives forward, back and turns on the terrain of the Connecting Ridge, and stays upright."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../drive.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Drive"
+        {
+            custom string moonbase:vehicles = "/World/Vehicles/LtvClv1,/World/Vehicles/LtvPegasus,/World/Vehicles/PressurizedRover,/World/Vehicles/Viper,/World/Vehicles/PromiseRover,/World/Vehicles/FlipRover,/World/Vehicles/IpexExcavator,/World/Vehicles/LunarUtilityVehicle"
+            custom double moonbase:set_down_m = 0.08
+            custom double moonbase:settle_s = 6.0
+            custom double moonbase:forward_s = 10.0
+            custom double moonbase:back_s = 6.0
+            custom double moonbase:turn_s = 6.0
+            custom double moonbase:stop_s = 8.0
+            custom double moonbase:least_share_of_speed = 0.5
+            custom double moonbase:most_share_of_speed = 1.2
+            custom double moonbase:turn_deg = 10.0
+            custom double moonbase:tilt_deg = 10.0
+            custom double moonbase:rest_m = 0.03
+            custom double moonbase:stop_m_s = 0.05
+            custom double moonbase:height_m = 0.02
+        }
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/drive.rhai@
+        }
+    }
+}

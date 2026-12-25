@@ -506,9 +506,17 @@ def lineup():
     b = prim("DistantLight", "Sun", "double3 xformOp:rotateXYZ = (-32, 145, 0)\nfloat inputs:shadow:distance = 400\n", refs="@lunco://lighting/sun.usda@</Sun>")
     b += prim("DomeLight", "Fill", "float inputs:intensity = 2500\ncolor3f inputs:color = (0.8, 0.82, 0.9)\n")
     floor = Mesh(); floor.box((mid, -0.25, 0), (span + 6000, 0.5, 6000))
-    b += looks(W, surface("Regolith", (0.32, 0.32, 0.33), 0.0, 1.0)) + floor.usd("Floor", W + "/Looks/Regolith", collide=True) + physics.gravity()
+    ruler = Mesh()                                                  # a line across the row every 10 m, a wider one every 50 m, between two rails
+    x0, x1 = math.floor((min(xs) - 15)/10)*10, math.ceil((max(xs) + 15)/10)*10
+    for gx in range(x0, x1 + 1, 10): ruler.box((gx, 0.001, 0), (0.16 if gx % 50 == 0 else 0.05, 0.002, 30))
+    for gz in (-15, 15): ruler.box(((x0 + x1)/2, 0.001, gz), (x1 - x0, 0.002, 0.05))
+    b += looks(W, surface("Regolith", (0.32, 0.32, 0.33), 0.0, 1.0) + surface("Ruler", (0.5, 0.5, 0.51), 0.0, 0.9))
+    b += floor.usd("Floor", W + "/Looks/Regolith", collide=True) + ruler.usd("Ruler", W + "/Looks/Ruler") + physics.gravity()
     for name, x in at.items():
         b += prim("Xform", camel(name), xform((x, physics.drop(), 0)), refs=f"@../components/{name}.usda@</{camel(name)}>")
+    order = sorted(xs)                                              # a person for scale, between the first two landers of the row and after the last
+    for n, x in enumerate(((order[0] + order[1])/2, order[-1] + 5.0)):
+        b += prim("Xform", f"Astronaut{n + 1}", xform((x, physics.drop(), 0)), refs="@../components/astronaut.usda@</Astronaut>")
     def shot(ids, pad=1.1, side=0.25, up=0.3, focal=24.0):
         """A camera in front (-Z) that frames these landers. The simulator takes the vertical field of view
         from USD's default film height and the horizontal one from the picture's 16:9 shape."""

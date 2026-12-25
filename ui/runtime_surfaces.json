@@ -144,6 +144,28 @@
           ]
         },
         {
+          "source": "vehicles",
+          "container": "plan-vehicles",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "cameras",
+          "container": "plan-cameras",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
           "source": "years",
           "container": "plan-years",
           "template": "ui/panel_chip.html",

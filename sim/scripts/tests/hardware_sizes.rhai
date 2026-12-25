@@ -4,7 +4,9 @@
 //
 // The script reads the data files itself and measures each model in the scene:
 // the box round all its meshes (their `extent`, which USD keeps in the model's
-// own frame; the models have no transforms inside). Faults:
+// own frame; the models have no transforms inside, but for the wheels of a
+// vehicle, each a prim at the wheel's place: those are measured where they
+// stand under their load, see tools/build/rovers.py). Faults:
 //   missing   the gallery has no model for a record of the data
 //   size      height, width or length differs from the data by more than 5 %,
 //             the tolerance of data/README.md
@@ -90,6 +92,25 @@ fn on_tick(me, ctx) {
             }
         }
         if lo == () { faults.push("missing:" + r.id); continue; }
+        // A vehicle's wheels are beside Geometry: each at its place, lower than it stands by what its spring gives way.
+        let whole = query("QueryUsdPrim", #{ path: path, attrs: [], children: true });
+        for wheel in whole.children {
+            if !wheel.contains("/Wheel_") { continue; }
+            let w = query("QueryUsdPrim", #{ path: wheel, attrs: ["xformOp:translate", "moonbase:load_n", "physxVehicleSuspension:springStrength"] });
+            let drawn = query("QueryUsdPrim", #{ path: wheel + "/Render", attrs: [], children: true });
+            if type_of(w) == "()" || type_of(drawn) == "()" || type_of(drawn.children) != "array" { continue; }
+            let at = w.attrs["xformOp:translate"];
+            let stands = [at[0], at[1] + w.attrs["moonbase:load_n"] / w.attrs["physxVehicleSuspension:springStrength"], at[2]];
+            for child in drawn.children {
+                let m = query("QueryUsdPrim", #{ path: child, attrs: ["extent"] });
+                if type_of(m) == "()" || type_of(m.attrs["extent"]) == "()" { continue; }
+                let e = m.attrs["extent"];
+                for i in 0..3 {
+                    if e[0][i] + stands[i] < lo[i] { lo[i] = e[0][i] + stands[i]; }
+                    if e[1][i] + stands[i] > hi[i] { hi[i] = e[1][i] + stands[i]; }
+                }
+            }
+        }
         measured += 1;
         let gaps = [off(hi[1] - lo[1], r.height_m), off(hi[0] - lo[0], r.width_m), off(hi[2] - lo[2], r.length_m)];
         let bad = false;

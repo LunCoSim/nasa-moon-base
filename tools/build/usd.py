@@ -19,8 +19,8 @@ def vec(v):
 def indent(text, n=1):
     return "\n".join(("    " * n + l if l else l) for l in text.strip("\n").split("\n"))
 
-def prim(kind, name, body="", api=(), refs=None, over=False):
-    meta = []
+def prim(kind, name, body="", api=(), refs=None, over=False, meta=()):
+    meta = list(meta)
     if api:
         meta.append("prepend apiSchemas = [%s]" % ", ".join(f'"{a}"' for a in api))
     if refs:

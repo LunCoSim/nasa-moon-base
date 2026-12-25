@@ -55,4 +55,8 @@ package MoonBasePlan {
         doc /* MB-011. Set down on its ground under the Moon's gravity, every body of the gallery and of the base shall be at rest after 12 s: within 0.5 m of its place, leaning no more than 4 degrees from how it was set down, slower than 0.05 m/s, and not below its ground. Rationale: a body with the wrong shapes or mass falls through, slides or tips; standing still is the proof that it has the right ones. Verification: test, MoonBasePlan::EveryModelSettles, BasePhase1Settles, BasePhase2Settles and BasePhase3Settles; BodyThatFallsThroughFound shows that a body without collision is reported. */
         require AtRest;
     }
+    requirement def VehiclesDrive {
+        doc /* MB-012. Each of the eight wheeled vehicles shall drive on LunCoSim's own wheel, suspension, motor and control components: at full throttle it shall cover between half and 1.2 times its top speed times the time, reverse, turn on the spot, stop when braked and never lean more than 10 degrees, on a flat floor and on the ground of the Connecting Ridge. Rationale: the user asked for proper physics and a twin that can be used; a rover that cannot be driven is a statue. Verification: test, MoonBasePlan::VehiclesDrive and VehiclesDriveOnTerrain, and PanelDrives for the panel's buttons; VehicleWithoutPowerFound shows that a vehicle whose motors get no power is reported. Not met and said so: a parked vehicle other than the excavator creeps, because LunCoSim's parking brake does not hold it (docs/PHYSICS.md, Parked). */
+        require NoFaults;
+    }
 }

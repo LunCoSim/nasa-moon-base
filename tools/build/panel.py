@@ -181,6 +181,7 @@ def plain_scene(layer_path, doc, extra="", test_missions=False):
     body += prim("Cube", "Ground", "double size = 1\n" + xform((0, -5, 0), s=(6000, 10, 6000)) + "rel material:binding = </World/Looks/Regolith>\n", ["MaterialBindingAPI"])
     body += pin_text
     body += prim("Camera", "Avatar", "uniform bool lunco:avatar = true\ndouble3 lunco:cameraLookAt = (0, 60, 0)\nfloat focalLength = 24\nfloat2 clippingRange = (1, 1000000)\n" + xform((0, 900, 2600)), ["LunCoCameraAPI", "LunCoAvatarAPI"], refs="@lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>")
+    body += prim("Camera", "FromAbove", "double3 lunco:cameraLookAt = (0, 0, 0)\nfloat focalLength = 24\nfloat2 clippingRange = (1, 1000000)\n" + xform((0, 3000, 10)))   # a second camera, for the panel's camera buttons
     body += program(layer_path, pin_distance_m=900, test_missions=test_missions) + extra
     body += looks("/World", surface("Regolith", (0.32, 0.32, 0.33), rough=0.95), *mats)
     return layer("World", prim("Xform", "World", body), doc)

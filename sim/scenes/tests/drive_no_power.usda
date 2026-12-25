@@ -1,0 +1,177 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Negative test: the motors of viper get no power; the drive test must name it."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Scope "Looks"
+    {
+        def Material "Ground"
+        {
+            token outputs:surface.connect = </World/Looks/Ground/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.13, 0.13, 0.135)
+                float inputs:metallic = 0.0
+                float inputs:roughness = 0.95
+                token outputs:surface
+            }
+        }
+    }
+    def DistantLight "Sun" (
+        prepend references = @lunco://lighting/sun.usda@</Sun>
+    )
+    {
+        double3 xformOp:rotateXYZ = (-32, 38, 0)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        float inputs:shadow:distance = 400
+    }
+    def DomeLight "Fill"
+    {
+        float inputs:intensity = 12000
+    }
+    def Mesh "Ground" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+    )
+    {
+        point3f[] points = [(234.4, -0.5, 200.0), (234.4, -0.5, -200.0), (-165.6, -0.5, -200.0), (-165.6, -0.5, 200.0), (234.4, 0.0, 200.0), (234.4, 0.0, -200.0), (-165.6, 0.0, -200.0), (-165.6, 0.0, 200.0)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+        float3[] extent = [(-165.6, -0.5, -200.0), (234.4, 0.0, 200.0)]
+        uniform token subdivisionScheme = "none"
+        uniform bool doubleSided = true
+        rel material:binding = </World/Looks/Ground>
+        uniform token physics:approximation = "none"
+        bool physics:collisionEnabled = true
+    }
+    def PhysicsScene "Gravity"
+    {
+        vector3f physics:gravityDirection = (0, -1, 0)
+        float physics:gravityMagnitude = 1.62
+    }
+    def Xform "Vehicles"
+    {
+        def Xform "LtvClv1" (
+            prepend references = @../../components/drivable/ltv-clv1.usda@</LtvClv1>
+        )
+        {
+            double3 xformOp:translate = (1.15, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "LtvPegasus" (
+            prepend references = @../../components/drivable/ltv-pegasus.usda@</LtvPegasus>
+        )
+        {
+            double3 xformOp:translate = (10.1, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "PressurizedRover" (
+            prepend references = @../../components/drivable/pressurized-rover.usda@</PressurizedRover>
+        )
+        {
+            double3 xformOp:translate = (20.5, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "Viper" (
+            prepend references = @../../components/drivable/viper.usda@</Viper>
+        )
+        {
+            double3 xformOp:translate = (29.95, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            over "PowerSource"
+            {
+                double inputs:voltage = 0.0
+            }
+        }
+        def Xform "PromiseRover" (
+            prepend references = @../../components/drivable/promise-rover.usda@</PromiseRover>
+        )
+        {
+            double3 xformOp:translate = (38.2, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "FlipRover" (
+            prepend references = @../../components/drivable/flip-rover.usda@</FlipRover>
+        )
+        {
+            double3 xformOp:translate = (46.6, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "IpexExcavator" (
+            prepend references = @../../components/ipex-excavator.usda@</IpexExcavator>
+        )
+        {
+            double3 xformOp:translate = (54.0, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Xform "LunarUtilityVehicle" (
+            prepend references = @../../components/drivable/lunar-utility-vehicle.usda@</LunarUtilityVehicle>
+        )
+        {
+            double3 xformOp:translate = (61.6, 0.08, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+    def Camera "All" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float horizontalAperture = 20.955
+        float verticalAperture = 15.2908
+        float2 clippingRange = (0.1, 100000)
+        double3 lunco:cameraLookAt = (34.4, 1.0, 0.0)
+        float exposure:fStop = 16
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.008
+        double3 xformOp:translate = (55.04, 24.08, 68.8)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Avatar" (
+        prepend apiSchemas = ["LunCoCameraAPI", "LunCoAvatarAPI"]
+        prepend references = @lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>
+    )
+    {
+        uniform bool lunco:avatar = true
+        double3 lunco:cameraLookAt = (34.4, 1.0, 0.0)
+        float focalLength = 24
+        double3 xformOp:translate = (34.4, 6.0, 30.96)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Scope "Verification"
+    {
+        def Scope "Drive"
+        {
+            custom string moonbase:vehicles = "/World/Vehicles/LtvClv1,/World/Vehicles/LtvPegasus,/World/Vehicles/PressurizedRover,/World/Vehicles/Viper,/World/Vehicles/PromiseRover,/World/Vehicles/FlipRover,/World/Vehicles/IpexExcavator,/World/Vehicles/LunarUtilityVehicle"
+            custom double moonbase:settle_s = 6.0
+            custom double moonbase:forward_s = 10.0
+            custom double moonbase:back_s = 6.0
+            custom double moonbase:turn_s = 6.0
+            custom double moonbase:stop_s = 8.0
+            custom double moonbase:least_share_of_speed = 0.5
+            custom double moonbase:most_share_of_speed = 1.2
+            custom double moonbase:turn_deg = 10.0
+            custom double moonbase:tilt_deg = 10.0
+            custom double moonbase:rest_m = 0.03
+            custom double moonbase:stop_m_s = 0.05
+            custom double moonbase:height_m = 0.02
+        }
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/drive.rhai@
+        }
+    }
+    def Scope "ExpectedFault"
+    {
+        custom string moonbase:faults = "stuck:Viper"
+    }
+}

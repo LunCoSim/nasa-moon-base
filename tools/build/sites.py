@@ -160,7 +160,10 @@ class Terrain:
             "float lunco:layer:windowM = 0.0\n"          # 0: the whole prepared map, at its own resolution
             "int lunco:layer:targetRes = 0\n"
             "bool lunco:layer:lodViz = true\n"
-            f"bool lunco:layer:colliderRing = {'true' if collide else 'false'}\n"
+            # Always the ring: LunCoSim then makes collision ground only round the bodies of a scene. Without it
+            # it makes one collider of the whole map when the scene opens, which for the 400 km map of the pole
+            # took 50 s, in a scene that has no body at all.
+            "bool lunco:layer:colliderRing = true\n"
             + (f"int lunco:layer:colliderDepth = {grid['collider_depth']}\nint lunco:layer:colliderResolution = {grid['collider_resolution']}\n" if collide else ""),
             ["LunCoTerrainLayerAPI"])
         terrain = prim("Xform", name,

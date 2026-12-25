@@ -24,8 +24,12 @@ const VIEWS = [
     ["sim/scenes/base_phase1.usda", "Base 1"],
     ["sim/scenes/base_phase2.usda", "Base 2"],
     ["sim/scenes/base_phase3.usda", "Base 3"],
-    ["sim/scenes/hardware.usda", "Hardware"]
+    ["sim/scenes/hardware.usda", "Hardware"],
+    ["sim/scenes/drive.usda", "Drive"]
 ];
+const AVATAR = "/World/Avatar";           // the camera the user flies, in every scene of the twin
+const FLY = "~fly";                       // the key of "Fly freely": no camera can have this name, and a row needs a key that is not empty
+const DRIVABLE = "/World/Drivable";       // where a scene lists the vehicles a person can drive
 
 // `find_path` gives -1 for a prim that is not there.
 fn known(id) { id != () && id > 0 }
@@ -80,6 +84,59 @@ fn listed(m, year, mode) {
     m.year == year
 }
 
+// "LandingZone" as "Landing zone".
+fn spaced(name) {
+    let out = "";
+    let first = true;
+    for c in ("" + name).chars() {
+        let s = "" + c;
+        if !first && s == s.to_upper() && s != s.to_lower() { out += " " + s.to_lower(); } else { out += s; }
+        first = false;
+    }
+    out
+}
+
+// The cameras the open scene has, by name, without the one the user flies.
+fn scene_cameras() {
+    let out = [];
+    let world = query("QueryUsdPrim", #{ path: "/World", attrs: [], children: true });
+    if type_of(world) != "map" || type_of(world.children) != "array" { return out; }
+    for path in world.children {
+        let q = query("QueryUsdPrim", #{ path: path, attrs: [] });
+        if type_of(q) != "map" || q.type_name != "Camera" { continue; }
+        let parts = path.split("/");
+        let name = parts[parts.len() - 1];
+        if name != "Avatar" && name != "AShot" { out.push(name); }
+    }
+    out
+}
+
+// The vehicles of the scene that can be driven: [[prim path, name], ...]. The scene's builder lists them on
+// /World/Drivable; a scene without that prim has none.
+fn scene_vehicles() {
+    let out = [];
+    let q = query("QueryUsdPrim", #{ path: DRIVABLE, attrs: ["moonbase:vehicles", "moonbase:names"] });
+    if type_of(q) != "map" || type_of(q.attrs) != "map" || type_of(q.attrs["moonbase:vehicles"]) != "string" { return out; }
+    let paths = q.attrs["moonbase:vehicles"].split(",");
+    let names = if type_of(q.attrs["moonbase:names"]) == "string" { q.attrs["moonbase:names"].split("|") } else { [] };
+    for i in 0..paths.len() {
+        let parts = paths[i].split("/");
+        out.push([paths[i], if i < names.len() { names[i] } else { spaced(parts[parts.len() - 1]) }]);
+    }
+    out
+}
+
+// Give the vehicle that is driven back: the user's camera is free again, and the vehicle holds its brake.
+// LunCoSim does not put a brake back by itself when control is given up.
+fn let_go() {
+    if this.driving == "" { return; }
+    let avatar = find_path(AVATAR);
+    if known(avatar) { cmd("ReleaseControlSource", #{ source: avatar }); }
+    let id = find_path(this.driving);
+    if known(id) { brake(id); }
+    this.driving = "";
+}
+
 fn chip(key, label, action, active, enabled, count) {
     #{ key: key, label: label, action: action, count: if count == "" { " " } else { count },
        count_display: if count == "" { "none" } else { "flex" },
@@ -129,6 +186,8 @@ fn on_start(me, ctx) {
     this.reading = (); this.data = #{}; this.exists = #{};
     this.year = 0; this.pin_year = 0; this.mode = "year"; this.tab = "missions"; this.chosen = ""; this.phase = 1;
     this.message = ""; this.problems = []; this.pin_note = "";
+    this.cameras = []; this.camera = "";
+    this.vehicles = []; this.driving = "";
     this.shown = []; this.hidden = []; this.absent = [];
     subscribe("runtime.ui.action");
     // What was chosen in the scene before this one. The screen's values live in the
@@ -320,6 +379,7 @@ fn fly() {
     let at = world_pos(pin);
     if at == () { this.pin_note = "The pin of " + site.name + " has no position yet."; return; }
     cmd("ObserveAvatar", #{});
+    this.camera = "";
     // The pivot camera stops 2 km out unless told otherwise; the maps are far larger.
     let reply = ();
     if this.globe > 0.0 {
@@ -352,6 +412,21 @@ fn render() {
         views.push(chip(view[0], view[1], "plan.view", view[0] == this.scene, this.exists[view[0]] == true, ""));
     }
     rows("views", views);
+
+    // The cameras of this scene: a press looks through one; "Fly freely" gives the camera back to the user.
+    let cams = [];
+    if this.cameras.len() == 0 { this.cameras = scene_cameras(); }      // the scene may load after the panel
+    if this.cameras.len() > 0 {
+        cams.push(chip(FLY, "Fly freely", "plan.camera", this.camera == "", true, ""));
+        for name in this.cameras { cams.push(chip(name, spaced(name), "plan.camera", this.camera == name, true, "")); }
+    }
+    rows("cameras", cams);
+
+    // The vehicles of the scene that can be driven: a press puts you at the wheel.
+    let drives = [];
+    if this.vehicles.len() == 0 { this.vehicles = scene_vehicles(); }
+    for v in this.vehicles { drives.push(chip(v[0], v[1], "plan.drive", this.driving == v[0], true, "")); }
+    rows("vehicles", drives);
 
     // Years, each with how many missions it has.
     let years = [];
@@ -491,7 +566,8 @@ fn render() {
     // For tests and other scripts: subscribe("plan.state").
     emit("plan.state", #{ ready: true, scene: this.scene, year: this.year, mode: this.mode, tab: this.tab,
         chosen: this.chosen, phase: this.phase, listed: ids, summary: summary, pins_shown: this.shown,
-        pins_hidden: this.hidden, pins_absent: this.absent, problems: this.problems, message: message, pin_note: this.pin_note });
+        pins_hidden: this.hidden, pins_absent: this.absent, problems: this.problems, message: message, pin_note: this.pin_note,
+        cameras: this.cameras, camera: this.camera, vehicles: this.vehicles, driving: this.driving });
 }
 
 // What is chosen, as one text: the next scene's panel starts from it.
@@ -542,6 +618,23 @@ fn on_event(me, evt, ctx) {
         "plan.back" => { this.tab = "missions"; }
         "plan.goto" => { this.go_to_place(); }
         "plan.view" => { this.open(key); }
+        "plan.drive" => {
+            let id = find_path(key);
+            let name = "";
+            for v in this.vehicles { if v[0] == key { name = v[1]; } }
+            if name == "" || !known(id) { this.message = "This scene has no vehicle '" + key + "'."; }
+            else {
+                if this.driving != key { this.let_go(); }
+                possess(id);
+                this.driving = key; this.camera = "";
+                this.message = "You drive the " + name + ": W and S forward and back, A and D turn, Space brakes, the right mouse button looks round. \"Fly freely\" lets go.";
+            }
+        }
+        "plan.camera" => {
+            if key == FLY { this.let_go(); cmd("ObserveAvatar", #{}); this.camera = ""; }
+            else if !this.cameras.contains(key) { this.message = "This scene has no camera '" + key + "'."; }
+            else { cmd("SetActiveCamera", #{ name: key }); this.camera = key; }
+        }
         "plan.base" => { this.open("sim/scenes/base_phase" + this.phase + ".usda"); }
         _ => { return; }
     }

@@ -58,7 +58,7 @@ def Xform "World" (
             float lunco:layer:windowM = 0.0
             int lunco:layer:targetRes = 0
             bool lunco:layer:lodViz = true
-            bool lunco:layer:colliderRing = false
+            bool lunco:layer:colliderRing = true
         }
     }
     def Scope "TerrainLooks"

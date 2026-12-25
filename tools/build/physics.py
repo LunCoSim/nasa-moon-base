@@ -145,7 +145,7 @@ class Solids:
         cand = []
         for name, m in meshes:
             if name in skip: continue
-            for k, (first, count, _) in enumerate(m.g):
+            for k, (first, count, part) in enumerate(m.g):
                 pts = m.p[first:first + count]
                 lo = [min(q[i] for q in pts) for i in range(3)]; hi = [max(q[i] for q in pts) for i in range(3)]
                 d = [hi[i] - lo[i] for i in range(3)]
