@@ -152,11 +152,18 @@ the full tables with crews, payloads and sources are in [docs/PLAN.md](docs/PLAN
    luncosim --scene nasa-moon-base/sim/scenes/south_pole.usda
    ```
 
-The first time a map opens, LunCoSim asks to download two elevation maps from
-NASA's Planetary Data System (about 230 MB) and prepares the terrain; that takes
-a few minutes once.
+The first time, the maps need two elevation maps from NASA's Planetary Data
+System (231 MB). LunCoSim does not fetch them by itself: the scene stays on
+"Scene loading" and the status line says "Scene data required". Open
+**Settings > Data & libraries** and download the two entries named "NASA LOLA
+south pole elevation". They are fetched, checked and prepared in about a
+minute, and the map appears.
 
-Tested with `luncosim 0.6.0-dev (a1b0458b)` on Linux.
+![The twin as it opens: the south pole, the pins with their names, and the panel on 2026](media/south_pole_window.jpg)
+
+Tested with `luncosim 0.6.0-dev (a1b0458b)` on Linux, from a fresh clone: the
+twin validates, the default scene opens with its pins, names and panel, and the
+base scenes open from the panel's buttons.
 
 ## Change it
 

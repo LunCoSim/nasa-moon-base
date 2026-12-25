@@ -89,6 +89,8 @@ was added to the two scenes. Two things differ when the panel runs:
   Shackleton looks lit). The Sun is in the same place; only the shadows are
   missing. The cause is not found yet. The ridge test scene, which has no
   panel, keeps its shadows.
+  In a window the scene with the panel has its shadows (`media/south_pole_window.jpg`),
+  so this concerns only pictures taken without a window.
 
 ![Shackleton crater and the Connecting Ridge](../media/south_pole_ridge.jpg)
 
@@ -148,7 +150,8 @@ the screen, on top of the 3D view, in its normal window: see
 `media/panel_moon.jpg`, taken in a window on the Moon scene. They are **not**
 drawn in pictures taken without a window (`--offscreen`), so the four pictures
 on this page have no names. The names on the south pole scene use the same
-prims but have not been looked at in a window yet.
+prims: see `media/south_pole_window.jpg`, the scene as it opens in a window from a fresh
+clone, with the names, the panel and the cast shadows.
 
 Both map scenes also run the twin's panel (the prim `/World/Panel`, see
 `docs/PANEL.md`). The panel lists the sites and missions by name and finds each
