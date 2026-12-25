@@ -210,7 +210,7 @@ the height of the ground's highest point under their 30 m. The builder rounds
 the surface between the 20 m grid points as LunCoSim does.
 
 Whether the items then stay where they were put is another test: the base
-scenes of Phases 1 and 3 run with physics until every body is at rest
+scenes of the three phases run with physics until every body is at rest
 ([PHYSICS.md](PHYSICS.md)).
 
 ## The light

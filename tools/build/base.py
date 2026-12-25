@@ -183,7 +183,7 @@ def falls_through():
 LAYERS = {f"{SCENES}/base_phase{p}.usda": phase_scene(p) for p in (1, 2, 3)}
 LAYERS.update({f"{SCENES}/tests/base_phase{p}.usda": sites.test_scene(f"base_phase{p}.usda", "base_items.rhai",
                f"Test: the Phase {p} base holds what data/base.json lists, each item on the ground, and keeps what the phase before had.") for p in (1, 2, 3)})
-LAYERS.update({f"{SCENES}/tests/settle_phase{p}.usda": settle_scene(p) for p in (1, 3)})
+LAYERS.update({f"{SCENES}/tests/settle_phase{p}.usda": settle_scene(p) for p in (1, 2, 3)})
 LAYERS[f"{SCENES}/tests/settle_falls_through.usda"] = falls_through
 LAYERS[f"{SCENES}/tests/base_floating.usda"] = broken("floating")
 LAYERS[f"{SCENES}/tests/base_missing.usda"] = broken("missing")

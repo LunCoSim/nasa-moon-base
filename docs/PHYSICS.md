@@ -14,7 +14,7 @@ This page says how that is made, what it rests on and what it does not model.
 | The mass of each model and where it comes from | the `physics` block of each record in `data/hardware/*.json` |
 | Body, mass, shapes and contact material of a component | `tools/build/physics.py` |
 | The check without the simulator | `tools/check_physics.py` |
-| The test in the simulator | `sim/scripts/tests/settle.rhai`, four cases in `twin.toml` |
+| The test in the simulator | `sim/scripts/tests/settle.rhai`, five cases in `twin.toml` |
 
 ## What a model is made of
 
@@ -159,6 +159,7 @@ because then physics is not running and nothing was tested.
 |---|---|---|
 | `EveryModelSettles` | The gallery: every model, each with an astronaut | 58 |
 | `BasePhase1Settles` | The base in Phase 1, on the terrain | 13 |
+| `BasePhase2Settles` | The base in Phase 2 | 31, and two landing pads |
 | `BasePhase3Settles` | The base in Phase 3, on the terrain | 45, and two landing pads |
 | `BodyThatFallsThroughFound` | Phase 1 with the collision of the PROMISE rover switched off | must report `fell:Promise` and nothing else |
 

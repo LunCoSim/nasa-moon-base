@@ -52,7 +52,7 @@ package MoonBasePlan {
         require NoFaults;
     }
     requirement def BodiesComeToRest {
-        doc /* MB-011. Set down on its ground under the Moon's gravity, every body of the gallery and of the base shall be at rest after 12 s: within 0.5 m of its place, leaning no more than 4 degrees from how it was set down, slower than 0.05 m/s, and not below its ground. Rationale: a body with the wrong shapes or mass falls through, slides or tips; standing still is the proof that it has the right ones. Verification: test, MoonBasePlan::EveryModelSettles, BasePhase1Settles and BasePhase3Settles; BodyThatFallsThroughFound shows that a body without collision is reported. */
+        doc /* MB-011. Set down on its ground under the Moon's gravity, every body of the gallery and of the base shall be at rest after 12 s: within 0.5 m of its place, leaning no more than 4 degrees from how it was set down, slower than 0.05 m/s, and not below its ground. Rationale: a body with the wrong shapes or mass falls through, slides or tips; standing still is the proof that it has the right ones. Verification: test, MoonBasePlan::EveryModelSettles, BasePhase1Settles, BasePhase2Settles and BasePhase3Settles; BodyThatFallsThroughFound shows that a body without collision is reported. */
         require AtRest;
     }
 }

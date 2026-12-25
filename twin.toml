@@ -113,6 +113,12 @@ script = "sim/scripts/tests/settle.rhai"
 verdict_channel = "BODIES_SETTLE"
 
 [[verification.cases]]
+name = "MoonBasePlan::BasePhase2Settles"
+scene = "sim/scenes/tests/settle_phase2.usda"
+script = "sim/scripts/tests/settle.rhai"
+verdict_channel = "BODIES_SETTLE"
+
+[[verification.cases]]
 name = "MoonBasePlan::BasePhase3Settles"
 scene = "sim/scenes/tests/settle_phase3.usda"
 script = "sim/scripts/tests/settle.rhai"
