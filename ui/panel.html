@@ -1,0 +1,117 @@
+<template>
+  <property name="scene_label">Loading the plan</property>
+  <property name="message">-</property>
+  <property name="message_display">none</property>
+  <property name="page_missions">flex</property>
+  <property name="page_card">none</property>
+  <property name="page_phases">none</property>
+  <property name="page_legend">none</property>
+  <property name="summary">-</property>
+  <property name="card_name">-</property>
+  <property name="card_who">-</property>
+  <property name="card_who_color">var(--text-color)</property>
+  <property name="card_status">-</property>
+  <property name="card_status_color">var(--text-color)</property>
+  <property name="card_date">-</property>
+  <property name="card_type">-</property>
+  <property name="card_lander">-</property>
+  <property name="card_rocket">-</property>
+  <property name="card_where">-</property>
+  <property name="card_place">-</property>
+  <property name="card_phase">-</property>
+  <property name="card_crew">-</property>
+  <property name="card_payloads">-</property>
+  <property name="card_note">-</property>
+  <property name="card_pin">-</property>
+  <property name="card_goto">Go to the place</property>
+  <property name="card_goto_display">none</property>
+  <property name="back_label">Back to the list</property>
+  <property name="plan_line">-</property>
+  <property name="phase_title">-</property>
+  <property name="phase_years">-</property>
+  <property name="phase_goal">-</property>
+  <property name="phase_crew">-</property>
+  <property name="phase_traffic">-</property>
+  <property name="phase_landers">-</property>
+  <property name="phase_also">-</property>
+  <property name="phase_base">Show the base at this phase</property>
+  <property name="legend_note">-</property>
+
+  <node id="plan-panel">
+    <node id="plan-head" tag:ui_drag_handle="true">
+      <text id="plan-title">Moon Base Plan</text>
+      <text id="plan-scene">{scene_label}</text>
+    </node>
+
+    <node id="plan-views" tag:class="chips"></node>
+
+    <node id="plan-years" tag:class="chips"></node>
+    <node id="plan-modes" tag:class="chips"></node>
+
+    <text id="plan-message">{message}</text>
+
+    <node id="plan-tabs" tag:class="chips"></node>
+
+    <node id="plan-page-missions" tag:class="page">
+      <text id="plan-summary" tag:class="note">{summary}</text>
+      <node id="plan-missions" tag:class="list" tag:ui_scroll_area="vertical"></node>
+    </node>
+
+    <node id="plan-page-card" tag:class="page">
+      <node tag:class="chips">
+        <button id="plan-back" tag:class="chip" on_press="runtime_ui_authored_action" tag:action="plan.back"><text>{back_label}</text></button>
+        <button id="plan-goto" tag:class="chip" on_press="runtime_ui_authored_action" tag:action="plan.goto"><text>{card_goto}</text></button>
+      </node>
+      <node id="plan-card" tag:class="list sheet" tag:ui_scroll_area="vertical">
+        <text id="card-name" tag:class="heading">{card_name}</text>
+        <text id="card-who">{card_who}</text>
+        <text id="card-pin" tag:class="note">{card_pin}</text>
+        <node tag:class="fact"><text tag:class="label">Status</text><text id="card-status" tag:class="value">{card_status}</text></node>
+        <node tag:class="fact"><text tag:class="label">Date</text><text tag:class="value">{card_date}</text></node>
+        <node tag:class="fact"><text tag:class="label">What</text><text tag:class="value">{card_type}</text></node>
+        <node tag:class="fact"><text tag:class="label">Lander</text><text tag:class="value">{card_lander}</text></node>
+        <node tag:class="fact"><text tag:class="label">Rocket</text><text tag:class="value">{card_rocket}</text></node>
+        <node tag:class="fact"><text tag:class="label">Where</text><text tag:class="value">{card_where}</text></node>
+        <node tag:class="fact"><text tag:class="label">The place</text><text tag:class="value">{card_place}</text></node>
+        <node tag:class="fact"><text tag:class="label">Moon Base</text><text tag:class="value">{card_phase}</text></node>
+        <node tag:class="fact"><text tag:class="label">Crew</text><text tag:class="value">{card_crew}</text></node>
+        <node tag:class="fact"><text tag:class="label">Carries</text><text tag:class="value">{card_payloads}</text></node>
+        <node tag:class="fact"><text tag:class="label">Note</text><text tag:class="value">{card_note}</text></node>
+        <text tag:class="section">Sources (numbers of docs/REFERENCES.md)</text>
+        <node id="plan-sources" tag:class="rows"></node>
+      </node>
+    </node>
+
+    <node id="plan-page-phases" tag:class="page">
+      <node id="plan-phases" tag:class="chips"></node>
+      <node id="plan-phase" tag:class="list sheet" tag:ui_scroll_area="vertical">
+        <text id="phase-title" tag:class="heading">{phase_title}</text>
+        <text id="phase-years" tag:class="note">{phase_years}</text>
+        <node tag:class="chips">
+          <button id="plan-phase-base" tag:class="chip" on_press="runtime_ui_authored_action" tag:action="plan.base"><text>{phase_base}</text></button>
+        </node>
+        <node tag:class="fact"><text tag:class="label">Goal</text><text tag:class="value">{phase_goal}</text></node>
+        <node tag:class="fact"><text tag:class="label">Crew</text><text tag:class="value">{phase_crew}</text></node>
+        <node tag:class="fact"><text tag:class="label">Flights</text><text tag:class="value">{phase_traffic}</text></node>
+        <node tag:class="fact"><text tag:class="label">Landers</text><text tag:class="value">{phase_landers}</text></node>
+        <text tag:class="section">What it delivers</text>
+        <node id="plan-delivers" tag:class="rows"></node>
+        <node tag:class="fact"><text tag:class="label">Also</text><text tag:class="value">{phase_also}</text></node>
+        <text tag:class="section">NASA counts it a success when</text>
+        <node id="plan-criteria" tag:class="rows"></node>
+        <text tag:class="section">Sources (numbers of docs/REFERENCES.md)</text>
+        <node id="plan-phase-sources" tag:class="rows"></node>
+        <text tag:class="section">The plan as a whole</text>
+        <text tag:class="value">{plan_line}</text>
+      </node>
+    </node>
+
+    <node id="plan-page-legend" tag:class="page">
+      <node id="plan-legend-scroll" tag:class="list sheet" tag:ui_scroll_area="vertical">
+        <text tag:class="section">Colours of the pins and of the names</text>
+        <node id="plan-legend" tag:class="rows"></node>
+        <text tag:class="note">{legend_note}</text>
+      </node>
+    </node>
+  </node>
+</template>

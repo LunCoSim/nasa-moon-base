@@ -1,0 +1,260 @@
+{
+  "kind": "lunco.runtime-ui-manifest.v1",
+  "surfaces": [
+    {
+      "id": "plan",
+      "title": "Moon Base Plan",
+      "namespace": "plan",
+      "gate": "interactive_scene_view",
+      "template": "ui/panel.html",
+      "stylesheet": "ui/panel.css",
+      "interactive": true,
+      "draggable": true,
+      "bindings": {
+        "scene_label": {
+          "source": "scene_label"
+        },
+        "message": {
+          "source": "message"
+        },
+        "message_display": {
+          "source": "message_display",
+          "css": true
+        },
+        "page_missions": {
+          "source": "page_missions",
+          "css": true
+        },
+        "page_card": {
+          "source": "page_card",
+          "css": true
+        },
+        "page_phases": {
+          "source": "page_phases",
+          "css": true
+        },
+        "page_legend": {
+          "source": "page_legend",
+          "css": true
+        },
+        "summary": {
+          "source": "summary"
+        },
+        "card_name": {
+          "source": "card_name"
+        },
+        "card_who": {
+          "source": "card_who"
+        },
+        "card_who_color": {
+          "source": "card_who_color",
+          "css": true
+        },
+        "card_status": {
+          "source": "card_status"
+        },
+        "card_status_color": {
+          "source": "card_status_color",
+          "css": true
+        },
+        "card_date": {
+          "source": "card_date"
+        },
+        "card_type": {
+          "source": "card_type"
+        },
+        "card_lander": {
+          "source": "card_lander"
+        },
+        "card_rocket": {
+          "source": "card_rocket"
+        },
+        "card_where": {
+          "source": "card_where"
+        },
+        "card_place": {
+          "source": "card_place"
+        },
+        "card_phase": {
+          "source": "card_phase"
+        },
+        "card_crew": {
+          "source": "card_crew"
+        },
+        "card_payloads": {
+          "source": "card_payloads"
+        },
+        "card_note": {
+          "source": "card_note"
+        },
+        "card_pin": {
+          "source": "card_pin"
+        },
+        "card_goto": {
+          "source": "card_goto"
+        },
+        "card_goto_display": {
+          "source": "card_goto_display",
+          "css": true
+        },
+        "back_label": {
+          "source": "back_label"
+        },
+        "plan_line": {
+          "source": "plan_line"
+        },
+        "phase_title": {
+          "source": "phase_title"
+        },
+        "phase_years": {
+          "source": "phase_years"
+        },
+        "phase_goal": {
+          "source": "phase_goal"
+        },
+        "phase_crew": {
+          "source": "phase_crew"
+        },
+        "phase_traffic": {
+          "source": "phase_traffic"
+        },
+        "phase_landers": {
+          "source": "phase_landers"
+        },
+        "phase_also": {
+          "source": "phase_also"
+        },
+        "phase_base": {
+          "source": "phase_base"
+        },
+        "legend_note": {
+          "source": "legend_note"
+        }
+      },
+      "collections": [
+        {
+          "source": "views",
+          "container": "plan-views",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "years",
+          "container": "plan-years",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "modes",
+          "container": "plan-modes",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "tabs",
+          "container": "plan-tabs",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "phases",
+          "container": "plan-phases",
+          "template": "ui/panel_chip.html",
+          "key": "key",
+          "css": [
+            "chip_bg",
+            "chip_fg",
+            "count_display"
+          ]
+        },
+        {
+          "source": "missions",
+          "container": "plan-missions",
+          "template": "ui/panel_mission.html",
+          "key": "key",
+          "css": [
+            "who_color",
+            "status_color",
+            "row_bg"
+          ]
+        },
+        {
+          "source": "sources",
+          "container": "plan-sources",
+          "template": "ui/panel_line.html",
+          "key": "key",
+          "css": [
+            "mark_color"
+          ]
+        },
+        {
+          "source": "delivers",
+          "container": "plan-delivers",
+          "template": "ui/panel_line.html",
+          "key": "key",
+          "css": [
+            "mark_color"
+          ]
+        },
+        {
+          "source": "criteria",
+          "container": "plan-criteria",
+          "template": "ui/panel_line.html",
+          "key": "key",
+          "css": [
+            "mark_color"
+          ]
+        },
+        {
+          "source": "phase_sources",
+          "container": "plan-phase-sources",
+          "template": "ui/panel_line.html",
+          "key": "key",
+          "css": [
+            "mark_color"
+          ]
+        },
+        {
+          "source": "legend",
+          "container": "plan-legend",
+          "template": "ui/panel_legend.html",
+          "key": "key",
+          "css": [
+            "mark_color"
+          ]
+        }
+      ],
+      "placement": {
+        "mode": "window",
+        "region": "scene_viewport",
+        "anchor": "top_right",
+        "offset": [
+          -12,
+          80
+        ],
+        "width": 400,
+        "height": 820
+      }
+    }
+  ]
+}

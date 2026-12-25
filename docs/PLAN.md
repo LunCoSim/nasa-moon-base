@@ -209,32 +209,32 @@ the study took it from pictures or from a similar machine, as each record's note
 
 | Hardware | Maker | Height m | Width × length m | Mass kg | Assumed | Sources |
 |---|---|---|---|---|---|---|
-| Blue Moon Mark 1 | Blue Origin | 8.05 | 5.0 × 5.0 | 21350 | width_m, length_m, specs.upper_body_width_m | [115](REFERENCES.md), [116](REFERENCES.md), [117](REFERENCES.md), [118](REFERENCES.md) |
-| Griffin | Voyager Technologies (Astrobotic) | 2.0 | 4.5 × 4.5 | 1265 | length_m | [121](REFERENCES.md), [122](REFERENCES.md), [123](REFERENCES.md), [124](REFERENCES.md), [125](REFERENCES.md), [126](REFERENCES.md), [127](REFERENCES.md) |
-| Nova-C | Intuitive Machines | 4.3 | 4.6 × 4.0 | 1908 | width_m, length_m | [128](REFERENCES.md), [129](REFERENCES.md) |
-| Blue Ghost | Firefly Aerospace | 2.0 | 3.5 × 3.5 | 1517 | length_m | [130](REFERENCES.md), [131](REFERENCES.md), [132](REFERENCES.md), [133](REFERENCES.md), [134](REFERENCES.md), [135](REFERENCES.md) |
-| Starship HLS | SpaceX | 52.0 | 14.0 × 12.3 | 100000 | width_m, length_m, specs.legs | [136](REFERENCES.md), [137](REFERENCES.md), [138](REFERENCES.md) |
-| Blue Moon Mark 2 | Blue Origin | 16.0 | 11.5 × 11.5 | 45000 | width_m, length_m, specs.body_diameter_m | [115](REFERENCES.md), [119](REFERENCES.md), [120](REFERENCES.md) |
-| Lanyue | China Manned Space Agency | 6.0 | 8.0 × 8.0 | 26000 | height_m, width_m, length_m | [149](REFERENCES.md), [150](REFERENCES.md), [151](REFERENCES.md), [152](REFERENCES.md) |
-| Chang'e-7 lander | China National Space Administration | 3.0 | 4.8 × 4.8 | 8200 | height_m, width_m, length_m, specs.legs | [153](REFERENCES.md), [154](REFERENCES.md), [155](REFERENCES.md), [156](REFERENCES.md) |
-| Argonaut | European Space Agency | 6.0 | 6.8 × 6.8 | 10000 | width_m, length_m | [139](REFERENCES.md), [140](REFERENCES.md), [141](REFERENCES.md), [142](REFERENCES.md) |
-| Nova-D | Intuitive Machines | 3.2 | 5.2 × 5.2 | not published | height_m, width_m, length_m, specs.legs | [157](REFERENCES.md), [158](REFERENCES.md), [159](REFERENCES.md), [128](REFERENCES.md) |
-| ULTRA | ispace | 3.6 | 3.3 × 3.3 | 1000 | length_m, specs.legs | [143](REFERENCES.md), [144](REFERENCES.md), [145](REFERENCES.md), [146](REFERENCES.md), [147](REFERENCES.md), [148](REFERENCES.md) |
-| Astronaut in a surface suit | Axiom Space | 1.9 | 0.8 × 0.6 | not published | height_m, width_m, length_m | [180](REFERENCES.md) |
-| Astrolab Crewed Lunar Vehicle (CLV-1) | Astrolab | 2.6 | 2.3 × 4.0 | 950 | specs.wheels | [160](REFERENCES.md), [13](REFERENCES.md), [1](REFERENCES.md), [161](REFERENCES.md) |
-| Lunar Outpost Pegasus terrain vehicle | Lunar Outpost | 2.3 | 3.6 × 3.3 | not published | height_m, width_m, length_m | [13](REFERENCES.md), [162](REFERENCES.md), [161](REFERENCES.md), [163](REFERENCES.md), [164](REFERENCES.md), [1](REFERENCES.md) |
-| JAXA pressurised rover (Toyota Lunar Cruiser) | JAXA, Toyota | 3.8 | 5.2 × 6.0 | 15000 | specs.wheels | [165](REFERENCES.md), [7](REFERENCES.md), [1](REFERENCES.md), [166](REFERENCES.md) |
-| Multi-Purpose Habitation module | Italian Space Agency | 7.5 | 4.2 × 6.0 | 15000 | height_m, width_m, specs.wheels | [167](REFERENCES.md), [20](REFERENCES.md), [1](REFERENCES.md), [10](REFERENCES.md) |
+| Blue Moon Mark 1 | Blue Origin | 8.05 | 5.0 × 5.0 | 21350 | width_m, length_m, specs.upper_body_width_m | [118](REFERENCES.md), [119](REFERENCES.md), [120](REFERENCES.md), [121](REFERENCES.md) |
+| Griffin | Voyager Technologies (Astrobotic) | 2.0 | 4.5 × 4.5 | 1265 | length_m | [124](REFERENCES.md), [125](REFERENCES.md), [126](REFERENCES.md), [127](REFERENCES.md), [128](REFERENCES.md), [129](REFERENCES.md), [130](REFERENCES.md) |
+| Nova-C | Intuitive Machines | 4.3 | 4.6 × 4.0 | 1908 | width_m, length_m | [131](REFERENCES.md), [132](REFERENCES.md) |
+| Blue Ghost | Firefly Aerospace | 2.0 | 3.5 × 3.5 | 1517 | length_m | [133](REFERENCES.md), [134](REFERENCES.md), [135](REFERENCES.md), [136](REFERENCES.md), [137](REFERENCES.md), [138](REFERENCES.md) |
+| Starship HLS | SpaceX | 52.0 | 14.0 × 12.3 | 100000 | width_m, length_m, specs.legs | [139](REFERENCES.md), [140](REFERENCES.md), [141](REFERENCES.md) |
+| Blue Moon Mark 2 | Blue Origin | 16.0 | 11.5 × 11.5 | 45000 | width_m, length_m, specs.body_diameter_m | [118](REFERENCES.md), [122](REFERENCES.md), [123](REFERENCES.md) |
+| Lanyue | China Manned Space Agency | 6.0 | 8.0 × 8.0 | 26000 | height_m, width_m, length_m | [152](REFERENCES.md), [153](REFERENCES.md), [154](REFERENCES.md), [155](REFERENCES.md) |
+| Chang'e-7 lander | China National Space Administration | 3.0 | 4.8 × 4.8 | 8200 | height_m, width_m, length_m, specs.legs | [156](REFERENCES.md), [157](REFERENCES.md), [158](REFERENCES.md), [159](REFERENCES.md) |
+| Argonaut | European Space Agency | 6.0 | 6.8 × 6.8 | 10000 | width_m, length_m | [142](REFERENCES.md), [143](REFERENCES.md), [144](REFERENCES.md), [145](REFERENCES.md) |
+| Nova-D | Intuitive Machines | 3.2 | 5.2 × 5.2 | not published | height_m, width_m, length_m, specs.legs | [160](REFERENCES.md), [161](REFERENCES.md), [162](REFERENCES.md), [131](REFERENCES.md) |
+| ULTRA | ispace | 3.6 | 3.3 × 3.3 | 1000 | length_m, specs.legs | [146](REFERENCES.md), [147](REFERENCES.md), [148](REFERENCES.md), [149](REFERENCES.md), [150](REFERENCES.md), [151](REFERENCES.md) |
+| Astronaut in a surface suit | Axiom Space | 1.9 | 0.8 × 0.6 | not published | height_m, width_m, length_m | [183](REFERENCES.md) |
+| Astrolab Crewed Lunar Vehicle (CLV-1) | Astrolab | 2.6 | 2.3 × 4.0 | 950 | specs.wheels | [163](REFERENCES.md), [13](REFERENCES.md), [1](REFERENCES.md), [164](REFERENCES.md) |
+| Lunar Outpost Pegasus terrain vehicle | Lunar Outpost | 2.3 | 3.6 × 3.3 | not published | height_m, width_m, length_m | [13](REFERENCES.md), [165](REFERENCES.md), [164](REFERENCES.md), [166](REFERENCES.md), [167](REFERENCES.md), [1](REFERENCES.md) |
+| JAXA pressurised rover (Toyota Lunar Cruiser) | JAXA, Toyota | 3.8 | 5.2 × 6.0 | 15000 | specs.wheels | [168](REFERENCES.md), [7](REFERENCES.md), [1](REFERENCES.md), [169](REFERENCES.md) |
+| Multi-Purpose Habitation module | Italian Space Agency | 7.5 | 4.2 × 6.0 | 15000 | height_m, width_m, specs.wheels | [170](REFERENCES.md), [20](REFERENCES.md), [1](REFERENCES.md), [10](REFERENCES.md) |
 | US surface habitat (generic) | NASA | 9.0 | 8.0 × 9.6 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [8](REFERENCES.md) |
-| Lunar Reactor-1 | NASA, US Department of Energy | 7.0 | 14.0 × 3.6 | not published | height_m, width_m, length_m | [168](REFERENCES.md), [1](REFERENCES.md), [10](REFERENCES.md) |
-| Solar power station (miniCAST tower) | NASA | 9.8 | 4.6 × 3.2 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [10](REFERENCES.md), [170](REFERENCES.md), [169](REFERENCES.md) |
-| Surface communications tower | NASA | 15.0 | 3.0 × 3.0 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [171](REFERENCES.md) |
+| Lunar Reactor-1 | NASA, US Department of Energy | 7.0 | 14.0 × 3.6 | not published | height_m, width_m, length_m | [171](REFERENCES.md), [1](REFERENCES.md), [10](REFERENCES.md) |
+| Solar power station (miniCAST tower) | NASA | 9.8 | 4.6 × 3.2 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [10](REFERENCES.md), [173](REFERENCES.md), [172](REFERENCES.md) |
+| Surface communications tower | NASA | 15.0 | 3.0 × 3.0 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [174](REFERENCES.md) |
 | MoonFall drone | NASA Jet Propulsion Laboratory | 1.22 | 2.13 × 2.13 | 249 | nothing | [21](REFERENCES.md), [7](REFERENCES.md), [13](REFERENCES.md) |
-| VIPER rover | NASA | 2.5 | 1.7 × 1.7 | 450 | nothing | [7](REFERENCES.md), [175](REFERENCES.md), [1](REFERENCES.md) |
-| PROMISE rover | NASA Jet Propulsion Laboratory | 2.1 | 2.8 × 3.0 | not published | height_m, width_m, length_m, specs.wheel_diameter_m | [172](REFERENCES.md), [173](REFERENCES.md), [174](REFERENCES.md), [10](REFERENCES.md) |
-| Astrolab FLIP rover | Astrolab | 2.0 | 2.0 × 2.3 | 500 | height_m, width_m, length_m, specs.wheels | [176](REFERENCES.md), [177](REFERENCES.md), [13](REFERENCES.md) |
-| IPEx excavator | NASA | 0.5 | 0.8 × 1.6 | 30 | height_m, width_m, length_m | [178](REFERENCES.md), [179](REFERENCES.md), [1](REFERENCES.md) |
+| VIPER rover | NASA | 2.5 | 1.7 × 1.7 | 450 | nothing | [7](REFERENCES.md), [178](REFERENCES.md), [1](REFERENCES.md) |
+| PROMISE rover | NASA Jet Propulsion Laboratory | 2.1 | 2.8 × 3.0 | not published | height_m, width_m, length_m, specs.wheel_diameter_m | [175](REFERENCES.md), [176](REFERENCES.md), [177](REFERENCES.md), [10](REFERENCES.md) |
+| Astrolab FLIP rover | Astrolab | 2.0 | 2.0 × 2.3 | 500 | height_m, width_m, length_m, specs.wheels | [179](REFERENCES.md), [180](REFERENCES.md), [13](REFERENCES.md) |
+| IPEx excavator | NASA | 0.5 | 0.8 × 1.6 | 30 | height_m, width_m, length_m | [181](REFERENCES.md), [182](REFERENCES.md), [1](REFERENCES.md) |
 | Prepared landing surface with berms | NASA | 2.5 | 50.0 × 50.0 | not published | height_m, width_m, length_m, specs.pad_diameter_m | [7](REFERENCES.md), [4](REFERENCES.md) |
-| Radioisotope power station | NASA, US Department of Energy | 1.5 | 1.6 × 1.6 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [174](REFERENCES.md) |
+| Radioisotope power station | NASA, US Department of Energy | 1.5 | 1.6 × 1.6 | not published | height_m, width_m, length_m | [7](REFERENCES.md), [177](REFERENCES.md) |
 | Pressurised logistics container | NASA | 2.9 | 2.6 × 3.4 | 4000 | height_m, width_m, length_m | [10](REFERENCES.md), [7](REFERENCES.md) |
 | Canada's Lunar Utility Vehicle | Canadian Space Agency | 2.4 | 2.4 × 3.6 | not published | height_m, width_m, length_m, specs.wheels | [103](REFERENCES.md), [7](REFERENCES.md) |

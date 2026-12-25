@@ -1,0 +1,15 @@
+<template>
+  <property name="key">-</property>
+  <property name="label">-</property>
+  <property name="count">-</property>
+  <property name="action">plan.none</property>
+  <property name="chip_bg">var(--button-background)</property>
+  <property name="chip_fg">var(--text-color)</property>
+  <property name="count_display">none</property>
+  <node tag:class="chip-row">
+    <button tag:class="chip" on_press="runtime_ui_authored_action" tag:action="{action}" tag:key="{key}">
+      <text tag:class="chip-label">{label}</text>
+      <text tag:class="chip-count">{count}</text>
+    </button>
+  </node>
+</template>

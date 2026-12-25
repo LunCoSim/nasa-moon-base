@@ -2,6 +2,23 @@ name = "Moon Base Plan"
 version = "0.1.0"
 description = "NASA's Moon Base plan on the real lunar south pole: every landing site pinned with who goes there and when, the base as it grows through the plan's three phases, and a model of each piece of hardware."
 
+[documents]
+runtime_ui = "ui/runtime_surfaces.json"
+
 [usd]
 default_scene = "sim/scenes/south_pole.usda"
 scenes = ["sim/scenes/*.usda", "sim/scenes/tests/*.usda"]
+
+[verification]
+
+[[verification.cases]]
+name = "MoonBasePlan::PanelFollowsYear"
+scene = "sim/scenes/tests/panel_years.usda"
+script = "sim/scripts/tests/panel_years.rhai"
+verdict_channel = "PLAN_PANEL_YEARS"
+
+[[verification.cases]]
+name = "MoonBasePlan::PanelReportsUnknownSite"
+scene = "sim/scenes/tests/panel_unknown_site.usda"
+script = "sim/scripts/tests/panel_unknown_site.rhai"
+verdict_channel = "PLAN_PANEL_SITE"

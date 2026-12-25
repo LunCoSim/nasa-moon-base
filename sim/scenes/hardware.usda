@@ -573,4 +573,12 @@ def Xform "World"
         double3 xformOp:translate = (47.24876, 95.92014, 83.84482)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
+    def Scope "Panel" (
+        prepend apiSchemas = ["LunCoProgramAPI"]
+    )
+    {
+        uniform token info:implementationSource = "sourceAsset"
+        uniform asset info:sourceAsset = @../../sim/scripts/panel.rhai@
+        uniform bool lunco:program:realtimeSafe = false
+    }
 }

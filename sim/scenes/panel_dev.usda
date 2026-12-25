@@ -1,0 +1,338 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "A plain ground with seven pins, for working on the panel without the maps."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def DistantLight "Sun" (
+        prepend references = @lunco://lighting/sun.usda@</Sun>
+    )
+    {
+        double3 xformOp:rotateXYZ = (-35, 40, 0)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+    def DomeLight "SkyLight"
+    {
+        float inputs:intensity = 15000
+        color3f inputs:color = (0.7, 0.75, 0.9)
+    }
+    def Cube "Ground" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        double size = 1
+        double3 xformOp:translate = (0.0, -5.0, 0.0)
+        double3 xformOp:scale = (6000.0, 10.0, 6000.0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        rel material:binding = </World/Looks/Regolith>
+    }
+    def Scope "Pins"
+    {
+        def Xform "shackleton_connecting_ridge"
+        {
+            custom string plan:site = "shackleton-connecting-ridge"
+            double3 xformOp:translate = (-1200.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/shackleton_connecting_ridge>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/shackleton_connecting_ridge>
+            }
+        }
+        def Xform "mons_mouton"
+        {
+            custom string plan:site = "mons-mouton"
+            double3 xformOp:translate = (-800.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/mons_mouton>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/mons_mouton>
+            }
+        }
+        def Xform "change_7_site"
+        {
+            custom string plan:site = "change-7-site"
+            double3 xformOp:translate = (-400.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/change_7_site>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/change_7_site>
+            }
+        }
+        def Xform "connecting_ridge_lupex"
+        {
+            custom string plan:site = "connecting-ridge-lupex"
+            double3 xformOp:translate = (0.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/connecting_ridge_lupex>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/connecting_ridge_lupex>
+            }
+        }
+        def Xform "haworth_rim_ipex"
+        {
+            custom string plan:site = "haworth-rim-ipex"
+            double3 xformOp:translate = (400.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/haworth_rim_ipex>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/haworth_rim_ipex>
+            }
+        }
+        def Xform "haworth_region"
+        {
+            custom string plan:site = "haworth-region"
+            double3 xformOp:translate = (800.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/haworth_region>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/haworth_region>
+            }
+        }
+        def Xform "shackleton_crater"
+        {
+            custom string plan:site = "shackleton-crater"
+            double3 xformOp:translate = (1200.0, 0.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double height = 120
+                double radius = 6
+                token axis = "Y"
+                double3 xformOp:translate = (0.0, 60.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/shackleton_crater>
+            }
+            def Sphere "Head" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                double radius = 30
+                double3 xformOp:translate = (0.0, 140.0, 0.0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+                rel material:binding = </World/Looks/shackleton_crater>
+            }
+        }
+    }
+    def Camera "Avatar" (
+        prepend apiSchemas = ["LunCoCameraAPI", "LunCoAvatarAPI"]
+        prepend references = @lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>
+    )
+    {
+        uniform bool lunco:avatar = true
+        double3 lunco:cameraLookAt = (0, 60, 0)
+        float focalLength = 24
+        float2 clippingRange = (1, 1000000)
+        double3 xformOp:translate = (0.0, 900.0, 2600.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Scope "Panel" (
+        prepend apiSchemas = ["LunCoProgramAPI"]
+    )
+    {
+        uniform token info:implementationSource = "sourceAsset"
+        uniform asset info:sourceAsset = @../../sim/scripts/panel.rhai@
+        uniform bool lunco:program:realtimeSafe = false
+        custom double lunco:param:pin_distance_m = 900.0
+    }
+    def Scope "Looks"
+    {
+        def Material "Regolith"
+        {
+            token outputs:surface.connect = </World/Looks/Regolith/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.32, 0.32, 0.33)
+                float inputs:metallic = 0.0
+                float inputs:roughness = 0.95
+                token outputs:surface
+            }
+        }
+        def Material "shackleton_connecting_ridge"
+        {
+            token outputs:surface.connect = </World/Looks/shackleton_connecting_ridge/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.1, 0.95, 0.95)
+                color3f inputs:emissiveColor = (0.2, 1.9, 1.9)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "mons_mouton"
+        {
+            token outputs:surface.connect = </World/Looks/mons_mouton/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.16, 0.45, 0.95)
+                color3f inputs:emissiveColor = (0.32, 0.9, 1.9)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "change_7_site"
+        {
+            token outputs:surface.connect = </World/Looks/change_7_site/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.9, 0.16, 0.14)
+                color3f inputs:emissiveColor = (1.8, 0.32, 0.28)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "connecting_ridge_lupex"
+        {
+            token outputs:surface.connect = </World/Looks/connecting_ridge_lupex/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.95, 0.4, 0.7)
+                color3f inputs:emissiveColor = (1.9, 0.8, 1.4)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "haworth_rim_ipex"
+        {
+            token outputs:surface.connect = </World/Looks/haworth_rim_ipex/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.16, 0.45, 0.95)
+                color3f inputs:emissiveColor = (0.32, 0.9, 1.9)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "haworth_region"
+        {
+            token outputs:surface.connect = </World/Looks/haworth_region/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.76, 0.6, 0.42)
+                color3f inputs:emissiveColor = (1.52, 1.2, 0.84)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+        def Material "shackleton_crater"
+        {
+            token outputs:surface.connect = </World/Looks/shackleton_crater/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.5, 0.5, 0.5)
+                color3f inputs:emissiveColor = (1.0, 1.0, 1.0)
+                float inputs:roughness = 0.6
+                token outputs:surface
+            }
+        }
+    }
+}

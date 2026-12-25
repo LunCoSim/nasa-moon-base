@@ -1,0 +1,107 @@
+@import "lunco://ui/runtime_fonts.css";
+
+/* The panel of the Moon Base Plan twin. Colours, spacing and text sizes are the
+   application theme's; the only colours of its own are the groups' colours,
+   which come from data/agencies.json through the rows. */
+:root {
+  --ui-message-display: none;
+  --ui-page-missions: flex;
+  --ui-page-card: none;
+  --ui-page-phases: none;
+  --ui-page-legend: none;
+  --ui-card-goto-display: none;
+  --ui-card-who-color: var(--text-color);
+  --ui-card-status-color: var(--text-color);
+  --ui-chip-bg: var(--button-background);
+  --ui-chip-fg: var(--text-color);
+  --ui-count-display: none;
+  --ui-who-color: var(--text-color);
+  --ui-status-color: var(--text-color);
+  --ui-row-bg: var(--panel-inner);
+  --ui-mark-color: var(--muted-color);
+}
+
+#plan-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: var(--space-panel);
+  row-gap: var(--space-item);
+  border-width: 1px;
+  border-color: var(--panel-border);
+  border-radius: var(--radius-window);
+  background-color: var(--panel-background);
+  color: var(--text-color);
+  font-family: "LunCo UI";
+  font-size: var(--font-label);
+  overflow: hidden;
+}
+
+#plan-head { display: flex; flex-direction: row; flex-shrink: 0; align-items: baseline; justify-content: space-between; column-gap: var(--space-item); }
+#plan-title { font-size: var(--font-section); color: var(--text-color); }
+#plan-scene { font-size: var(--font-caption); color: var(--muted-color); }
+#plan-message { display: var(--ui-message-display); flex-shrink: 0; font-size: var(--font-caption); color: var(--caution-color); }
+
+.chips { display: flex; flex-direction: row; flex-wrap: wrap; flex-shrink: 0; column-gap: 4px; row-gap: 4px; }
+.chip-row { display: flex; flex-shrink: 0; }
+.chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 2px 6px;
+  border-width: 1px;
+  border-color: var(--button-border);
+  border-radius: var(--radius-button);
+  background-color: var(--ui-chip-bg);
+}
+.chip:hover { border-color: var(--accent-color); }
+.chip text { font-size: var(--font-label); color: var(--ui-chip-fg); }
+.chip .chip-count { display: var(--ui-count-display); font-size: var(--font-dense); color: var(--ui-chip-fg); }
+#plan-goto { display: var(--ui-card-goto-display); }
+
+.page { flex-direction: column; flex-grow: 1; flex-shrink: 1; min-height: 0px; row-gap: var(--space-item); }
+#plan-page-missions { display: var(--ui-page-missions); }
+#plan-page-card { display: var(--ui-page-card); }
+#plan-page-phases { display: var(--ui-page-phases); }
+#plan-page-legend { display: var(--ui-page-legend); }
+
+.list { display: flex; flex-direction: column; flex-grow: 1; flex-shrink: 1; min-height: 0px; row-gap: 5px; overflow: scroll; }
+.sheet { padding: 6px 8px; border-radius: var(--radius-button); background-color: var(--panel-inner); }
+.rows { display: flex; flex-direction: column; flex-shrink: 0; row-gap: 3px; }
+.note { flex-shrink: 0; font-size: var(--font-caption); color: var(--muted-color); }
+.section { flex-shrink: 0; padding-top: 4px; font-size: var(--font-caption); color: var(--accent-color); }
+.heading { flex-shrink: 0; font-size: var(--font-section); color: var(--text-color); }
+
+.fact { display: flex; flex-direction: row; flex-shrink: 0; column-gap: var(--space-item); }
+.fact .label { width: 4.2rem; flex-shrink: 0; font-size: var(--font-caption); color: var(--muted-color); }
+.fact .value { flex-grow: 1; flex-shrink: 1; flex-basis: 0px; min-width: 0px; font-size: var(--font-label); color: var(--text-color); }
+.value { font-size: var(--font-label); color: var(--text-color); }
+
+.mission { display: flex; flex-direction: column; flex-shrink: 0; width: 100%; }
+.mission-button {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  row-gap: 2px;
+  padding: 5px 7px;
+  border-width: 1px;
+  border-color: var(--panel-border);
+  border-radius: var(--radius-button);
+  background-color: var(--ui-row-bg);
+}
+.mission-button:hover { border-color: var(--accent-color); }
+.mission-top { display: flex; flex-direction: row; align-items: center; column-gap: 6px; }
+.swatch { width: 10px; height: 10px; flex-shrink: 0; border-radius: 5px; background-color: var(--ui-who-color); }
+.mission-name { flex-grow: 1; flex-shrink: 1; flex-basis: 0px; min-width: 0px; font-size: var(--font-body); color: var(--text-color); }
+.mission-when { flex-shrink: 0; font-size: var(--font-caption); color: var(--muted-color); }
+.mission-status { flex-shrink: 0; font-size: var(--font-caption); color: var(--ui-status-color); }
+.mission-who { font-size: var(--font-label); color: var(--ui-who-color); }
+#card-who { flex-shrink: 0; font-size: var(--font-label); color: var(--ui-card-who-color); }
+#card-status { color: var(--ui-card-status-color); }
+
+.line { display: flex; flex-direction: row; flex-shrink: 0; align-items: flex-start; column-gap: 6px; }
+.line .swatch { margin-top: 4px; background-color: var(--ui-mark-color); }
+.line-mark { width: 2.2rem; flex-shrink: 0; font-size: var(--font-label); color: var(--ui-mark-color); }
+.line-text { flex-grow: 1; flex-shrink: 1; flex-basis: 0px; min-width: 0px; font-size: var(--font-label); color: var(--text-color); }

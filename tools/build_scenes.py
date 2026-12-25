@@ -14,6 +14,7 @@ LAYERS: a dict from the layer's path in the twin to a function returning its tex
     hardware_surface.py   sim/components/*.usda of rovers and base equipment, and the gallery scene
     sites.py              the Moon and south pole maps with their pins
     base.py               the base at each phase of the plan
+    panel.py              the panel's test scenes (it also writes ui/panel_index.json: see tools/build.sh)
 """
 import argparse, importlib, json, sys
 from pathlib import Path
@@ -21,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build.usd import Sim
 
-MODULES = ("hardware_landers", "hardware_surface", "sites", "base")
+MODULES = ("hardware_landers", "hardware_surface", "sites", "base", "panel")
 
 def layers():
     out = {}

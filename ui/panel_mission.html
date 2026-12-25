@@ -1,0 +1,25 @@
+<template>
+  <property name="key">-</property>
+  <property name="name">-</property>
+  <property name="status">-</property>
+  <property name="who">-</property>
+  <property name="lander">-</property>
+  <property name="where">-</property>
+  <property name="when">-</property>
+  <property name="who_color">var(--text-color)</property>
+  <property name="status_color">var(--text-color)</property>
+  <property name="row_bg">var(--panel-inner)</property>
+  <node tag:class="mission">
+    <button tag:class="mission-button" on_press="runtime_ui_authored_action" tag:action="plan.mission" tag:key="{key}">
+      <node tag:class="mission-top">
+        <node tag:class="swatch"></node>
+        <text tag:class="mission-name">{name}</text>
+        <text tag:class="mission-when">{when}</text>
+        <text tag:class="mission-status">{status}</text>
+      </node>
+      <text tag:class="mission-who">{who}</text>
+      <node tag:class="fact"><text tag:class="label">Lander</text><text tag:class="value">{lander}</text></node>
+      <node tag:class="fact"><text tag:class="label">Where</text><text tag:class="value">{where}</text></node>
+    </button>
+  </node>
+</template>
