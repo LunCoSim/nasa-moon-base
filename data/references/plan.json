@@ -79,13 +79,21 @@
   "read": "2026-12-25",
   "used_for": "Sub-phases and their success criteria: vendors landing twice, power through the night, microgrids at three or more sites, crew of 2 then 4 for 28 days, more than 20 kW nuclear"
  },
+ "nasa-vol02-moon-base": {
+  "title": "Human Exploration Architecture, Volume 02: Moon Base (HSMD-400)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-02-moon-base.pdf",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "Read in full (109 pages). Phase names, goals and success criteria (pages 13 to 34); key performance figures by phase (37); placement distances (12); notional site layouts with a central habitation region and remote exploration regions (17 to 19); logistics masses (57 to 60); the elements and the phases each belongs to (76 to 93)"
+ },
  "nasa-architecture-definition": {
   "title": "Architecture definition documents",
   "publisher": "NASA",
   "url": "https://www.nasa.gov/architecture-definition/",
   "date": "2026-12",
   "read": "2026-12-25",
-  "used_for": "Where the Artemis and Moon Base volumes of the December 2026 architecture are published (not read in full)"
+  "used_for": "Where the volumes of the December 2026 architecture are published. Volume 02, Moon Base, was read in full (nasa-vol02-moon-base); the other volumes and the spreadsheets of functions and gaps were not"
  },
  "nasa-release-initiatives": {
   "title": "NASA Unveils Initiatives to Achieve America's National Space Policy",

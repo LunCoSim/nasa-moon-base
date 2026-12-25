@@ -36,428 +36,433 @@
    "publisher": "NASA",
    "title": "Human Exploration Architecture: 2026 Update (NP-2026-12-6897-HQ)"
   },
+  "nasa-vol02-moon-base": {
+   "n": 11,
+   "publisher": "NASA",
+   "title": "Human Exploration Architecture, Volume 02: Moon Base (HSMD-400)"
+  },
   "nasa-release-initiatives": {
-   "n": 12,
+   "n": 13,
    "publisher": "NASA",
    "title": "NASA Unveils Initiatives to Achieve America's National Space Policy"
   },
   "nasa-update-rovers-landers": {
-   "n": 13,
+   "n": 14,
    "publisher": "NASA",
    "title": "NASA Provides Update on Moon Base Rovers, Landers, Missions (release 26-046)"
   },
   "nasa-more-science": {
-   "n": 14,
+   "n": 15,
    "publisher": "NASA",
    "title": "NASA Awards More Moon Base Science, Previews New Opportunities (release 26-053)"
   },
   "nasa-expand-development": {
-   "n": 15,
+   "n": 16,
    "publisher": "NASA",
    "title": "NASA Awards Contracts to Expand Moon Base Development (release 26-107)"
   },
   "nasa-transport-tech-science": {
-   "n": 16,
+   "n": 17,
    "publisher": "NASA",
    "title": "NASA Awards Moon Base Transportation, Technology, Science Projects (release 26-095)"
   },
   "nasa-cargo-landers-tech-demos": {
-   "n": 17,
+   "n": 18,
    "publisher": "NASA",
    "title": "NASA Provides Updates on Moon Base Cargo Landers, Tech Demonstrations"
   },
   "nasa-progress-rovers": {
-   "n": 19,
+   "n": 20,
    "publisher": "NASA",
    "title": "NASA Provides Progress Update on Moon Base Rovers"
   },
   "nasa-asi-habitat": {
-   "n": 20,
+   "n": 21,
    "publisher": "NASA",
    "title": "NASA, Italian Space Agency partner to build, launch Moon Base habitat"
   },
   "jpl-moonfall": {
-   "n": 21,
+   "n": 22,
    "publisher": "NASA Jet Propulsion Laboratory",
    "title": "MoonFall"
   },
   "nasa-event-blue-moon-mk1": {
-   "n": 22,
+   "n": 23,
    "publisher": "NASA",
    "title": "Moon Base: Blue Origin Blue Moon Mark 1"
   },
   "nasa-event-griffin": {
-   "n": 23,
+   "n": 24,
    "publisher": "NASA",
    "title": "Moon Base: Voyager Griffin-1"
   },
   "nasa-im5-award": {
-   "n": 24,
+   "n": 25,
    "publisher": "NASA",
    "title": "NASA selects Intuitive Machines to deliver Artemis science, tech to Moon"
   },
   "nasa-clps-deliveries": {
-   "n": 25,
+   "n": 26,
    "publisher": "NASA Science",
    "title": "CLPS deliveries"
   },
   "nasa-artemis-iii": {
-   "n": 27,
+   "n": 28,
    "publisher": "NASA",
    "title": "Artemis III"
   },
   "nasa-artemis-iv": {
-   "n": 28,
+   "n": 29,
    "publisher": "NASA",
    "title": "Artemis IV"
   },
   "nasa-readiness-oct-2026": {
-   "n": 29,
+   "n": 30,
    "publisher": "NASA",
    "title": "Artemis acceleration readiness, October 2026"
   },
   "lpsc-2026-1901": {
-   "n": 31,
+   "n": 32,
    "publisher": "T. George and others, 57th Lunar and Planetary Science Conference, abstract 1901",
    "title": "Artemis III Site Selection Update: Down-Selection From 13 to 9 Candidate Regions"
   },
   "nasa-kick-stage": {
-   "n": 33,
+   "n": 34,
    "publisher": "NASA",
    "title": "NASA, Northrop Grumman work toward extra kick for Artemis"
   },
   "nasa-artemis-iii-prep": {
-   "n": 34,
+   "n": 35,
    "publisher": "NASA",
    "title": "NASA advances Artemis III rocket test preparations, spacecraft build"
   },
   "usgs-mons-malapert": {
-   "n": 39,
+   "n": 40,
    "publisher": "IAU / USGS Gazetteer",
    "title": "Mons Malapert"
   },
   "usgs-lunar-vise-site": {
-   "n": 40,
+   "n": 41,
    "publisher": "J.-P. Williams and others, Planetary Science Journal, doi 10.3847/PSJ/ae7d2c (USGS publications page)",
    "title": "Lunar-VISE landing site selection and characterization at Mons Gruithuisen Gamma"
   },
   "ntrs-lunar-vertex-site": {
-   "n": 41,
+   "n": 42,
    "publisher": "NASA Technical Reports Server",
    "title": "Lunar Vertex landing site at Reiner Gamma (LPSC 2023, abstract 1780)"
   },
   "wiki-artemis-missions": {
-   "n": 42,
+   "n": 43,
    "publisher": "Wikipedia",
    "title": "List of Artemis missions"
   },
   "wiki-artemis-program": {
-   "n": 43,
+   "n": 44,
    "publisher": "Wikipedia",
    "title": "Artemis program"
   },
   "wiki-artemis-iii": {
-   "n": 44,
+   "n": 45,
    "publisher": "Wikipedia",
    "title": "Artemis III"
   },
   "wiki-artemis-iv": {
-   "n": 45,
+   "n": 46,
    "publisher": "Wikipedia",
    "title": "Artemis IV"
   },
   "wiki-artemis-v": {
-   "n": 46,
+   "n": 47,
    "publisher": "Wikipedia",
    "title": "Artemis V"
   },
   "wiki-clps": {
-   "n": 47,
+   "n": 48,
    "publisher": "Wikipedia",
    "title": "Commercial Lunar Payload Services"
   },
   "wiki-moon-missions": {
-   "n": 48,
+   "n": 49,
    "publisher": "Wikipedia",
    "title": "List of missions to the Moon"
   },
   "wiki-griffin-1": {
-   "n": 49,
+   "n": 50,
    "publisher": "Wikipedia",
    "title": "Griffin Mission One"
   },
   "wiki-im-2": {
-   "n": 50,
+   "n": 51,
    "publisher": "Wikipedia",
    "title": "IM-2"
   },
   "wiki-im-3": {
-   "n": 51,
+   "n": 52,
    "publisher": "Wikipedia",
    "title": "IM-3"
   },
   "wiki-im-4": {
-   "n": 52,
+   "n": 53,
    "publisher": "Wikipedia",
    "title": "IM-4"
   },
   "wiki-blue-ghost-m1": {
-   "n": 53,
+   "n": 54,
    "publisher": "Wikipedia",
    "title": "Blue Ghost Mission 1"
   },
   "wiki-blue-ghost-m2": {
-   "n": 54,
+   "n": 55,
    "publisher": "Wikipedia",
    "title": "Blue Ghost Mission 2"
   },
   "wiki-blue-ghost": {
-   "n": 55,
+   "n": 56,
    "publisher": "Wikipedia",
    "title": "Firefly Aerospace Blue Ghost"
   },
   "wiki-blue-moon-pathfinder-1": {
-   "n": 56,
+   "n": 57,
    "publisher": "Wikipedia",
    "title": "Blue Moon Pathfinder Mission 1"
   },
   "wiki-blue-moon-pathfinder-2": {
-   "n": 57,
+   "n": 58,
    "publisher": "Wikipedia",
    "title": "Blue Moon Pathfinder Mission 2"
   },
   "wiki-hakuto-r-m2": {
-   "n": 58,
+   "n": 59,
    "publisher": "Wikipedia",
    "title": "Hakuto-R Mission 2"
   },
   "wiki-starship-hls": {
-   "n": 59,
+   "n": 60,
    "publisher": "Wikipedia",
    "title": "Starship HLS"
   },
   "wiki-blue-moon": {
-   "n": 60,
+   "n": 61,
    "publisher": "Wikipedia",
    "title": "Blue Moon (spacecraft)"
   },
   "wiki-new-glenn-explosion": {
-   "n": 61,
+   "n": 62,
    "publisher": "Wikipedia",
    "title": "2026 New Glenn rocket explosion"
   },
   "wiki-ltv": {
-   "n": 62,
+   "n": 63,
    "publisher": "Wikipedia",
    "title": "Lunar Terrain Vehicle"
   },
   "wiki-mons-mouton": {
-   "n": 63,
+   "n": 64,
    "publisher": "Wikipedia",
    "title": "Mons Mouton"
   },
   "wiki-change-7": {
-   "n": 66,
+   "n": 67,
    "publisher": "Wikipedia",
    "title": "Chang'e 7"
   },
   "wiki-change-8": {
-   "n": 67,
+   "n": 68,
    "publisher": "Wikipedia",
    "title": "Chang'e 8"
   },
   "wiki-ilrs": {
-   "n": 68,
+   "n": 69,
    "publisher": "Wikipedia",
    "title": "International Lunar Research Station"
   },
   "wiki-chandrayaan-4": {
-   "n": 69,
+   "n": 70,
    "publisher": "Wikipedia",
    "title": "Chandrayaan-4"
   },
   "wiki-lupex": {
-   "n": 70,
+   "n": 71,
    "publisher": "Wikipedia",
    "title": "Lunar Polar Exploration Mission"
   },
   "wiki-luna-27": {
-   "n": 71,
+   "n": 72,
    "publisher": "Wikipedia",
    "title": "Luna 27"
   },
   "wiki-emirates-lunar": {
-   "n": 72,
+   "n": 73,
    "publisher": "Wikipedia",
    "title": "Emirates Lunar Mission"
   },
   "wiki-ayap-1": {
-   "n": 73,
+   "n": 74,
    "publisher": "Wikipedia",
    "title": "AYAP-1"
   },
   "wiki-mengzhou-1": {
-   "n": 74,
+   "n": 75,
    "publisher": "Wikipedia",
    "title": "Mengzhou 1"
   },
   "spaceflightnow-moon-base": {
-   "n": 75,
+   "n": 76,
    "publisher": "Spaceflight Now",
    "title": "NASA outlines ambitious $20 billion plan for Moon base"
   },
   "cbs-moon-base": {
-   "n": 76,
+   "n": 77,
    "publisher": "CBS News",
    "title": "NASA unveils ambitious $20 billion plan to build moon base near lunar south pole"
   },
   "techtimes-moon-base": {
-   "n": 77,
+   "n": 78,
    "publisher": "Tech Times",
    "title": "NASA Moon Base: $30B, 79-launch plan locks Shackleton crater by 2036"
   },
   "astronomy-moon-base": {
-   "n": 78,
+   "n": 79,
    "publisher": "Astronomy",
    "title": "How NASA plans to build a Moon Base"
   },
   "spaceflightnow-ltv": {
-   "n": 81,
+   "n": 82,
    "publisher": "Spaceflight Now",
    "title": "Next-gen astronaut Moon rovers aim for deployment ahead of Artemis 4 crew arrival"
   },
   "planetary-clps": {
-   "n": 83,
+   "n": 84,
    "publisher": "The Planetary Society",
    "title": "CLPS: NASA's commercial Moon landing missions"
   },
   "firefly-blue-ghost-m2": {
-   "n": 84,
+   "n": 85,
    "publisher": "Firefly Aerospace",
    "title": "Blue Ghost Mission 2"
   },
   "astrobotic-two-contracts": {
-   "n": 85,
+   "n": 86,
    "publisher": "Astrobotic",
    "title": "Astrobotic Awarded 2 NASA Contracts for CLPS Moon Base Missions"
   },
   "satellitetoday-lid1": {
-   "n": 86,
+   "n": 87,
    "publisher": "Via Satellite",
    "title": "Voyager to Deliver NASA Mission to Moon Base Under $160M Award"
   },
   "ispace-cp12-notice": {
-   "n": 87,
+   "n": 88,
    "publisher": "ispace",
    "title": "Notice Regarding NASA's CP-12 Contract Between ispace-U.S. and Draper"
   },
   "ispace-mission-3": {
-   "n": 88,
+   "n": 89,
    "publisher": "ispace",
    "title": "Mission 3"
   },
   "ispace-mission-4": {
-   "n": 89,
+   "n": 90,
    "publisher": "ispace",
    "title": "Mission 4"
   },
   "sciam-change-7": {
-   "n": 90,
+   "n": 91,
    "publisher": "Scientific American",
    "title": "China delays ambitious Chang'e 7 moon mission until 2027"
   },
   "azmth-ilrs": {
-   "n": 91,
+   "n": 92,
    "publisher": "azmth.space",
    "title": "International Lunar Research Station"
   },
   "azmth-blue-moon-mk1": {
-   "n": 92,
+   "n": 93,
    "publisher": "azmth.space",
    "title": "Blue Moon Mark 1"
   },
   "cgtn-crewed-2030": {
-   "n": 93,
+   "n": 94,
    "publisher": "CGTN",
    "title": "China gears up for crewed Moon landing by 2030"
   },
   "natureasia-rimae-bode": {
-   "n": 94,
+   "n": 95,
    "publisher": "Nature Asia press release on M. Yang and others, Nature Astronomy, doi 10.1038/s41550-026-02790-0",
    "title": "A candidate landing site for China's first crewed lunar mission (title recovered by search; page not reachable)"
   },
   "starlust-isaacman": {
-   "n": 95,
+   "n": 96,
    "publisher": "Starlust",
    "title": "'Dodged a bullet': NASA chief Jared Isaacman relieved by delay in China's Chang'e-7 Moon mission"
   },
   "meduza-luna": {
-   "n": 96,
+   "n": 97,
    "publisher": "Meduza",
    "title": "Russia revises launch timeline for Luna-28, Luna-29 and Luna-30"
   },
   "wnn-russia-reactor": {
-   "n": 97,
+   "n": 98,
    "publisher": "World Nuclear News",
    "title": "Russia targeting lunar power station by 2036"
   },
   "esa-argonaut": {
-   "n": 98,
+   "n": 99,
    "publisher": "ESA",
    "title": "Argonaut: a first European lunar lander"
   },
   "flightglobal-gateway": {
-   "n": 99,
+   "n": 100,
    "publisher": "FlightGlobal",
    "title": "ESA looks to repurpose Gateway space station modules after NASA's lunar base shift"
   },
   "europeanspaceflight-mph": {
-   "n": 100,
+   "n": 101,
    "publisher": "European Spaceflight",
    "title": "Italy's Lunar Habitat Clears NASA System Requirements Review"
   },
   "phys-esa-seats": {
-   "n": 101,
+   "n": 102,
    "publisher": "AFP on Phys.org",
    "title": "Europe to negotiate with NASA on lunar missions: ESA"
   },
   "csa-artemis": {
-   "n": 102,
+   "n": 103,
    "publisher": "Canadian Space Agency",
    "title": "Artemis missions"
   },
   "csa-utility-rover": {
-   "n": 103,
+   "n": 104,
    "publisher": "Canadian Space Agency",
    "title": "Canadian utility rover on the Moon"
   },
   "spaceq-canada": {
-   "n": 104,
+   "n": 105,
    "publisher": "SpaceQ",
    "title": "Canadian Moon rover"
   },
   "collectspace-japan": {
-   "n": 105,
+   "n": 106,
    "publisher": "collectSPACE",
    "title": "Japanese astronauts will join NASA moon landings in return for rover"
   },
   "koreatimes-sites": {
-   "n": 106,
+   "n": 107,
    "publisher": "The Korea Times",
    "title": "From 'Lake of Death' to Clavius, Korea searches moon for 2032 landing sites"
   },
   "space-gov-au-roo-ver": {
-   "n": 107,
+   "n": 108,
    "publisher": "Australian Space Agency",
    "title": "Meet Roo-ver"
   },
   "ynet-beresheet-2": {
-   "n": 108,
+   "n": 109,
    "publisher": "Ynetnews",
    "title": "From moonshot to funding freeze: SpaceIL halts Beresheet 2 lunar mission"
   },
   "aa-ayap": {
-   "n": 109,
+   "n": 110,
    "publisher": "Anadolu Agency",
    "title": "Türkiye plans to launch lunar spacecraft in early 2027"
   }
@@ -491,7 +496,8 @@
   "landing-pad": "Prepared landing surface with berms",
   "rtg-station": "Radioisotope power station",
   "cargo-container": "Pressurised logistics container",
-  "lunar-utility-vehicle": "Canada's Lunar Utility Vehicle"
+  "lunar-utility-vehicle": "Canada's Lunar Utility Vehicle",
+  "logistics-pallet": "Logistics pallet (2 tonnes)"
  },
  "kinds": [
   {

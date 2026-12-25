@@ -34,8 +34,9 @@
    }
   ],
   "site": {
-   "text": "Near the lunar south pole. NASA has chosen no site and publishes no coordinates: it studies several areas, says the base will not occupy a single site, and plans power at three or more sites in Phase 2. The only places it has named are the Shackleton Connecting Ridge (first Moon Base mission), Mons Mouton (Griffin) and Haworth crater (IPEx).",
+   "text": "Near the lunar south pole. NASA has chosen no site and publishes no coordinates. Its Moon Base volume says no single place serves every purpose: the base is a central habitation region with remote exploration regions around it, spread over many square kilometres 'more akin to island chains than a single, dense base' (page 8), and its site layouts are 'purely notional'; later work will choose the site (page 13). The only places NASA has named are the Shackleton Connecting Ridge (first Moon Base mission), Mons Mouton (Griffin) and Haworth crater (IPEx).",
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-moonbase-faq",
     "nasa-moonbase-environment",
     "nasa-moonbase-phases",
@@ -47,7 +48,10 @@
     "Ridges in sunlight most of the time, for solar power",
     "Very old terrain of the South Pole-Aitken basin",
     "Sight of Earth for communications"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "8, 11-13, 17-19"
+   }
   },
   "pace": {
    "text": "Crewed landings at least once a year from 2028, aiming for every six months.",
@@ -102,13 +106,62 @@
      "nasa-ignition-slides"
     ]
    }
-  ]
+  ],
+  "latest_release": {
+   "what": "Human Exploration Architecture, Volume 02: Moon Base",
+   "date": "2026-12-17",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "note": "The newest and fullest statement of the plan. Where it and the March 2026 material differ, the twin follows it and docs/MODEL.md says so."
+  },
+  "placement": {
+   "text": "Distances NASA draws on a notional site, 'to be refined by future analyses'.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12"
+   },
+   "distances": [
+    {
+     "what": "Fission power: safety radius",
+     "value": "1 km"
+    },
+    {
+     "what": "Lander parking, because exhaust throws soil (plume-surface interaction)",
+     "value": "more than 1 to 2 km"
+    },
+    {
+     "what": "Cargo landers, left to be decommissioned away from permanent infrastructure",
+     "value": "more than 2 km"
+    },
+    {
+     "what": "Shadows thrown by landers",
+     "value": "hundreds of metres, depending on the lander"
+    },
+    {
+     "what": "Science and technology areas of interest",
+     "value": "2 to more than 20 km away"
+    },
+    {
+     "what": "Central habitat complex",
+     "value": "habitation, logistics and solar power together"
+    }
+   ]
+  }
  },
  "phases": [
   {
    "id": 1,
-   "name": "Gain Reliable Access, Experiment, and Learn",
+   "name": "Access and Awareness",
    "other_names": [
+    {
+     "name": "Gain Reliable Access, Experiment, and Learn",
+     "sources": [
+      "nasa-moonbase-phases"
+     ]
+    },
     {
      "name": "Experiment, Learn",
      "sources": [
@@ -122,6 +175,7 @@
      ]
     }
    ],
+   "definition": "Secure reliable access to the surface and experiment, by building and landing landers at a higher rate to prove them.",
    "from": 2026,
    "to": 2029,
    "dates_note": "Now to 2029 on NASA's web pages and fact sheet; 'now through 2028' on the Ignition slides.",
@@ -135,6 +189,79 @@
     "At least three different companies each land twice",
     "At least two power systems of more than 1 kW live through more than 120 hours of night"
    ],
+   "goals": [
+    {
+     "id": "1-A",
+     "name": "Establish Reliable Access to the Moon",
+     "criteria": [
+      "At least three dissimilar vendors launch and land payloads on the Moon, each landing at least twice",
+      "Crewed missions confirm lander performance, moonwalk safety and first work with surface systems"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "21"
+     }
+    },
+    {
+     "id": "1-B",
+     "name": "Acquire Ground Truth Data",
+     "criteria": [
+      "Data on the thermal, radiation and lighting environment and on the soil, and reconnaissance of sites of interest",
+      "Crews study the local geology and bring samples back"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "23"
+     }
+    },
+    {
+     "id": "1-C",
+     "name": "Demonstrate Moon Base-Enabling Technologies",
+     "criteria": [
+      "At least two mid-scale mobility systems deployed and operated, also driven by crew",
+      "At least two power systems of more than 1 kW, keeping payloads alive through more than 120 hours of night"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "24"
+     }
+    },
+    {
+     "id": "1-D",
+     "name": "Establish Initial Command and Control",
+     "criteria": [
+      "Command and control processes, systems and facilities for single and local surface systems, with interfaces and procedures for crew"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "25"
+     }
+    }
+   ],
+   "performance": {
+    "figures": {
+     "Surface access and cargo delivery": "Reliable access with landers of the 1-ton class and above",
+     "Communications and navigation": "Up to 150 Mbps off the surface; 1 surface terminal serving 3 users",
+     "Power": "At least two power systems of more than 1 kW, through more than 120 hours of night",
+     "Mobility": "First crewed mobility",
+     "Logistics": "Brought by the Artemis missions",
+     "Habitation": "Aboard Artemis elements"
+    },
+    "sources": [
+     "nasa-vol02-moon-base"
+    ],
+    "pages": {
+     "nasa-vol02-moon-base": "37"
+    }
+   },
    "delivers": [
     {
      "hardware": "blue-moon-mk1",
@@ -253,17 +380,27 @@
     "CAPSTONE 02 navigation satellites"
    ],
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-moonbase-phases",
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
     "nasa-architecture-update-2026"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "13, 17, 21-25, 37"
+   }
   },
   {
    "id": 2,
-   "name": "Build and Expand",
+   "name": "Enabling Infrastructure",
    "other_names": [
+    {
+     "name": "Build and Expand",
+     "sources": [
+      "nasa-moonbase-phases"
+     ]
+    },
     {
      "name": "Early Habitation",
      "sources": [
@@ -277,6 +414,7 @@
      ]
     }
    ],
+   "definition": "Deploy the first operating capability of the Moon Base, by installing the first robotic infrastructure on the surface.",
    "from": 2029,
    "to": 2032,
    "dates_note": "2029 to 2032 on NASA's web pages and fact sheet; 2029 to 2033 on the Ignition slides.",
@@ -290,6 +428,80 @@
     "Power grids at three or more sites giving 3 to 5 kW through shadows of 120 to 354 hours",
     "Crews drive more than 10 km on one charge"
    ],
+   "goals": [
+    {
+     "id": "2-A",
+     "name": "Establish Robust Access to the Moon",
+     "criteria": [
+      "At least three dissimilar vendors deliver and unload multi-ton cargo regularly",
+      "Human missions that last weeks"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "26"
+     }
+    },
+    {
+     "id": "2-B",
+     "name": "Establish Initial Infrastructure",
+     "criteria": [
+      "Power generation, storage and distribution nodes at three or more sites, each with at least 3 to 5 kW continuously through shadows of 120 to 354 hours",
+      "Routine relay communications good enough for crew operations out of sight of Earth"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "27"
+     }
+    },
+    {
+     "id": "2-C",
+     "name": "Establish Initial Crewed Systems (Habitation & Logistics)",
+     "criteria": [
+      "Pressurised volume and systems for 2 crew on the surface for weeks",
+      "Crewed mobility of more than 10 km on one charge",
+      "2-ton palletised logistics and at least two cargo mobility systems"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "28"
+     }
+    },
+    {
+     "id": "2-D",
+     "name": "Establish Integrated Command and Control",
+     "criteria": [
+      "Sustainable command and control of human-robot and robot-robot work, with and without crew present"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "29"
+     }
+    }
+   ],
+   "performance": {
+    "figures": {
+     "Surface access and cargo delivery": "Routine deliveries of more than 5 tons",
+     "Communications and navigation": "Up to 550 Mbps off the surface; 3 surface terminals serving 5 or more users each",
+     "Power": "At least 3 to 5 kW in at least 3 locations, and at least 10 kW at the central region",
+     "Mobility": "Load, unload and move 2 tons of cargo; one trip of 10 km or more; slopes of up to 20 degrees loaded",
+     "Logistics": "2-ton logistics pallets",
+     "Habitation": "Habitable volume for 2 crew on the surface"
+    },
+    "sources": [
+     "nasa-vol02-moon-base"
+    ],
+    "pages": {
+     "nasa-vol02-moon-base": "37"
+    }
+   },
    "rovers": 7,
    "delivers": [
     {
@@ -323,9 +535,13 @@
      "count": 1,
      "sources": [
       "nasa-ignition-slides",
-      "nasa-moonbase-phases"
+      "nasa-moonbase-phases",
+      "nasa-vol02-moon-base"
      ],
-     "note": "20 kW, ready for launch by 2030"
+     "note": "20 kW, ready for launch by 2030. NASA's Moon Base volume shows it in the central region of its Phase 2 layout (page 18) but lists the element under Phase Three+ only (page 86)",
+     "pages": {
+      "nasa-vol02-moon-base": "18, 86"
+     }
     },
     {
      "hardware": "comm-tower",
@@ -359,6 +575,28 @@
       "nasa-ignition-slides"
      ],
      "note": "Prepared landing surfaces and protective berms; no design named"
+    },
+    {
+     "hardware": "logistics-pallet",
+     "count": null,
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "58-59, 63"
+     },
+     "note": "2-ton pallets landed ahead of the crew; one for a stay of about 7 days in the pressurised rover, two for about 28"
+    },
+    {
+     "hardware": "blue-moon-mk1",
+     "count": null,
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "40"
+     },
+     "note": "Cargo landers of several companies bringing 2 to 5 tons each to the central region and to remote regions; the model stands for the class"
     }
    ],
    "also": [
@@ -367,17 +605,27 @@
     "Lunar navigation and clock demonstration"
    ],
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-moonbase-phases",
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
     "nasa-architecture-update-2026"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "13, 18, 26-29, 37"
+   }
   },
   {
    "id": 3,
-   "name": "Live and Work on the Moon",
+   "name": "Living and Working",
    "other_names": [
+    {
+     "name": "Live and Work on the Moon",
+     "sources": [
+      "nasa-moonbase-phases"
+     ]
+    },
     {
      "name": "Sustained Human Presence",
      "sources": [
@@ -391,6 +639,7 @@
      ]
     }
    ],
+   "definition": "Reach continuous crew presence, with large crew assets supported by the early infrastructure and growing over time.",
    "from": 2032,
    "to": 2036,
    "dates_note": "'2032 and beyond' on NASA's web pages and fact sheet; 2033 to 2036 on the Ignition slides. NASA does not say the base is complete in 2036: that is only the last year on the slides.",
@@ -405,6 +654,88 @@
     "More than 20 kW of nuclear power",
     "Modules of more than 10 t delivered"
    ],
+   "goals": [
+    {
+     "id": "3-A",
+     "name": "Establish Stationary Crewed Systems (Habitation & Logistics)",
+     "criteria": [
+      "2 crew in a stationary habitat for up to 28 days",
+      "4-ton modular pressurised cargo and mobility systems"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "30"
+     }
+    },
+    {
+     "id": "3-B",
+     "name": "Expand Crewed System Capacity (Habitation & Logistics)",
+     "criteria": [
+      "4 crew in a stationary habitat for up to 28 days",
+      "First pressurised logistics and large-scale mobility systems"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "31"
+     }
+    },
+    {
+     "id": "3-C",
+     "name": "Maintain Continuous Crewed Systems (Habitation & Logistics)",
+     "criteria": [
+      "4 crew on the surface continuously",
+      "Ongoing pressurised logistics and large-scale mobility systems"
+     ],
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "33"
+     }
+    }
+   ],
+   "performance": {
+    "figures": {
+     "Surface access and cargo delivery": "In development",
+     "Communications and navigation": "In development",
+     "Power": "In development",
+     "Mobility": "Load, unload and move 5 tons of cargo; several trips of 10 km or more; slopes of up to 20 degrees loaded",
+     "Logistics": "Mated carriers of 4 to 5 tons",
+     "Habitation": "A: 2 crew in a stationary habitat for up to 28 days. B: 4 crew for up to 28 days. C: 4 crew up to continuous presence"
+    },
+    "sources": [
+     "nasa-vol02-moon-base"
+    ],
+    "pages": {
+     "nasa-vol02-moon-base": "37"
+    }
+   },
+   "steps": {
+    "list": [
+     {
+      "id": "3A",
+      "text": "A habitat for 2 crew that modules are joined to; cargo transport of 4 to 5 tons; high-voltage power distribution; cargo landers of 4 to 6 tons"
+     },
+     {
+      "id": "3B",
+      "text": "Large habitable volumes for 4 crew; transport of modules of more than 10 tons; more than 20 kW of nuclear power; large cargo return and cargo ascent"
+     },
+     {
+      "id": "3C",
+      "text": "Sustained presence of people and robots"
+     }
+    ],
+    "sources": [
+     "nasa-vol02-moon-base"
+    ],
+    "pages": {
+     "nasa-vol02-moon-base": "16, 37"
+    }
+   },
    "rovers": 4,
    "delivers": [
     {
@@ -467,6 +798,39 @@
       "nasa-architecture-update-2026"
      ],
      "note": "Four people all year round at the end"
+    },
+    {
+     "hardware": "cargo-container",
+     "count": null,
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "60, 63"
+     },
+     "note": "Pressurised carriers of 4 to 5 tons that mate with the habitat"
+    },
+    {
+     "hardware": "solar-station",
+     "count": null,
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "49"
+     },
+     "note": "Remote exploration regions each have their own power, storage and data link"
+    },
+    {
+     "hardware": "blue-moon-mk1",
+     "count": null,
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "41"
+     },
+     "note": "Cargo landers of all sizes; the model stands for the class"
     }
    ],
    "also": [
@@ -476,12 +840,16 @@
     "500 kg of cargo back to Earth"
    ],
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-moonbase-phases",
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
     "nasa-architecture-update-2026"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "13, 16, 19, 30-34, 37"
+   }
   }
  ]
 }

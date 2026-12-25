@@ -83,7 +83,7 @@ def Xform "World" (
         custom string moonbase:site = "shackleton-connecting-ridge"
         def Xform "Habitation"
         {
-            custom string moonbase:what = "Where people live and the first lander stands: a bench of gentle ground around the pin."
+            custom string moonbase:what = "The central habitation region, where people live and the first lander stands: a bench of gentle ground around the pin."
             def Xform "TerrainVehicleAstrolab" (
                 prepend references = @../../components/ltv-clv1.usda@
             )
@@ -397,6 +397,36 @@ def Xform "World" (
         float2 clippingRange = (0.3, 2000000.0)
         double3 lunco:cameraLookAt = (116.9566, 1559.93467, -3628.05254)
         double3 xformOp:translate = (101.9566, 1560.96967, -3483.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "CargoField" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (1.0, 2000000.0)
+        double3 lunco:cameraLookAt = (1331.9566, 1492.66616, -6208.05254)
+        double3 xformOp:translate = (1001.9566, 1583.40949, -5938.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "RidgeTop" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (1.0, 2000000.0)
+        double3 lunco:cameraLookAt = (3541.9566, 1947.81938, -1866.05254)
+        double3 xformOp:translate = (3389.9566, 1952.20626, -1826.05254)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Regions" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 16.0
+        float2 clippingRange = (1.0, 2000000.0)
+        double3 lunco:cameraLookAt = (1521.9566, 1693.12993, -1108.05254)
+        double3 xformOp:translate = (1521.9566, 15474.62429, 3891.94746)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Scope "Verification"

@@ -1,10 +1,11 @@
 # Moon Base Plan
 
 A [LunCoSim](https://github.com/LunCoSim/lunco-sim) twin of NASA's Moon Base
-plan, announced on 24 March 2026: the lunar south pole from real elevation data,
-every landing site pinned with who goes there and when, the base as it grows
-through the plan's three phases, and a model of each piece of hardware. Every
-fact names its source.
+plan, announced on 24 March 2026 and set out in full in NASA's Moon Base volume
+of 17 December 2026: the lunar south pole from real elevation data, every
+landing site pinned with who goes there and when, the base as it grows through
+the plan's three phases, and a model of each piece of hardware. Every fact names
+its source, and those from the volume their page.
 
 ![The south pole with the sites pinned and the panel listing the missions up to 2028](media/panel.jpg)
 
@@ -15,7 +16,9 @@ The facts were read on 25 December 2026. Three of them shape everything else:
 - **NASA has not chosen a site for the base** and publishes no coordinates. The
   twin draws the base on the Shackleton Connecting Ridge, the one place NASA has
   named for a Moon Base landing, at a candidate site of a 2026 paper. That is
-  the study's choice, and it is marked so.
+  the study's choice, and it is marked so. NASA's own layouts are "purely
+  notional": a central habitation region with remote exploration regions
+  kilometres away, which is the pattern the twin follows.
 - **Most later missions have no published site.** They are listed, not pinned.
 
 What is fact, what the study assumed and where sources disagree:
@@ -27,8 +30,8 @@ What is fact, what the study assumed and where sources disagree:
 |---|---|
 | `sim/scenes/south_pole.usda` (opens first) | 400 km of the south pole from NASA's LOLA elevation data, with a pin on every site near the pole: the base, the nine candidate regions for crews, landings done and planned, and the craters and mountains they are named after |
 | `sim/scenes/moon.usda` | The whole Moon with all 37 sites |
-| `sim/scenes/base_phase1.usda`, `base_phase2.usda`, `base_phase3.usda` | The base on the Connecting Ridge at the end of each phase: 13, 27 and 37 items on the real ground |
-| `sim/scenes/hardware.usda` | All 29 pieces of hardware at true scale, an astronaut next to each |
+| `sim/scenes/base_phase1.usda`, `base_phase2.usda`, `base_phase3.usda` | The base on the Connecting Ridge at the end of each phase: 13, 33 and 47 items on the real ground, in a central region, a cargo field and up to four remote regions |
+| `sim/scenes/hardware.usda` | All 30 pieces of hardware at true scale, an astronaut next to each |
 | `sim/scenes/landers_lineup.usda` | The eleven landers in a row |
 
 The panel on the right is in every scene. Choose a year from 2025 to 2036 to
@@ -41,10 +44,17 @@ move between the scenes with the buttons at the top.
 | Phase 1, to 2029 | Phase 2, to 2032 | Phase 3, to 2036 |
 |---|---|---|
 | ![Phase 1](media/base_phase1_habitation.jpg) | ![Phase 2](media/base_phase2_habitation.jpg) | ![Phase 3](media/base_phase3_habitation.jpg) |
-| A cargo lander, rovers, drones, two terrain vehicles and the first crew | Pressurised rover, solar towers, a reactor, a radio tower, excavators | Habitats, landing pads, a second reactor, four people all year |
+| A cargo lander, rovers, drones, two terrain vehicles and the first crew | Pressurised rover, supply pallets, solar towers, a reactor, a radio tower, landing pads, excavators; two remote regions with their own power | Habitats, pressurised supply containers, a second reactor, four people all year; heavy cargo landers parked beyond 2 km; four remote regions |
 
-The layout is the study's: NASA has published what each phase brings, not a site
-plan. The rules it follows and their sources are in [docs/BASE.md](docs/BASE.md).
+| The whole base in Phase 3, from 14.5 km up | The cargo field | A remote region |
+|---|---|---|
+| ![The central region and the four remote regions](media/base_phase3_regions.jpg) | ![Two heavy cargo landers 2.9 km from the base](media/base_phase3_cargo_field.jpg) | ![A cargo lander, a terrain vehicle and a solar tower on the ridge top](media/base_phase2_ridge_top.jpg) |
+
+The layout is the study's: NASA has published what each phase brings, the
+distances to keep and notional layouts, not a site plan. The twin keeps NASA's
+distances (the reactor 1 km from people, landings more than 1 km and parked
+cargo landers more than 2 km from the base, remote regions 2 km and more away).
+The rules and their sources are in [docs/BASE.md](docs/BASE.md).
 
 ### The hardware
 
@@ -64,7 +74,7 @@ piece by piece, in the hardware table of [docs/PLAN.md](docs/PLAN.md).
 ## The plan
 
 <!-- plan:start -->
-| | Phase 1: Gain Reliable Access, Experiment, and Learn | Phase 2: Build and Expand | Phase 3: Live and Work on the Moon |
+| | Phase 1: Access and Awareness | Phase 2: Enabling Infrastructure | Phase 3: Living and Working |
 |---|---|---|---|
 | Years | 2026 to 2029 | 2029 to 2032 | 2032 to 2036 |
 | Launches / landings | 25 / 21 | 27 / 24 | 29 / 28 |

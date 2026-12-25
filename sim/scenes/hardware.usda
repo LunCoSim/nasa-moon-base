@@ -109,7 +109,7 @@ def Xform "World"
             prepend references = @../components/ltv-clv1.usda@</LtvClv1>
         )
         {
-            double3 xformOp:translate = (-12.1, 0.0, -12.6)
+            double3 xformOp:translate = (-14.7, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -117,7 +117,7 @@ def Xform "World"
             prepend references = @../components/ltv-pegasus.usda@</LtvPegasus>
         )
         {
-            double3 xformOp:translate = (-5.95, 0.0, -12.6)
+            double3 xformOp:translate = (-8.55, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -125,7 +125,7 @@ def Xform "World"
             prepend references = @../components/pressurized-rover.usda@</PressurizedRover>
         )
         {
-            double3 xformOp:translate = (1.65, 0.0, -12.6)
+            double3 xformOp:translate = (-0.95, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -133,7 +133,15 @@ def Xform "World"
             prepend references = @../components/cargo-container.usda@</CargoContainer>
         )
         {
-            double3 xformOp:translate = (8.75, 0.0, -12.6)
+            double3 xformOp:translate = (6.15, 0.0, -12.6)
+            double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+        }
+        def Xform "LogisticsPallet" (
+            prepend references = @../components/logistics-pallet.usda@</LogisticsPallet>
+        )
+        {
+            double3 xformOp:translate = (11.65, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -336,7 +344,7 @@ def Xform "World"
             prepend references = @../components/astronaut.usda@</Astronaut>
         )
         {
-            double3 xformOp:translate = (-9.85, 0.0, -12.6)
+            double3 xformOp:translate = (-12.45, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -344,7 +352,7 @@ def Xform "World"
             prepend references = @../components/astronaut.usda@</Astronaut>
         )
         {
-            double3 xformOp:translate = (-3.05, 0.0, -12.6)
+            double3 xformOp:translate = (-5.65, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -352,7 +360,7 @@ def Xform "World"
             prepend references = @../components/astronaut.usda@</Astronaut>
         )
         {
-            double3 xformOp:translate = (5.35, 0.0, -12.6)
+            double3 xformOp:translate = (2.75, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }
@@ -360,7 +368,15 @@ def Xform "World"
             prepend references = @../components/astronaut.usda@</Astronaut>
         )
         {
-            double3 xformOp:translate = (11.15, 0.0, -12.6)
+            double3 xformOp:translate = (8.55, 0.0, -12.6)
+            double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+        }
+        def Xform "LogisticsPalletAstronaut" (
+            prepend references = @../components/astronaut.usda@</Astronaut>
+        )
+        {
+            double3 xformOp:translate = (13.75, 0.0, -12.6)
             double3 xformOp:rotateXYZ = (0.0, 180.0, 0.0)
             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
         }

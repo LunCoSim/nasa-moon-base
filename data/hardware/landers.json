@@ -27,6 +27,16 @@
         "specs.upper_body_width_m"
       ],
       "component": "sim/components/blue-moon-mk1.usda",
+      "element": {
+        "name": "Cargo Landers",
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "88"
+      },
       "sources": [
         "wikipedia-blue-moon",
         "gizmodo-blue-moon-mk1-2025",
@@ -59,6 +69,16 @@
         "length_m"
       ],
       "component": "sim/components/griffin.usda",
+      "element": {
+        "name": "Cargo Landers",
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "88"
+      },
       "sources": [
         "astrobotic-griffin-lander",
         "astrobotic-payload-users-guide-2021",
@@ -97,6 +117,16 @@
         "length_m"
       ],
       "component": "sim/components/nova-c.usda",
+      "element": {
+        "name": "Cargo Landers",
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "88"
+      },
       "sources": [
         "wikipedia-nova-c",
         "wikimedia-nova-c-photo"
@@ -127,6 +157,16 @@
         "length_m"
       ],
       "component": "sim/components/blue-ghost.usda",
+      "element": {
+        "name": "Cargo Landers",
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "88"
+      },
       "sources": [
         "firefly-blue-ghost-mission-1",
         "astronomy-blue-ghost-2025",
@@ -164,6 +204,16 @@
         "specs.legs"
       ],
       "component": "sim/components/starship-hls.usda",
+      "element": {
+        "name": "Human-Class Delivery Lander",
+        "phases": [
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "89",
+        "note": "The cargo version, for loads of 15 t and more (page 26). The crew version belongs to the Artemis volume."
+      },
       "sources": [
         "wikipedia-starship-hls",
         "nasa-hls",
@@ -198,6 +248,16 @@
         "specs.body_diameter_m"
       ],
       "component": "sim/components/blue-moon-mk2.usda",
+      "element": {
+        "name": "Human-Class Delivery Lander",
+        "phases": [
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "89",
+        "note": "As Starship."
+      },
       "sources": [
         "wikipedia-blue-moon",
         "nasa-blue-moon-training-cabin-2026",
@@ -328,6 +388,16 @@
         "specs.legs"
       ],
       "component": "sim/components/nova-d.usda",
+      "element": {
+        "name": "Cargo Landers",
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "source": "nasa-vol02-moon-base",
+        "page": "88"
+      },
       "sources": [
         "intuitive-machines-nova-d",
         "nasa-im-5-2026",

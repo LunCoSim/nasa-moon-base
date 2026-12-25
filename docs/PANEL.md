@@ -7,7 +7,7 @@ goes where and when. It shows facts and moves the camera. It changes no file.
 
 Pictures: [the list](../media/panel.jpg), [a mission](../media/panel_mission.jpg),
 [the whole Moon](../media/panel_moon.jpg),
-[phases and colours](../media/panel_phases_colours.jpg).
+[the three phases](../media/panel_phases.jpg), [colours](../media/panel_colours.jpg).
 
 ## What it shows
 
@@ -18,7 +18,7 @@ Pictures: [the list](../media/panel.jpg), [a mission](../media/panel_mission.jpg
 | Only this year / Up to this year | Lists the missions of the chosen year, or every dated mission so far. |
 | Missions | Name, date as the source writes it, status, who (in the colour of the first organisation's group), lander, and where. Where is the site's name, or the region as the source words it. |
 | Mission card | Status, date, type, lander, rocket, place, coordinates and how exact they are, phase, crew, payloads, note. Each source has its number in `docs/REFERENCES.md`, its publisher and its title. |
-| Phases | Name, years, goal, crew, launches and landings, what it delivers, NASA's success criteria, sources. "Show the base at Phase N" opens `sim/scenes/base_phase<N>.usda`. |
+| Phases | Name (from NASA's Moon Base volume of 17 December 2026), years, NASA's one-sentence definition and the goal, crew, launches and landings, what it delivers, NASA's goals of the phase (1-A, 1-B, ...) each with what shows it is met, sources. "Show the base at Phase N" opens `sim/scenes/base_phase<N>.usda`. |
 | Colours | The groups of `data/agencies.json`, and the colours of the pins that belong to no country. |
 
 Choosing a mission moves the camera to the pin of its site. If the mission has no

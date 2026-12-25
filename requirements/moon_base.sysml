@@ -43,7 +43,7 @@ package MoonBasePlan {
         require OnTheGround;
     }
     requirement def BaseLayoutFollowsItsRules {
-        doc /* MB-009. Each phase's layout shall hold every delivery data/phases.json names for the site with its number, on ground no steeper than the rule for its kind, with landings and reactors at least 1000 m from where people live, the reactor hidden from the habitats by ground, and no two items overlapping. Rationale: the positions are the study's choice and must at least obey the published rules (docs/BASE.md). Verification: analysis, tools/check_base.py, run by tools/test.sh; its self-test refuses 16 broken layouts. */
+        doc /* MB-009. Each phase's layout shall hold every delivery data/phases.json names for the site with its number, on ground no steeper than the rule for its kind, with landings and reactors at least 1000 m from where people live, cargo landers that stay at least 2000 m from the habitation, power and reactor zones, every remote region at least 2000 m from the pin with power of its own, no solar tower within reach of a lander's shadow, the reactor hidden from the habitats by ground, and no two items overlapping. Rationale: the positions are the study's choice and must at least obey the published rules (docs/BASE.md). Verification: analysis, tools/check_base.py, run by tools/test.sh; its self-test refuses 16 broken layouts. */
         require NoFaults;
     }
 }

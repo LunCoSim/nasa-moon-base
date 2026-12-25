@@ -1,5 +1,5 @@
 {
- "_note": "The base on the Shackleton Connecting Ridge at each phase of the plan. NASA has published what each phase delivers, not a site plan: every position here is the study's choice, made by the rules below, and every item says so in 'assumed'. tools/build/base.py draws it, tools/check_base.py checks it against the terrain, docs/BASE.md explains it. Places are metres east and north of the pin of 'site'; headings are degrees clockwise from north.",
+ "_note": "The base on the Shackleton Connecting Ridge at each phase of the plan. NASA has published what each phase delivers, distances to keep and notional layouts (a central habitation region with remote exploration regions round it), not a site plan: every position here is the study's choice, made by the rules below, and every item says so in 'assumed'. tools/build/base.py draws it, tools/check_base.py checks it against the terrain, docs/BASE.md explains it. Places are metres east and north of the pin of 'site'; headings are degrees clockwise from north.",
  "site": "shackleton-connecting-ridge",
  "epoch": {
   "jd_tdb": 2461710.9,
@@ -15,8 +15,9 @@
    "east_m": 0,
    "north_m": 0,
    "radius_m": 150,
-   "what": "Where people live and the first lander stands: a bench of gentle ground around the pin.",
+   "what": "The central habitation region, where people live and the first lander stands: a bench of gentle ground around the pin.",
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-architecture-update-2026"
    ],
    "assumed": [
@@ -81,14 +82,107 @@
     "position",
     "radius_m"
    ]
+  },
+  "CargoField": {
+   "name": "Cargo field",
+   "east_m": 1200,
+   "north_m": 2600,
+   "radius_m": 220,
+   "what": "A level bench 2.9 km north-north-east of the base, beyond the landing zone and about 80 m lower, where cargo landers that stay are parked: more than 2 km from the habitats, the power and the reactor.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 17-19"
+   },
+   "assumed": [
+    "position",
+    "radius_m"
+   ]
+  },
+  "RemoteRidgeTop": {
+   "name": "Remote region: ridge top",
+   "east_m": 3500,
+   "north_m": -1750,
+   "radius_m": 260,
+   "what": "The broad top of the ridge 3.9 km east-south-east of the base and almost 400 m higher, in sunlight from every side. Japan and India's LUPEX rover is expected about 0.5 km to its north.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 17-19"
+   },
+   "assumed": [
+    "position",
+    "radius_m"
+   ],
+   "remote": true
+  },
+  "RemoteSouth": {
+   "name": "Remote region: south",
+   "east_m": 0,
+   "north_m": -3500,
+   "radius_m": 260,
+   "what": "Level ground 3.5 km south of the base, on the way along the ridge to Shackleton crater.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 17-19"
+   },
+   "assumed": [
+    "position",
+    "radius_m"
+   ],
+   "remote": true
+  },
+  "RemoteWest": {
+   "name": "Remote region: west",
+   "east_m": -7000,
+   "north_m": -6000,
+   "radius_m": 260,
+   "what": "A plain 9.2 km south-west of the base and about 200 m lower.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 17-19"
+   },
+   "assumed": [
+    "position",
+    "radius_m"
+   ],
+   "remote": true
+  },
+  "RemoteEast": {
+   "name": "Remote region: east",
+   "east_m": 9770,
+   "north_m": -400,
+   "radius_m": 260,
+   "what": "A level floor 9.8 km east of the base and about 130 m lower, near the edge of the detailed terrain.",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 17-19"
+   },
+   "assumed": [
+    "position",
+    "radius_m"
+   ],
+   "remote": true
   }
  },
  "rules": {
   "hub": {
-   "text": "Habitation is the hub, on flat ground with much sunlight and several ways out; power, landings and the reactor are placed around it, and the whole spans kilometres.",
+   "text": "Habitation is the hub, on flat ground with much sunlight and several ways out; logistics and solar power stand with it, landings and the reactor are placed around it, and remote regions lie kilometres away.",
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-architecture-update-2026"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "11-13"
+   }
   },
   "slope": {
    "text": "The ground under an item is no steeper than this, measured on the 20 m terrain grid over at least 30 m around it.",
@@ -115,7 +209,7 @@
    "why": "No source; the least that keeps models from overlapping."
   },
   "landing_blast": {
-   "text": "A landing place is at least this far from everything in the zones it must protect, because a lander's exhaust throws soil for kilometres.",
+   "text": "A landing place is at least this far from everything in the zones it must protect, because a lander's exhaust throws soil for kilometres. NASA's figure says more than 1 to 2 km; the twin keeps the lower end.",
    "value_m": 1000,
    "protects_zones": [
     "Habitation",
@@ -123,10 +217,14 @@
     "Reactor"
    ],
    "sources": [
+    "nasa-vol02-moon-base",
     "nasa-mobility-drivers-2024",
     "ksc-landing-pad-criteria-2020",
     "ksc-innovation-park-site-plan"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12"
+   }
   },
   "first_lander": {
    "text": "The first Moon Base lander stands within this distance of its target, which the study takes to be the pin.",
@@ -137,7 +235,7 @@
    ]
   },
   "reactor_distance": {
-   "text": "The reactor is at least this far from every item of the habitation and landing zones and from every person.",
+   "text": "The reactor is at least this far from every item of the habitation and landing zones and from every person. NASA's figure draws a 1 km safety radius round fission power.",
    "hardware": "lunar-reactor-1",
    "value_m": 1000,
    "from_zones": [
@@ -145,9 +243,13 @@
     "LandingZone"
    ],
    "sources": [
+    "nasa-vol02-moon-base",
     "nets-fsp-dose-2026",
     "nets-fsp-terrain-2026"
-   ]
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12"
+   }
   },
   "reactor_hidden": {
    "text": "Ground hides the reactor from the habitation zone: it rises at least this much above the straight line from 2 m above the ground at each item there to the top of the reactor.",
@@ -161,12 +263,11 @@
    ]
   },
   "solar_horizon": {
-   "text": "A solar tower sees a midsummer Sun in at least this share of compass directions, over the terrain of the 24 km map, and stands higher than the top of every lander in the landing zone, so that no lander's shadow reaches it.",
+   "text": "A solar tower sees a midsummer Sun in at least this share of compass directions, over the terrain of the 24 km map. (That no lander shades it is the rule lander_shadow.)",
    "hardware": "solar-station",
    "sun_deg": 1.5,
    "at_height_share": 0.7,
    "value_share": 0.6,
-   "below_zone": "LandingZone",
    "sources": [
     "nasa-mobility-drivers-2024",
     "nasa-lunar-site-selection"
@@ -190,6 +291,46 @@
    ],
    "assumed_parts": {
     "line of sight": "No source; a radio link of this kind needs it."
+   }
+  },
+  "cargo_parking": {
+   "text": "A cargo lander that stays where it landed stands at least this far from every item of the zones that hold permanent infrastructure.",
+   "value_m": 2000,
+   "protects_zones": [
+    "Habitation",
+    "Power",
+    "Reactor"
+   ],
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12"
+   }
+  },
+  "remote_regions": {
+   "text": "A remote exploration region lies at least this far from the pin and, from the phase in which anything stands there, has its own power.",
+   "value_m": 2000,
+   "power_hardware": "solar-station",
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12, 18-19, 48-49"
+   }
+  },
+  "lander_shadow": {
+   "text": "No lander's shadow reaches a solar tower: the tower is farther from the lander than the lander's shadow is long with the Sun this high, or its foot is above the lander's top.",
+   "hardware": "solar-station",
+   "sun_deg": 1.5,
+   "sources": [
+    "nasa-vol02-moon-base"
+   ],
+   "pages": {
+    "nasa-vol02-moon-base": "12"
+   },
+   "assumed_parts": {
+    "sun_deg": "NASA says lander shadows are hundreds of metres long; the 1.5 degrees is the Sun's height at the pole in midsummer, as in data/terrain.json."
    }
   }
  },
@@ -271,13 +412,63 @@
     "above_m": 4
    },
    "focal_mm": 18
+  },
+  "CargoField": {
+   "east_m": 880,
+   "north_m": 2330,
+   "above_m": 110,
+   "look": {
+    "east_m": 1210,
+    "north_m": 2600,
+    "above_m": 18
+   },
+   "focal_mm": 24
+  },
+  "RidgeTop": {
+   "east_m": 3268,
+   "north_m": -1782,
+   "above_m": 14,
+   "look": {
+    "east_m": 3420,
+    "north_m": -1742,
+    "above_m": 5
+   },
+   "focal_mm": 24
+  },
+  "Regions": {
+   "east_m": 1400,
+   "north_m": -7500,
+   "above_m": 14500,
+   "look": {
+    "east_m": 1400,
+    "north_m": -2500,
+    "above_m": 0
+   },
+   "focal_mm": 16
   }
  },
  "markings": {
-  "_note": "Lines on the ground that help the eye. They are illustrative: nothing like them is in NASA's plan. A ring or a line is drawn from the phase in which its zones hold something.",
+  "_note": "Lines on the ground that help the eye. They are illustrative: nothing like them is in NASA's plan. A ring or a line is drawn from the phase in which its zones hold something. The lines to the remote regions are wider, to be seen from far above; they stop short of the zones they join, run straight over the terrain and are not routes a rover could drive.",
   "rings": [
    "LandingZone",
-   "Reactor"
+   "Reactor",
+   "CargoField",
+   {
+    "zone": "RemoteRidgeTop",
+    "width_m": 25.0
+   },
+   {
+    "zone": "RemoteSouth",
+    "width_m": 25.0
+   },
+   {
+    "zone": "RemoteWest",
+    "width_m": 25.0
+   },
+   {
+    "zone": "RemoteEast",
+    "width_m": 25.0
+   }
   ],
   "routes": [
    {
@@ -299,6 +490,51 @@
     "name": "ToScouting",
     "from": "Habitation",
     "to": "Scouting"
+   },
+   {
+    "name": "ToCargoField",
+    "from": "LandingZone",
+    "to": "CargoField"
+   },
+   {
+    "name": "ToRidgeTop",
+    "from": "Habitation",
+    "to": "RemoteRidgeTop",
+    "width_m": 25.0,
+    "trim_m": [
+     700,
+     260
+    ]
+   },
+   {
+    "name": "ToSouth",
+    "from": "Power",
+    "to": "RemoteSouth",
+    "width_m": 25.0,
+    "trim_m": [
+     300,
+     260
+    ]
+   },
+   {
+    "name": "ToWest",
+    "from": "RemoteSouth",
+    "to": "RemoteWest",
+    "width_m": 25.0,
+    "trim_m": [
+     260,
+     260
+    ]
+   },
+   {
+    "name": "ToEast",
+    "from": "RemoteRidgeTop",
+    "to": "RemoteEast",
+    "width_m": 25.0,
+    "trim_m": [
+     260,
+     260
+    ]
    }
   ],
   "width_m": 5.0,
@@ -344,7 +580,8 @@
      ],
      "note": "Blue Moon Mark 1 of Moon Base I, the one lander NASA sends to this ridge by name. NASA aims it within 100 m of a target it does not publish; the study's target is the base pin. It stays where it landed.",
      "exempt": {
-      "landing_blast": "It lands first, before anything stands here, so there is nothing to keep away from. The base then grows around it."
+      "landing_blast": "It lands first, before anything stands here, so there is nothing to keep away from. The base then grows around it.",
+      "cargo_parking": "It lands in Phase 1, before any permanent infrastructure; NASA's Phase 1 layout shows cargo landers inside the future habitation region (page 17 of its Moon Base volume)."
      }
     },
     {
@@ -750,26 +987,6 @@
      "note": "NASA plans a second generation of terrain vehicles and has chosen no design: the Astrolab model stands in for it."
     },
     {
-     "name": "Container1",
-     "hardware": "cargo-container",
-     "zone": "Habitation",
-     "east_m": 35,
-     "north_m": -40,
-     "heading_deg": 20,
-     "from": {
-      "also": "Deliveries of 0.5 to 1.5 t"
-     },
-     "sources": [
-      "nasa-ignition-slides",
-      "nasa-architecture-update-2026"
-     ],
-     "assumed": [
-      "position",
-      "count"
-     ],
-     "note": "One container stands for the deliveries of Phase 2."
-    },
-    {
      "name": "Astronaut3",
      "hardware": "astronaut",
      "zone": "Habitation",
@@ -1007,6 +1224,160 @@
       "count"
      ],
      "note": "As Excavator1."
+    },
+    {
+     "name": "Pallet1",
+     "hardware": "logistics-pallet",
+     "zone": "Habitation",
+     "east_m": 35,
+     "north_m": -40,
+     "heading_deg": 20,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "58-59, 63"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "Two 2-ton pallets: what NASA plans for a stay of about 28 days by two people in the pressurised rover."
+    },
+    {
+     "name": "Pallet2",
+     "hardware": "logistics-pallet",
+     "zone": "Habitation",
+     "east_m": 41,
+     "north_m": -45,
+     "heading_deg": 20,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "58-59, 63"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "As Pallet1."
+    },
+    {
+     "name": "RidgeTopLander",
+     "hardware": "blue-moon-mk1",
+     "zone": "RemoteRidgeTop",
+     "east_m": 3330,
+     "north_m": -1750,
+     "heading_deg": 90,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "18, 40"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "One cargo lander stands for those that bring the region's vehicle, science payloads and power; NASA's Phase 2 layout draws one beside each. Its payloads stay on it."
+    },
+    {
+     "name": "RidgeTopPower",
+     "hardware": "solar-station",
+     "zone": "RemoteRidgeTop",
+     "east_m": 3670,
+     "north_m": -1750,
+     "heading_deg": 0,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "18, 48"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "The region's own power and data link, set down beyond the reach of the lander's shadow."
+    },
+    {
+     "name": "RidgeTopVehicle",
+     "hardware": "ltv-clv1",
+     "zone": "RemoteRidgeTop",
+     "east_m": 3350,
+     "north_m": -1720,
+     "heading_deg": 120,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "18"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "NASA's Phase 2 layout puts a terrain vehicle in one remote region."
+    },
+    {
+     "name": "SouthLander",
+     "hardware": "blue-moon-mk1",
+     "zone": "RemoteSouth",
+     "east_m": -170,
+     "north_m": -3500,
+     "heading_deg": 90,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "18, 40"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "The cargo lander that brought the region's power."
+    },
+    {
+     "name": "SouthPower",
+     "hardware": "solar-station",
+     "zone": "RemoteSouth",
+     "east_m": 170,
+     "north_m": -3500,
+     "heading_deg": 0,
+     "from": {
+      "delivers": 2
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "18, 48"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "The second remote region of NASA's Phase 2 layout holds a power system only."
     }
    ],
    "removes": [
@@ -1096,9 +1467,10 @@
      "north_m": -48,
      "heading_deg": 20,
      "from": {
-      "also": "Up to 38 t a year to the surface; about 8 t for each stay of four people for 28 days"
+      "delivers": 3
      },
      "sources": [
+      "nasa-vol02-moon-base",
       "nasa-architecture-update-2026",
       "nasa-ignition-slides"
      ],
@@ -1106,7 +1478,10 @@
       "position",
       "count"
      ],
-     "note": "Two more containers stand for the supplies of Phase 3."
+     "note": "Two more containers stand for the supplies of Phase 3.",
+     "pages": {
+      "nasa-vol02-moon-base": "60, 63"
+     }
     },
     {
      "name": "Container3",
@@ -1116,9 +1491,10 @@
      "north_m": -52,
      "heading_deg": 20,
      "from": {
-      "also": "Up to 38 t a year to the surface; about 8 t for each stay of four people for 28 days"
+      "delivers": 3
      },
      "sources": [
+      "nasa-vol02-moon-base",
       "nasa-architecture-update-2026",
       "nasa-ignition-slides"
      ],
@@ -1126,7 +1502,10 @@
       "position",
       "count"
      ],
-     "note": "As Container2."
+     "note": "As Container2.",
+     "pages": {
+      "nasa-vol02-moon-base": "60, 63"
+     }
     },
     {
      "name": "Astronaut5",
@@ -1192,14 +1571,15 @@
     {
      "name": "CargoStarship",
      "hardware": "starship-hls",
-     "zone": "LandingZone",
-     "east_m": 350,
-     "north_m": 1650,
+     "zone": "CargoField",
+     "east_m": 1130,
+     "north_m": 2600,
      "heading_deg": 180,
      "from": {
       "delivers": 3
      },
      "sources": [
+      "nasa-vol02-moon-base",
       "nasa-ignition-slides",
       "nasa-users-guide"
      ],
@@ -1207,20 +1587,24 @@
       "position",
       "count"
      ],
-     "note": "A cargo lander derived from the crew lander, as NASA says Phase 3 uses for modules of more than 10 t. Drawn with the crew lander's model. Cargo landers stay where they land.",
-     "on": "Pad1"
+     "note": "A cargo lander derived from the crew lander, as NASA says Phase 3 uses for modules of more than 10 t. Drawn with the crew lander's model. It stays where it landed, in the cargo field more than 2 km from permanent infrastructure, as NASA's placement figure asks.",
+     "cargo": true,
+     "pages": {
+      "nasa-vol02-moon-base": "12, 26, 89"
+     }
     },
     {
      "name": "CargoBlueMoon",
      "hardware": "blue-moon-mk2",
-     "zone": "LandingZone",
-     "east_m": 350,
-     "north_m": 1180,
+     "zone": "CargoField",
+     "east_m": 1290,
+     "north_m": 2600,
      "heading_deg": 180,
      "from": {
       "delivers": 3
      },
      "sources": [
+      "nasa-vol02-moon-base",
       "nasa-ignition-slides",
       "nasa-users-guide"
      ],
@@ -1228,8 +1612,99 @@
       "position",
       "count"
      ],
-     "note": "As CargoStarship.",
-     "on": "Pad2"
+     "note": "As CargoStarship. It stays where it landed, in the cargo field more than 2 km from permanent infrastructure, as NASA's placement figure asks.",
+     "cargo": true,
+     "pages": {
+      "nasa-vol02-moon-base": "12, 26, 89"
+     }
+    },
+    {
+     "name": "WestLander",
+     "hardware": "blue-moon-mk1",
+     "zone": "RemoteWest",
+     "east_m": -7170,
+     "north_m": -6000,
+     "heading_deg": 90,
+     "from": {
+      "delivers": 3
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "19, 41"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "A cargo lander with science and technology payloads, as in NASA's early Phase 3 layout."
+    },
+    {
+     "name": "WestPower",
+     "hardware": "solar-station",
+     "zone": "RemoteWest",
+     "east_m": -6830,
+     "north_m": -6000,
+     "heading_deg": 0,
+     "from": {
+      "delivers": 3
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "19, 49"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "The region's own power and data link."
+    },
+    {
+     "name": "EastLander",
+     "hardware": "blue-moon-mk1",
+     "zone": "RemoteEast",
+     "east_m": 9940,
+     "north_m": -400,
+     "heading_deg": 90,
+     "from": {
+      "delivers": 3
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "19, 41"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "A cargo lander with science and technology payloads, as in NASA's early Phase 3 layout."
+    },
+    {
+     "name": "EastPower",
+     "hardware": "solar-station",
+     "zone": "RemoteEast",
+     "east_m": 9600,
+     "north_m": -400,
+     "heading_deg": 0,
+     "from": {
+      "delivers": 3
+     },
+     "sources": [
+      "nasa-vol02-moon-base"
+     ],
+     "pages": {
+      "nasa-vol02-moon-base": "19, 49"
+     },
+     "assumed": [
+      "position",
+      "count"
+     ],
+     "note": "The region's own power and data link."
     }
    ],
    "removes": [],

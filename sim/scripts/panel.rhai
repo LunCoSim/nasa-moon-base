@@ -430,13 +430,17 @@ fn render() {
         }
         rows("delivers", delivers);
         let criteria = []; n = 0;
-        for c in phase.criteria { n += 1; criteria.push(#{ key: "" + n, mark: "" + n + ".", text: c, mark_color: "var(--muted-color)" }); }
+        if phase.goals != () && phase.goals.len() > 0 {            // NASA's goals of the phase, each with what shows it is met
+            for g in phase.goals { n += 1; criteria.push(#{ key: "" + n, mark: "" + g.id, text: g.name + ": " + joined(g.criteria, "no criterion given"), mark_color: "var(--muted-color)" }); }
+        } else {
+            for c in phase.criteria { n += 1; criteria.push(#{ key: "" + n, mark: "" + n + ".", text: c, mark_color: "var(--muted-color)" }); }
+        }
         rows("criteria", criteria);
         rows("phase_sources", this.source_rows(phase.sources));
         let base = "sim/scenes/base_phase" + phase.id + ".usda";
         values.phase_title = "Phase " + phase.id + ": " + phase.name;
         values.phase_years = "" + phase.from + " to " + phase.to + ". " + phase.dates_note;
-        values.phase_goal = phase.goal;
+        values.phase_goal = if phase.definition == () { phase.goal } else { phase.definition + " " + phase.goal };
         values.phase_crew = phase.crew;
         values.phase_traffic = "" + phase.launches + " launches, " + phase.landings + " landings, " + phase.payload_to_surface_kg + " kg to the surface";
         values.phase_landers = phase.lander_capability;

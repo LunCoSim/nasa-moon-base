@@ -94,16 +94,19 @@ def markings(base, ground, phase):
     mk, zones = base["markings"], base["zones"]; out = ""
     used = {i["zone"] for i in cb.present(base, phase).values()}
     centre = lambda key: (zones[key]["east_m"], zones[key]["north_m"])
-    for key in mk["rings"]:
+    for ring in mk["rings"]:                          # a zone's name, or {"zone", "width_m"} for a ring to be seen from far above
+        key, width = (ring, mk["width_m"]) if isinstance(ring, str) else (ring["zone"], ring["width_m"])
         if key not in used: continue
         (e, n), r = centre(key), zones[key]["radius_m"]; steps = max(24, int(2 * math.pi * r / mk["step_m"]))
         circle = [(e + r * math.sin(2 * math.pi * k / steps), n + r * math.cos(2 * math.pi * k / steps)) for k in range(steps + 1)]
-        out += ribbon(ground, circle, mk["width_m"], mk["lift_m"]).usd(f"Ring{key}", "/World/Markings/Looks/Line")
+        out += ribbon(ground, circle, width, mk["lift_m"]).usd(f"Ring{key}", "/World/Markings/Looks/Line")
     for route in mk["routes"]:
         if not {route["from"], route["to"]} <= used: continue
-        a, b = centre(route["from"]), centre(route["to"]); steps = max(2, int(math.dist(a, b) / mk["step_m"]))
+        a, b = centre(route["from"]), centre(route["to"]); d = math.dist(a, b); t0, t1 = route.get("trim_m", (0, 0))   # a line may stop short of its ends
+        a, b = tuple(a[k] + (b[k] - a[k]) * t0 / d for k in (0, 1)), tuple(b[k] - (b[k] - a[k]) * t1 / d for k in (0, 1))
+        steps = max(2, int(math.dist(a, b) / mk["step_m"]))
         line = [(a[0] + (b[0] - a[0]) * k / steps, a[1] + (b[1] - a[1]) * k / steps) for k in range(steps + 1)]
-        out += ribbon(ground, line, mk["width_m"], mk["lift_m"]).usd(route["name"], "/World/Markings/Looks/Line")
+        out += ribbon(ground, line, route.get("width_m", mk["width_m"]), mk["lift_m"]).usd(route["name"], "/World/Markings/Looks/Line")
     return prim("Xform", "Markings", 'custom string moonbase:note = "Rings round zones and straight lines between them. Illustrative: they are not in NASA\'s plan and are not roads."\n'
                 + looks("/World/Markings", emissive("Line", mk["colour"], mk["glow"])) + out)
 

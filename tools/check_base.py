@@ -17,7 +17,9 @@ What is checked, for each of the three phases (docs/BASE.md explains the rules):
   - no two items stand in the same place;
   - the separations of the rules hold: landings away from the base, the reactor
     away from people and out of their sight, solar towers under an open horizon,
-    the radio tower in sight of the zones;
+    the radio tower in sight of the zones, cargo landers parked beyond 2 km,
+    remote regions far enough and with power of their own, no solar tower in a
+    lander's shadow;
   - a phase removes only what stood there before, and says why. (A later phase
     keeps everything else by construction; the scene tests check the scenes.)
 
@@ -283,9 +285,27 @@ def standing(data, p, now, ground):
         share = ground.open_horizon(*at(i), hardware[i["hardware"]]["height_m"] * sun["at_height_share"], sun["sun_deg"])
         if share < sun["value_share"]:
             errors.append(f"phase {p} {i['name']}: a Sun {sun['sun_deg']} degrees up is seen in {share:.0%} of directions; the rule asks for {sun['value_share']:.0%}")
-        for l in [l for l in landings if l["zone"] == sun["below_zone"]]:
-            if ground.y(*at(l)) + hardware[l["hardware"]]["height_m"] > ground.y(*at(i)):
-                errors.append(f"phase {p}: the top of {l['name']} is above the foot of {i['name']}, so its shadow can reach it")
+    parking = rules["cargo_parking"]
+    permanent = [i for i in items if i["zone"] in parking["protects_zones"]]
+    for l in [i for i in items if kind(i) == "cargo-lander" or i.get("cargo")]:
+        if exempt(l, "cargo_parking"): continue
+        near = min(permanent, key=lambda i: math.dist(at(l), at(i)), default=None)
+        if near and math.dist(at(l), at(near)) < parking["value_m"]:
+            errors.append(f"phase {p}: cargo lander {l['name']} is parked {math.dist(at(l), at(near)):.0f} m from {near['name']}; the rule asks for {parking['value_m']} m")
+    remote = rules["remote_regions"]
+    for key, zone in base["zones"].items():
+        if not zone.get("remote"): continue
+        if math.hypot(zone["east_m"], zone["north_m"]) < remote["value_m"]:
+            errors.append(f"phase {p}: remote region {key} is {math.hypot(zone['east_m'], zone['north_m']):.0f} m from the pin; the rule asks for {remote['value_m']} m")
+        inside = [i for i in items if i["zone"] == key]
+        if inside and not any(i["hardware"] == remote["power_hardware"] for i in inside):
+            errors.append(f"phase {p}: remote region {key} holds {len(inside)} items and no power of its own")
+    shade = rules["lander_shadow"]
+    for t in [i for i in items if i["hardware"] == shade["hardware"]]:
+        for l in [i for i in items if kind(i) in LANDERS]:
+            top = hardware[l["hardware"]]["height_m"]; reach = top / math.tan(math.radians(shade["sun_deg"]))
+            if math.dist(at(t), at(l)) < reach and ground.y(*at(l)) + top > ground.y(*at(t)):
+                errors.append(f"phase {p}: the shadow of {l['name']} ({reach:.0f} m long) can reach the solar tower {t['name']}, {math.dist(at(t), at(l)):.0f} m away")
     radio = rules["radio_sight"]
     for t in [i for i in items if i["hardware"] == radio["hardware"]]:
         for i in [i for i in items if i["zone"] in radio["to_zones"] and i is not t]:
@@ -345,6 +365,10 @@ def self_test():
         broken("removing something that is not there", lambda d: d["base"]["phases"][1]["removes"].append({"name": "Nobody", "why": "test"}), "which is not there"),
         broken("a mission that goes elsewhere", lambda d: named(d, "viper").update({"from": {"mission": "moon-base-2"}}), "not to this site"),
         broken("Endurance 400 m from its target", lambda d: item(d, d["base"]["rules"]["first_lander"]["item"]).update(east_m=400, north_m=0) or d["base"]["zones"]["Habitation"].update(radius_m=5000), "NASA aims within"),
+        broken("a cargo lander parked 1.5 km from the habitats", lambda d: [i.update(east_m=350, north_m=1500, zone="LandingZone") for ph in d["base"]["phases"] for i in ph["adds"] if i["name"] == "CargoBlueMoon"], "cargo lander CargoBlueMoon is parked"),
+        broken("a remote region 1 km from the pin", lambda d: d["base"]["zones"]["RemoteSouth"].update(east_m=0, north_m=-1000), "remote region RemoteSouth is"),
+        broken("a remote region without power of its own", lambda d: d["base"]["phases"][1].update(adds=[i for i in d["base"]["phases"][1]["adds"] if i["name"] != "SouthPower"]), "no power of its own"),
+        broken("a solar tower in a lander's shadow", lambda d: item(d, "RidgeTopPower").update(east_m=3430), "can reach the solar tower"),
         broken("leaving out a lander that NASA sends to this site", lambda d: d["base"]["phases"][0]["not_drawn"].append({"hardware": "blue-moon-mk1", "why": "test", "sources": ["nasa-moonbase-phases"], "missions": []}), "so it must be drawn"),
     ]
     return all(results)

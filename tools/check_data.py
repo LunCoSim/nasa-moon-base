@@ -103,6 +103,22 @@ def check(data, strict=False):
         for item in p["delivers"]:
             sources(f"{w} delivers {item['hardware']}", item)
             known_hardware(w, item["hardware"])
+    # a page number belongs to one of the record's own sources; an element names a source that exists
+    def paged(where, record):
+        for key in record.get("pages", {}):
+            if key not in record.get("sources", []): errors.append(f"{where}: gives a page of '{key}', which is not among its sources")
+    paged("plan site", plan["site"])
+    if "placement" in plan: sources("plan placement", plan["placement"]); paged("plan placement", plan["placement"])
+    for p in data["phases"]["phases"]:
+        paged(f"phase {p['id']}", p)
+        for g in p.get("goals", []): sources(f"phase {p['id']} goal {g['id']}", g); paged(f"phase {p['id']} goal {g['id']}", g)
+        for item in p["delivers"]: paged(f"phase {p['id']} delivers {item['hardware']}", item)
+    for h in data["hardware"]:
+        paged(f"hardware {h['id']}", h)
+        e = h.get("element")
+        if e is not None:
+            if e.get("source") not in refs: errors.append(f"hardware {h['id']}: its element names the source '{e.get('source')}', which is not in data/references/")
+            if not e.get("page") or not set(e.get("phases") or [0]) <= {1, 2, 3}: errors.append(f"hardware {h['id']}: its element needs a page and phases from 1 to 3")
     return errors, warnings
 
 def self_test():
@@ -121,6 +137,8 @@ def self_test():
         broken(lambda d: d["missions"]["missions"][0].update(site="nowhere"), "is not in data/sites.json"),
         broken(lambda d: d["missions"]["missions"][0].update(sources=["made-up"]), "is not in data/references/"),
         broken(lambda d: d["missions"]["missions"][0].update(who=["nobody"]), "is not in data/agencies.json"),
+        broken(lambda d: d["phases"]["phases"][0]["goals"][0].update(pages={"made-up": "1"}), "which is not among its sources"),
+        broken(lambda d: next(h for h in d["hardware"] if h.get("element"))["element"].update(source="made-up"), "its element names the source"),
     ]
     return all(results)
 

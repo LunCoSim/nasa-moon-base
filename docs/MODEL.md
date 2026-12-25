@@ -12,6 +12,14 @@ changes every few months.
   in three phases near the lunar south pole: robotic landings and first crews
   (now to 2029), first infrastructure (2029 to 2032), people living there (2032
   on) (`nasa-moonbase-phases`).
+- **The latest and fullest statement is NASA's Moon Base volume of 17 December
+  2026** (`nasa-vol02-moon-base`, 109 pages, read in full). It names the phases
+  Access and Awareness, Enabling Infrastructure, and Living and Working; gives
+  each phase goals with success criteria and a table of performance figures;
+  draws the distances to keep between landers, habitats and the reactor; and
+  shows the base as a central habitation region with remote exploration
+  regions kilometres away. The twin's facts from it name their page
+  (`pages` in `data/`, and the tables of [PLAN.md](PLAN.md)).
 - Through Phase 3 NASA counts 81 launches, 73 landings and about 214 t brought
   to the surface (`nasa-ignition-slides`, `nasa-users-guide`).
 - **No lunar landing happened in 2026.** Every robotic landing planned for the
@@ -20,7 +28,9 @@ changes every few months.
   April 2026 (`wiki-artemis-program`).
 - **NASA has not chosen a site for the base** and publishes no coordinates. It
   studies several areas and says the base will not occupy a single site
-  (`nasa-moonbase-faq`).
+  (`nasa-moonbase-faq`). The December volume calls its own site layouts
+  "purely notional" and leaves site selection to later work
+  (`nasa-vol02-moon-base`, page 13).
 - **No crewed landing has a site.** Artemis IV (early 2028) and V (late 2028)
   go to the south pole; the nine candidate regions date from October 2024 and
   an earlier plan (`nasa-landing-regions-2024`, `lpsc-2026-1901`). Artemis VI
@@ -36,7 +46,9 @@ changes every few months.
 | A mission aimed at a mountain or crater is pinned at the feature's catalogue centre | No target is published. The site's `position` says `feature` | `data/sites.json` |
 | A mission with no published place has no pin | It is listed with its region in words ("Lunar south pole; no site published") | `data/missions.json`, `site` null |
 | A mission's `year` is the earliest year its sources give | Dates slip; the note of each mission gives the range | `data/missions.json` |
-| The layout of the base: five zones (habitation at the pin, scouting, power, landing zone, reactor), every position, and the number of each item where NASA gives none | NASA has published lists of what each phase delivers, not a site plan. The distances between zones follow published rules (landings and the reactor at least 1 km from where people live); the rules, their sources and the 17 assumptions are in [BASE.md](BASE.md) | `data/base.json`, each item's `assumed` |
+| The layout of the base: a central region of five zones (habitation at the pin, scouting, power, landing zone, reactor), a cargo field, four remote regions, every position, and the number of each item where NASA gives none | NASA has published what each phase delivers, distances to keep and notional layouts, not a site plan. The distances follow NASA's placement figure (`nasa-vol02-moon-base`, page 12): the reactor 1 km from people, landings more than 1 km and parked cargo landers more than 2 km from permanent infrastructure, remote regions 2 km or more away. The rules, their sources and what is assumed are in [BASE.md](BASE.md) | `data/base.json`, each item's `assumed` |
+| Where the four remote regions are (3.5 to 9.8 km from the pin) and what stands in each | NASA's layouts show two remote regions in Phase 2 and four in early Phase 3, each with its own power, on a "representational site". The twin puts them on the most level, best-lit ground of the detailed terrain; one is 0.5 km from where the LUPEX rover of Japan and India is expected, which a real plan would have to settle with them | `data/base.json`, zones with `remote` |
+| One cargo lander model (Blue Moon Mark 1) stands for every cargo lander of Phases 2 and 3 | NASA asks for landers of 2 to 5 t from at least three companies and names none | `data/phases.json`, `delivers` |
 | Hardware shapes | Built from published sizes and pictures. Only four surface pieces (CLV-1, the pressurised rover, MoonFall, VIPER) have all three sizes from a source; for the rest at least one size is read off pictures. The scale of Lanyue, the Chang'e-7 lander and Nova-D is a guess: no size is published. PROMISE uses the size of the Curiosity rover; the US habitat, the landing pad, the cargo container and the utility vehicle have no chosen design and are generic. What is assumed is named per piece in the hardware table of [PLAN.md](PLAN.md) | `data/hardware/*.json`, field `assumed` |
 | The date of the maps (24 October 2027) and of the base scenes (1 November 2027) | NASA gives no landing day. Both are moments of polar summer when the Sun, 1.5 degrees above the horizon, lights the places shown | `data/terrain.json`, `data/base.json`, `epoch` |
 | How the scenes look: exposure, a faint light in the shadows, the size and colour of pins, the rings round craters, camera places | Choices for a readable picture. The real Moon has no fill light and its craters are not round | `data/terrain.json`; [TERRAIN.md](TERRAIN.md) |
@@ -49,7 +61,11 @@ changes every few months.
 | Launches in the plan | 81 (`nasa-ignition-slides`, `nasa-users-guide`) | 79 (`techtimes-moon-base`, an adding mistake) | 81 |
 | Cost | About $20 billion over 7 years, said by the Administrator (`cbs-moon-base`, `spaceflightnow-moon-base`) | $30 billion over 11 years (`techtimes-moon-base`, `astronomy-moon-base`) | Both are shown; NASA has published no total |
 | Phase dates | Now to 2029, 2029 to 2032, 2032 on (`nasa-moonbase-phases`, `nasa-moonbase-factsheet`) | Now through 2028, 2029 to 2033, 2033 to 2036 (`nasa-ignition-slides`) | The web pages' dates, with 2036 as the last year shown |
-| Phase names | Three sets: the web pages, the fact sheet, the March release | | The web pages' names; the others are in `data/phases.json` |
+| Phase names | Access and Awareness; Enabling Infrastructure; Living and Working (`nasa-vol02-moon-base`, pages 17 to 19) | Three older sets: the web pages, the fact sheet, the March release | The December volume's names; the others are in `data/phases.json` |
+| When Lunar Reactor 1 arrives | Phase 2: in the central region of the volume's Phase 2 layout (`nasa-vol02-moon-base`, page 18) and on the March slides (`nasa-ignition-slides`) | Phase Three+ only, in the same volume's list of elements (page 86); "Phase 3 also introduces initial nuclear surface power" (page 49) | Phase 2, as drawn; the hardware record says so |
+| Logistics of Phase 2 | 2-ton open pallets; pressurised carriers that mate with a habitat come in Phase 3 (`nasa-vol02-moon-base`, pages 58 to 63) | First deliveries of 0.5 to 1.5 t (`nasa-ignition-slides`) | The volume: two pallets in Phase 2, pressurised containers in Phase 3 |
+| The cargo rover | "Lunar Utility Rover", Phases 2 and 3, maker not named (`nasa-vol02-moon-base`, page 83) | Canada's Lunar Utility Vehicle, 2030s (`csa-utility-rover`) | Canada's, in Phase 3; the hardware record notes the difference |
+| How far landers stay from the base | More than 1 to 2 km; cargo landers more than 2 km (`nasa-vol02-moon-base`, page 12) | 1 km and more in earlier studies (`nasa-mobility-drivers-2024`) | Landings 1 km or more away; cargo landers that stay, more than 2 km |
 | Site of the base | "Primary site" on the Connecting Ridge (`astronomy-moon-base`); "rim of Shackleton" (`techtimes-moon-base`) | NASA: no site chosen (`nasa-moonbase-faq`) | NASA's statement; the pin is marked as the study's choice |
 | Griffin Mission One's site | Nobile crater (`nasa-event-griffin`) | Mons Mouton (`nasa-moonbase-phases`); the Nobile region near Mons Mouton (`wiki-griffin-1`) | Pinned at Mons Mouton, with the disagreement in its note |
 | Artemis III date | 2027 (`nasa-artemis-iii`) | Mid-2027 (`wiki-artemis-iii`); late 2027 in press | 2027 |
@@ -62,7 +78,9 @@ changes every few months.
 
 - Orbiters and relay satellites, except where they share a landing mission.
 - Launch vehicles and the journey: the twin starts on the surface.
-- Most of the plan's 73 landings: the base scenes show five landers (the first cargo lander, a crew lander of each provider, and in Phase 3 two cargo landers on pads). Landers and rovers that go to another place are on the map, not at the base.
+- Most of the plan's 73 landings: the base scenes show nine landers (the first cargo lander, a crew lander of each provider, one cargo lander in each of the four remote regions, and in Phase 3 two heavy cargo landers in the cargo field). Landers and rovers that go to another place are on the map, not at the base.
+- Elements of NASA's volume that are not on the surface: the relay satellite networks, CAPSTONE 02 and the orbital transfer vehicles (`nasa-vol02-moon-base`, pages 76, 90, 91).
+- Science and technology payloads of the remote regions: the lander that carries them is drawn, the payloads are not.
 - Physics. Nothing drives, flies or generates power; the models stand where the
   plan puts them. LunCoSim can do those things and a later version may.
 - Interiors, cables, regolith berms as built, dust.
@@ -71,8 +89,13 @@ changes every few months.
 
 ## Not checked
 
-- NASA's December 2026 architecture volumes (`nasa-architecture-definition`, of which only the 11-page update `nasa-architecture-update-2026` was read)
-  were not read in full; they may give detail for 2029 and later that the web
-  pages lack.
+- Of NASA's December 2026 architecture, the Moon Base volume
+  (`nasa-vol02-moon-base`) and the 11-page update
+  (`nasa-architecture-update-2026`) were read in full. The Foundations and
+  Artemis volumes and the spreadsheets of functions, use cases and gaps
+  (`nasa-architecture-definition`) were not.
+- The figures of the volume were read by eye: the phase each element is ticked
+  for was taken from where the tick stands on the page, and two of them
+  (Lunar Reactor 1, miniCAST) were checked against the page picture.
 - Several pages were read through a summarising tool, so fine wording may
   differ from the page.

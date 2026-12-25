@@ -520,6 +520,33 @@ def cargo_container(r):
     m("Blue").box((R*0.99 + 0.0, cy, 0), (0.04, 0.5, 0.9))
     return m
 
+def logistics_pallet(r):
+    m = Model(); W, H, L = r["width_m"], r["height_m"], r["length_m"]; hw, hl = W/2, L/2
+    for sx in (-1, 1): m("Metal").box((sx*(hw - 0.12), 0.07, 0), (0.24, 0.14, L))                                          # skids a rover's forks slide under
+    m("Grey").box((0, 0.2, 0), (W, 0.12, L))                                                                              # deck
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            m("Metal").box((sx*(hw - 0.04), (H + 0.26)/2, sz*(hl - 0.04)), (0.08, H - 0.26, 0.08))                         # corner posts
+            m("Orange").box((sx*(hw - 0.04), H - 0.04, sz*(hl - 0.2)), (0.08, 0.08, 0.16))                                 # lifting points
+    for sz in (-1, 1): m("Metal").box((0, H - 0.04, sz*(hl - 0.04)), (W, 0.08, 0.08))
+    for sx in (-1, 1): m("Metal").box((sx*(hw - 0.04), H - 0.04, 0), (0.08, 0.08, L))
+    bw, bh, bl = (W - 0.36)/2, 0.42, 0.5; z0 = -hl + 0.2 + bl/2                                                            # bags a suited astronaut can carry, two high
+    for row in range(3):
+        for sx in (-1, 1):
+            for layer in range(2):
+                look = "White" if (row + layer) % 2 == 0 else "Tan"
+                m(look).box((sx*(bw/2 + 0.03), 0.26 + bh/2 + layer*(bh + 0.02), z0 + row*(bl + 0.04)), (bw, bh, bl))
+                m("Blue").box((sx*(bw/2 + 0.03), 0.26 + bh/2 + layer*(bh + 0.02), z0 + row*(bl + 0.04) - bl/2 - 0.005), (bw*0.5, 0.06, 0.01))   # carrying strap
+    tz = hl - 0.2 - 0.26; tr = 0.25                                                                                       # gas tanks across the back
+    for k in range(2):
+        y = 0.26 + tr + k*(2*tr + 0.04); x = hw - 0.3 - tr
+        m("White", True).cyl((-x, y, tz), (x, y, tz), tr, 16)
+        for sx in (-1, 1): m("White", True).ball((sx*x, y, tz), tr, 16, 6)
+        m("Metal").box((0, y, tz), (0.1, 2*tr + 0.03, 2*tr + 0.03))
+    m("Gold").box((0, 0.3, hl - 0.75), (W*0.7, 0.08, 0.2))                                                                # tie-down beam under foil
+    m("Dark").box((0, 0.32, -hl + 0.01), (0.3, 0.12, 0.02))                                                                # power and data socket for the rover that carries it
+    return m
+
 def lunar_utility_vehicle(r):
     m = Model(); W, H, L = r["width_m"], r["height_m"], r["length_m"]; hw, hl = W/2, L/2
     rw, ww = 0.19*W, 0.17*W; ax = hw - ww/2; az = hl - rw - 0.03*L; bw = ax - ww*0.7; y0, y1 = rw*1.25, rw*1.75
@@ -545,7 +572,8 @@ MODELS = {"astronaut": astronaut, "ltv-clv1": ltv_clv1, "ltv-pegasus": ltv_pegas
           "habitat-mph": habitat_mph, "habitat-us": habitat_us, "lunar-reactor-1": lunar_reactor_1, "solar-station": solar_station,
           "comm-tower": comm_tower, "moonfall-drone": moonfall_drone, "viper": viper, "promise-rover": promise_rover,
           "flip-rover": flip_rover, "ipex-excavator": ipex_excavator, "landing-pad": landing_pad, "rtg-station": rtg_station,
-          "cargo-container": cargo_container, "lunar-utility-vehicle": lunar_utility_vehicle}
+          "cargo-container": cargo_container, "logistics-pallet": logistics_pallet,
+          "lunar-utility-vehicle": lunar_utility_vehicle}
 
 def model(record):
     """The meshes of one record, standing on the ground at the centre of its footprint."""
