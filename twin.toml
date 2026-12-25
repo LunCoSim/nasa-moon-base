@@ -1,5 +1,5 @@
 name = "Moon Base Plan"
-version = "0.2.2"
+version = "0.2.3"
 description = "NASA's Moon Base plan on the real lunar south pole: every landing site pinned with who goes there and when, the base as it grows through the plan's three phases, and a model of each piece of hardware."
 
 [documents]

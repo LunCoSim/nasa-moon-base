@@ -31,6 +31,8 @@ fn on_start(me, ctx) {
     this.tasks = [];
     for f in FILES { this.tasks.push(twin_read(f)); }
     this.records = ();
+    this.partial = [];              // the records of the files read so far
+    this.read = 0;                  // how many files have been read
 }
 
 fn finish(checks) {
@@ -51,14 +53,16 @@ fn on_tick(me, ctx) {
     this.waited += 1;
     if this.waited > TIMEOUT_TICKS { this.finish([t_true(false, "timed out waiting for the data files or the scene")]); return; }
     if this.records == () {
-        let all = [];
-        for task in this.tasks {
-            let got = twin_read_result(task);
+        // A read gives its result once. Each file's records are kept as they
+        // arrive, so a file that is ready a tick earlier is not asked for twice.
+        while this.read < this.tasks.len() {
+            let got = twin_read_result(this.tasks[this.read]);
             if got == () { return; }
             if got.ok != true { this.finish([t_true(false, "hardware data: " + got.error)]); return; }
-            for r in parse_json(got.text).hardware { all.push(r); }
+            for r in parse_json(got.text).hardware { this.partial.push(r); }
+            this.read += 1;
         }
-        this.records = all;
+        this.records = this.partial;
     }
     let root = query("QueryUsdPrim", #{ path: GALLERY, attrs: [], children: true });
     if type_of(root) == "()" { return; }                         // the scene is still loading
