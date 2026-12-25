@@ -37,7 +37,7 @@ changes every few months.
 | A mission with no published place has no pin | It is listed with its region in words ("Lunar south pole; no site published") | `data/missions.json`, `site` null |
 | A mission's `year` is the earliest year its sources give | Dates slip; the note of each mission gives the range | `data/missions.json` |
 | The layout of the base and the number of each item where NASA gives none | NASA has published lists of what each phase delivers, not a site plan | The base scenes; listed below when built |
-| Hardware shapes | Built from published sizes and pictures; sizes no source gives are named in each record's `assumed` | `data/hardware/*.json` |
+| Hardware shapes | Built from published sizes and pictures. Only four surface pieces (CLV-1, the pressurised rover, MoonFall, VIPER) have all three sizes from a source; for the rest at least one size is read off pictures. The scale of Lanyue, the Chang'e-7 lander and Nova-D is a guess: no size is published. PROMISE uses the size of the Curiosity rover; the US habitat, the landing pad, the cargo container and the utility vehicle have no chosen design and are generic. What is assumed is named per piece in the hardware table of [PLAN.md](PLAN.md) | `data/hardware/*.json`, field `assumed` |
 
 ## Where sources disagree
 

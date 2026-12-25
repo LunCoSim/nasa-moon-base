@@ -67,6 +67,12 @@ if __name__ == "__main__":
     out += ["## Places", "", "| Place | Latitude | Longitude (east) | Position is | Kind | Note | Sources |", "|---|---|---|---|---|---|---|"]
     for s in data["sites"]["sites"]:
         out.append(f"| {cell(s['name'])} | {s['lat']} | {s['lon']} | {s['position']} | {s['kind']} | {cell(s['note'])} | {src(s)} |")
+    out += ["", "## Hardware", "", "Each has a model, `sim/components/<id>.usda`, within 5 % of these sizes. \"Assumed\" names what no source gives:",
+            "the study took it from pictures or from a similar machine, as each record's note in `data/hardware/` explains.", "",
+            "| Hardware | Maker | Height m | Width × length m | Mass kg | Assumed | Sources |", "|---|---|---|---|---|---|---|"]
+    for h in data["hardware"]:
+        makers = h["maker"] if isinstance(h["maker"], list) else [h["maker"]]
+        out.append(f"| {cell(h['name'])} | {cell(', '.join(agencies[m]['name'] for m in makers if m))} | {h['height_m']} | {h['width_m']} × {h['length_m']} | {h['mass_kg'] or 'not published'} | {cell(', '.join(h.get('assumed') or []) or 'nothing')} | {src(h)} |")
     out.append("")
     (ROOT / "docs" / "PLAN.md").write_text("\n".join(out))
     print("docs/PLAN.md:", len(out), "lines")
