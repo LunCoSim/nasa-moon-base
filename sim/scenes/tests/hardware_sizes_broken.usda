@@ -1,0 +1,40 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Negative test: one model is missing and one place shows another machine; the size check must name exactly these two."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../hardware.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/hardware_sizes.rhai@
+        }
+    }
+    def Scope "ExpectedFault"
+    {
+        custom string moonbase:faults = "missing:viper,size:nova-c"
+    }
+    over "Gallery"
+    {
+        over "Viper" (
+            active = false
+        )
+        {
+        }
+        over "NovaC" (
+            prepend references = @../../components/starship-hls.usda@</StarshipHls>
+        )
+        {
+        }
+    }
+}

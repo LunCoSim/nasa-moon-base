@@ -22,3 +22,15 @@ name = "MoonBasePlan::PanelReportsUnknownSite"
 scene = "sim/scenes/tests/panel_unknown_site.usda"
 script = "sim/scripts/tests/panel_unknown_site.rhai"
 verdict_channel = "PLAN_PANEL_SITE"
+
+[[verification.cases]]
+name = "MoonBasePlan::HardwareSizes"
+scene = "sim/scenes/tests/hardware_sizes.usda"
+script = "sim/scripts/tests/hardware_sizes.rhai"
+verdict_channel = "HARDWARE_SIZES"
+
+[[verification.cases]]
+name = "MoonBasePlan::HardwareSizeFaultsFound"
+scene = "sim/scenes/tests/hardware_sizes_broken.usda"
+script = "sim/scripts/tests/hardware_sizes.rhai"
+verdict_channel = "HARDWARE_SIZES"

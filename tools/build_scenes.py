@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build.usd import Sim
 
-MODULES = ("hardware_landers", "hardware_surface", "sites", "base", "panel")
+MODULES = ("hardware_landers", "hardware_surface", "sites", "base", "panel", "tests")
 
 def layers():
     out = {}
