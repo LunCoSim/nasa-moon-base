@@ -1,0 +1,373 @@
+{
+  "hardware": [
+    {
+      "id": "blue-moon-mk1",
+      "name": "Blue Moon Mark 1",
+      "maker": [
+        "blue-origin"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 8.05,
+      "width_m": 5.0,
+      "length_m": 5.0,
+      "mass_kg": 21350,
+      "specs": {
+        "mass_is": "fuelled, at launch",
+        "payload_to_surface_kg": 3000,
+        "engines": "1 BE-7, 44 kN",
+        "propellants": "liquid hydrogen and liquid oxygen",
+        "crew": 0,
+        "legs": 4,
+        "body_diameter_m": 3.08,
+        "upper_body_width_m": 4.1
+      },
+      "assumed": [
+        "width_m",
+        "length_m",
+        "specs.upper_body_width_m"
+      ],
+      "component": "sim/components/blue-moon-mk1.usda",
+      "sources": [
+        "wikipedia-blue-moon",
+        "gizmodo-blue-moon-mk1-2025",
+        "nasa-clps-ct-3",
+        "wikimedia-blue-moon-mk1-photo"
+      ],
+      "note": "The first one is named Endurance. The published diameter of 3.08 m is taken as the tank core. The span of the legs and the width of the white upper body are not published: both are measured on NASA's picture of the lander on the Moon, scaled by the published height."
+    },
+    {
+      "id": "griffin",
+      "name": "Griffin",
+      "maker": [
+        "voyager"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 2.0,
+      "width_m": 4.5,
+      "length_m": 4.5,
+      "mass_kg": 1265,
+      "specs": {
+        "mass_is": "as given by the source, which does not say whether with propellant",
+        "payload_to_surface_kg": 625,
+        "engines": "7 main engines, 4 clusters of attitude thrusters",
+        "propellants": "hydrazine-based fuel (M20) and MON-3 oxidiser",
+        "crew": 0,
+        "legs": 4,
+        "ramps": "stowed on the deck in the model"
+      },
+      "assumed": [
+        "length_m"
+      ],
+      "component": "sim/components/griffin.usda",
+      "sources": [
+        "astrobotic-griffin-lander",
+        "astrobotic-payload-users-guide-2021",
+        "spacepolicyonline-griffin-moon-base-ii-2026",
+        "spaceflightnow-griffin-1-2026",
+        "aerospace-america-griffin-1-2026",
+        "wikipedia-griffin-mission-one",
+        "wikimedia-griffin-render"
+      ],
+      "note": "Built by Astrobotic, which Voyager Technologies bought in 2026. The width and height are the labels 4.5 M and 2.0 M on two pictures of Astrobotic's page, which does not say what they measure: taken as the span of the legs and the height without payload. The length is assumed equal to the width. The rover ramps are modelled folded on the deck, so that the footprint stays that of the legs. Propellants and layout are from the 2021 user's guide, which listed five main engines; Astrobotic's page now says seven."
+    },
+    {
+      "id": "nova-c",
+      "name": "Nova-C",
+      "maker": [
+        "intuitive-machines"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 4.3,
+      "width_m": 4.6,
+      "length_m": 4.0,
+      "mass_kg": 1908,
+      "specs": {
+        "mass_is": "fuelled, at launch",
+        "dry_mass_kg": 675,
+        "payload_to_surface_kg": 130,
+        "engines": "1 VR900, 3,100 N",
+        "propellants": "liquid methane and liquid oxygen",
+        "crew": 0,
+        "legs": 6,
+        "body_diameter_m": 1.57,
+        "power_w": 200
+      },
+      "assumed": [
+        "width_m",
+        "length_m"
+      ],
+      "component": "sim/components/nova-c.usda",
+      "sources": [
+        "wikipedia-nova-c",
+        "wikimedia-nova-c-photo"
+      ],
+      "note": "The span of the six legs is not published: on the photograph of the lander the legs span about as much as it is tall. With six legs the footprint is longer across two opposite legs (the width) than between them (the length)."
+    },
+    {
+      "id": "blue-ghost",
+      "name": "Blue Ghost",
+      "maker": [
+        "firefly"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 2.0,
+      "width_m": 3.5,
+      "length_m": 3.5,
+      "mass_kg": 1517,
+      "specs": {
+        "mass_is": "fuelled",
+        "payload_to_surface_kg": 150,
+        "engines": "1 main engine of more than 1,000 N, 8 reaction control thrusters",
+        "propellants": "MMH and MON-3",
+        "crew": 0,
+        "legs": 4,
+        "power_w": 400
+      },
+      "assumed": [
+        "length_m"
+      ],
+      "component": "sim/components/blue-ghost.usda",
+      "sources": [
+        "firefly-blue-ghost-mission-1",
+        "astronomy-blue-ghost-2025",
+        "sciam-blue-ghost-2025",
+        "firefly-blue-ghost",
+        "wikipedia-blue-ghost",
+        "wikimedia-blue-ghost-render"
+      ],
+      "note": "The 3.5 m is the span across the landing legs; the length is assumed equal to it. The payload of 150 kg is that of Mission 1; Firefly now offers up to 240 kg."
+    },
+    {
+      "id": "starship-hls",
+      "name": "Starship HLS",
+      "maker": [
+        "spacex"
+      ],
+      "kind": "crew-lander",
+      "height_m": 52.0,
+      "width_m": 14.0,
+      "length_m": 12.3,
+      "mass_kg": 100000,
+      "specs": {
+        "mass_is": "as given by the source, without propellant",
+        "crew": 4,
+        "engines": "3 Raptor and 3 Raptor Vacuum, with landing engines in the mid-body",
+        "propellants": "liquid methane and liquid oxygen",
+        "legs": 6,
+        "body_diameter_m": 9.0,
+        "elevator": "carries crew and cargo from the cabin to the surface",
+        "cargo_version": "planned: NASA's human-class delivery lander, expected in service by Artemis VII"
+      },
+      "assumed": [
+        "width_m",
+        "length_m",
+        "specs.legs"
+      ],
+      "component": "sim/components/starship-hls.usda",
+      "sources": [
+        "wikipedia-starship-hls",
+        "nasa-hls",
+        "wikimedia-starship-hls-render"
+      ],
+      "note": "Wikipedia gives 52 m; NASA says roughly 50 m. The crew is 2 on the first landing and up to 4 later. The span and the number of the legs are not published: both are estimated from the 2021 picture by SpaceX and NASA, and the final legs may differ."
+    },
+    {
+      "id": "blue-moon-mk2",
+      "name": "Blue Moon Mark 2",
+      "maker": [
+        "blue-origin"
+      ],
+      "kind": "crew-lander",
+      "height_m": 16.0,
+      "width_m": 11.5,
+      "length_m": 11.5,
+      "mass_kg": 45000,
+      "specs": {
+        "mass_is": "at launch (the source says more than 45,000 kg)",
+        "dry_mass_kg": 16000,
+        "crew": 4,
+        "engines": "3 BE-7",
+        "propellants": "liquid hydrogen and liquid oxygen",
+        "legs": 4,
+        "body_diameter_m": 6.6,
+        "cargo_version": "planned: 20 t to the surface when reused, 30 t one-way"
+      },
+      "assumed": [
+        "width_m",
+        "length_m",
+        "specs.body_diameter_m"
+      ],
+      "component": "sim/components/blue-moon-mk2.usda",
+      "sources": [
+        "wikipedia-blue-moon",
+        "nasa-blue-moon-training-cabin-2026",
+        "wikimedia-blue-moon-mk2-render"
+      ],
+      "note": "NASA gives the height as about 52 feet. Two astronauts board it on its first landing; the design carries up to 4. The crew cabin is at the base. The body diameter and the span of the legs are not published: both are measured on NASA's picture, scaled by the published height; the body must fit New Glenn's 7 m fairing."
+    },
+    {
+      "id": "lanyue",
+      "name": "Lanyue",
+      "maker": [
+        "cmsa"
+      ],
+      "kind": "crew-lander",
+      "height_m": 6.0,
+      "width_m": 8.0,
+      "length_m": 8.0,
+      "mass_kg": 26000,
+      "specs": {
+        "mass_is": "fully fuelled, together with the propulsion stage that is dropped before landing",
+        "crew": 2,
+        "engines": "4 YF-36, 7,500 N each",
+        "propellants": "monomethylhydrazine and nitrogen tetroxide",
+        "legs": 4,
+        "rover": "about 200 kg, four wheels, stowed on the outside wall"
+      },
+      "assumed": [
+        "height_m",
+        "width_m",
+        "length_m"
+      ],
+      "component": "sim/components/lanyue.usda",
+      "sources": [
+        "wikipedia-lanyue",
+        "wikipedia-zh-lanyue",
+        "cgtn-lanyue-2024",
+        "wikimedia-lanyue-mockup"
+      ],
+      "note": "No size of Lanyue is published. The model shows the lander as it stands on the Moon, without the propulsion stage. Its proportions follow the museum model; its scale is an assumption: a cabin about 2.4 m across, wide enough for two people in suits, which gives a height of about 6 m and legs spanning about 8 m. Treat all three sizes as a guess."
+    },
+    {
+      "id": "change-7",
+      "name": "Chang'e-7 lander",
+      "maker": [
+        "cnsa"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 3.0,
+      "width_m": 4.8,
+      "length_m": 4.8,
+      "mass_kg": 8200,
+      "specs": {
+        "mass_is": "at launch, for the orbiter, lander, rover and hopping probe together",
+        "crew": 0,
+        "legs": 4,
+        "carries": "a rover and a hopping probe with six legs"
+      },
+      "assumed": [
+        "height_m",
+        "width_m",
+        "length_m",
+        "specs.legs"
+      ],
+      "component": "sim/components/change-7.usda",
+      "sources": [
+        "wikipedia-change-7",
+        "gunter-change-7",
+        "planetary-change-7",
+        "wikimedia-change-7-art"
+      ],
+      "note": "No size of the lander is published, nor its mass alone, its engine or the number of its legs. The outline follows the published pictures of it in flight: a squat gold box about 0.65 times as tall as it is wide. The scale and the four legs are assumptions, taken to be like China's earlier Chang'e landers. Treat all three sizes as a guess."
+    },
+    {
+      "id": "argonaut",
+      "name": "Argonaut",
+      "maker": [
+        "esa"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 6.0,
+      "width_m": 6.8,
+      "length_m": 6.8,
+      "mass_kg": 10000,
+      "specs": {
+        "mass_is": "fully fuelled (the source says just under 10,000 kg)",
+        "payload_to_surface_kg": 1500,
+        "engines": "RELIANCE main engines of 6 kN (their number is not published), 24 reaction control thrusters",
+        "propellants": "monomethylhydrazine and mixed oxides of nitrogen",
+        "crew": 0,
+        "legs": 4,
+        "body_diameter_m": 4.5
+      },
+      "assumed": [
+        "width_m",
+        "length_m"
+      ],
+      "component": "sim/components/argonaut.usda",
+      "sources": [
+        "aerospace-america-argonaut-2025",
+        "esa-argonaut-lander-page",
+        "esa-argonaut-cad-model",
+        "nammo-argonaut-engine"
+      ],
+      "note": "Prime contractor: Thales Alenia Space Italy. The 6 m is taken as the height with cargo on the deck: on ESA's illustrative CAD model the deck is about 4.3 m above the ground, and the model here carries a cargo box and a mast up to 6 m. The span of the legs is not published: it is measured on that CAD model. The model shows four engines; the real number is not published."
+    },
+    {
+      "id": "nova-d",
+      "name": "Nova-D",
+      "maker": [
+        "intuitive-machines"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 3.2,
+      "width_m": 5.2,
+      "length_m": 5.2,
+      "mass_kg": null,
+      "specs": {
+        "payload_to_surface_kg": 500,
+        "engines": "not published; one engine shows in the pictures",
+        "propellants": "not published; Nova-C's family burns liquid methane and liquid oxygen",
+        "crew": 0,
+        "legs": 4
+      },
+      "assumed": [
+        "height_m",
+        "width_m",
+        "length_m",
+        "specs.legs"
+      ],
+      "component": "sim/components/nova-d.usda",
+      "sources": [
+        "intuitive-machines-nova-d",
+        "nasa-im-5-2026",
+        "motley-fool-nova-d-2026",
+        "wikipedia-nova-c"
+      ],
+      "note": "No size or mass of Nova-D is published. The proportions follow the 2026 pictures by Intuitive Machines and NASA: the drum is about 1.35 times as wide as the deck is high and the legs span about twice that height. The scale is an assumption: a deck about 2.7 m above the ground, lower than Nova-C as one source describes it. The tall whip mast of the pictures is cut short. Treat all three sizes as a guess. The name Nova-D once meant a 1,500 kg lander; that one is now called Super Nova."
+    },
+    {
+      "id": "ispace-ultra",
+      "name": "ULTRA",
+      "maker": [
+        "ispace"
+      ],
+      "kind": "cargo-lander",
+      "height_m": 3.6,
+      "width_m": 3.3,
+      "length_m": 3.3,
+      "mass_kg": 1000,
+      "specs": {
+        "mass_is": "dry",
+        "payload_to_surface_kg": 200,
+        "engines": "Nammo LEROS 4 and LEROS 2b (their number is not published)",
+        "crew": 0,
+        "legs": 4
+      },
+      "assumed": [
+        "length_m",
+        "specs.legs"
+      ],
+      "component": "sim/components/ispace-ultra.usda",
+      "sources": [
+        "ispace-ultra-pdr-2026",
+        "ispace-spacecraft",
+        "ispace-ultra-announcement-2026",
+        "ispace-nammo-2026",
+        "ispace-mission-3-h3-2026",
+        "ispace-draper-cp-12-2026"
+      ],
+      "note": "ULTRA replaced both the APEX 1.0 and the Series 3 lander in March 2026. The width is with the landing legs extended; the length is assumed equal to it. The four legs are counted on ispace's picture. Its first flight is Mission 3 in 2028 on an H3 rocket; the CLPS mission CP-12 that APEX 1.0 was to fly was ended in July 2026."
+    }
+  ]
+}

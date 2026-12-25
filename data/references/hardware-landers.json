@@ -1,0 +1,362 @@
+{
+  "wikipedia-blue-moon": {
+    "title": "Blue Moon (spacecraft)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_Moon_(spacecraft)",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Blue Moon Mark 1: 8.05 m tall, 3.08 m in diameter, 21,350 kg fuelled, up to 3.0 t to the surface, one BE-7 engine of 44 kN burning liquid hydrogen and liquid oxygen. Blue Moon Mark 2: 16 m tall, 16,000 kg dry, more than 45,000 kg at launch, three BE-7 engines, up to 4 astronauts, cargo version with 20 t reusable or 30 t one-way, fits a 7 m fairing."
+  },
+  "gizmodo-blue-moon-mk1-2025": {
+    "title": "Blue Origin Shows Off Its MK1 Lunar Lander - and It's Way Bigger Than Apollo's",
+    "publisher": "Gizmodo (Ellyn Lapointe)",
+    "url": "https://gizmodo.com/blue-origin-shows-off-its-mk1-lunar-lander-and-its-way-bigger-than-apollos-2000690760",
+    "date": "2025-11-24",
+    "read": "2026-12-25",
+    "used_for": "Blue Moon Mark 1 is a 26-foot-tall (8 m) cargo lander that carries up to 3 metric tons to the surface with a BE-7 engine; second source for the height and payload."
+  },
+  "nasa-clps-ct-3": {
+    "title": "CT-3 Science - NASA CLPS",
+    "publisher": "NASA Science",
+    "url": "https://science.nasa.gov/lunar-science/clps-deliveries/ct-3-science/",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Picture of Blue Moon Mark 1 on the Moon, captioned as 'mounted on four legs with a solar panel on top': the number of legs, the outline, and the proportions used to estimate the width of the upper body and the span of the legs."
+  },
+  "wikimedia-blue-moon-mk1-photo": {
+    "title": "Blue Moon Mark 1 (mo8a3794-26), photograph in the thermal vacuum chamber",
+    "publisher": "NASA, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Moon_Mark_1_(mo8a3794-26).jpg",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Look of the real Blue Moon Mark 1: a gold-foil tank core inside a white frame of panels."
+  },
+  "nasa-blue-moon-training-cabin-2026": {
+    "title": "Industry Moon Lander Training Cabin Lands at NASA for Artemis",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/industry-moon-lander-training-cabin-lands-at-nasa-for-artemis/",
+    "date": "2026-05-07",
+    "read": "2026-12-25",
+    "used_for": "Blue Moon Mark 2 crew lander: about 52 feet tall, crew cabin at the base of the lander, cabin over 15 feet (5 m) tall, two astronauts board it, Artemis IV and V in 2028."
+  },
+  "wikimedia-blue-moon-mk2-render": {
+    "title": "NASA 2 HLS (cropped) Blue Moon MK2, artist's concept",
+    "publisher": "NASA and Blue Origin, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:NASA_2_HLS_(cropped)_Blue_Moon_MK2.webp",
+    "date": "2023",
+    "read": "2026-12-25",
+    "used_for": "Outline of Blue Moon Mark 2: cabin with windows and hatch at the base, a tank in an open frame above it, white shield panels around the upper tank, four legs, stairs. Proportions used to estimate the body diameter and the span of the legs."
+  },
+  "astrobotic-griffin-lander": {
+    "title": "Griffin Lander",
+    "publisher": "Astrobotic",
+    "url": "https://www.astrobotic.com/lunar-delivery/landers/griffin-lander/",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Griffin: 625 kg payload, seven main engines, four clusters of attitude thrusters, four legs, a main deck, optional ramps for rovers, a panel of solar cells. Two pictures on the page are labelled 4.5 M and 2.0 M, taken here as the width and the height."
+  },
+  "astrobotic-payload-users-guide-2021": {
+    "title": "Astrobotic Lunar Landers Payload User's Guide, version 5.0",
+    "publisher": "Astrobotic, hosted by NASA Science",
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/11/astrobotic-lunar-landers-pug.pdf",
+    "date": "2021-08",
+    "read": "2026-12-25",
+    "used_for": "Griffin's layout: an aluminium bus made of a launch adapter cone, solid deck panels and four radiator panels; four landing legs; main engines inside the cone; two fuel and two oxidiser tanks spaced evenly around the craft; side-mounted solar panels for polar missions; hydrazine-based fuel (M20) with MON-3 oxidiser; 625 kg to the surface."
+  },
+  "spacepolicyonline-griffin-moon-base-ii-2026": {
+    "title": "Astrobotic Unveils Griffin 'Moon Base II' Lander",
+    "publisher": "SpacePolicyOnline.com (Marcia Smith)",
+    "url": "https://spacepolicyonline.com/news/astrobotic-unveils-griffin-moon-base-ii-lander/",
+    "date": "2026-06-15",
+    "read": "2026-12-25",
+    "used_for": "Griffin puts 625 kg on the surface, is designated Moon Base II when it lands, flies on a Falcon Heavy, carries Astrolab's 500 kg FLIP rover; Voyager is acquiring Astrobotic; Blue Moon MK1 is Moon Base I and IM-3 is Moon Base III."
+  },
+  "spaceflightnow-griffin-1-2026": {
+    "title": "Astrobotic showcases Griffin-1 lander ahead of environmental testing in California",
+    "publisher": "Spaceflight Now (Will Robinson-Smith)",
+    "url": "https://spaceflightnow.com/2026/06/16/astrobotic-showcases-griffin-1-lander-ahead-of-environmental-testing-in-california/",
+    "date": "2026-06-16",
+    "read": "2026-12-25",
+    "used_for": "Griffin-1 is NASA's Moon Base 2 mission; Astrobotic is being acquired by Voyager Technologies. Gives the payload capacity as 650 kg, where Astrobotic's page says 625 kg."
+  },
+  "aerospace-america-griffin-1-2026": {
+    "title": "Voyager's Griffin-1 set to mark largest commercial lunar payload, first U.S. lunar rover in decades",
+    "publisher": "Aerospace America, AIAA (Paul Brinkmann)",
+    "url": "https://aerospaceamerica.aiaa.org/voyagers-griffin-1-set-to-mark-largest-commercial-lunar-payload-first-u-s-lunar-rover-in-decades/",
+    "date": "2026-12-04",
+    "read": "2026-12-25",
+    "used_for": "Griffin is low and squat with the rover on top; the rover drives off over a fixed ramp; launch in January 2027 on a Falcon Heavy."
+  },
+  "wikipedia-griffin-mission-one": {
+    "title": "Griffin Mission One",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Griffin_Mission_One",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Griffin is a 1,265 kg lander (the article does not say whether with or without propellant); launch no earlier than January 2027."
+  },
+  "wikimedia-griffin-render": {
+    "title": "Artist's rendering of Astrobotic's Griffin Mission One lunar lander on the surface of the Moon",
+    "publisher": "Astrobotic, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_rendering_of_Astrobotic%E2%80%99s_Griffin_Mission_One_lunar_lander_on_the_surface_of_the_Moon_(08-gm1-herorender-cam-004-4k-r-15-1-3).jpg",
+    "date": "2025",
+    "read": "2026-12-25",
+    "used_for": "Outline of Griffin: tall solar panel walls on two neighbouring sides, a leg at each corner, gold and silver legs."
+  },
+  "wikipedia-nova-c": {
+    "title": "Intuitive Machines Nova-C",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nova-C",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Nova-C: a hexagonal cylinder with six landing legs, 4.3 m tall, 1.57 m wide, 1,908 kg at launch, 675 kg dry, over 130 kg of payload, one VR900 engine of 3,100 N burning methane and oxygen, three solar panels giving 200 W. Nova-D: IM-5 in 2030."
+  },
+  "wikimedia-nova-c-photo": {
+    "title": "Intuitive Machines' Nova-C lunar lander (IM 00309), photograph",
+    "publisher": "Intuitive Machines and NASA, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Intuitive_Machines%E2%80%99_Nova-C_lunar_lander_(IM_00309)_(cropped).jpg",
+    "date": "2023",
+    "read": "2026-12-25",
+    "used_for": "Outline of Nova-C: tall hexagonal body, a solar panel on its side, copper-coloured round tanks, six long thin legs. The legs span about as much as the lander is tall: the source of the estimated footprint."
+  },
+  "firefly-blue-ghost-mission-1": {
+    "title": "Blue Ghost Mission 1",
+    "publisher": "Firefly Aerospace",
+    "url": "https://fireflyspace.com/missions/blue-ghost-mission-1/",
+    "date": "2025",
+    "read": "2026-12-25",
+    "used_for": "Blue Ghost stands 2 m tall and 3.5 m wide; four legs with shock-absorbing feet; a main engine of more than 1,000 N and 8 reaction control thrusters; four propellant tanks (MMH and MON-3) and two pressurant tanks; two side solar panels and one on the top deck giving up to 400 W; one X-band and three S-band antennas; landed on 2 March 2025 in Mare Crisium."
+  },
+  "astronomy-blue-ghost-2025": {
+    "title": "Firefly's Blue Ghost lander nails lunar mission",
+    "publisher": "Astronomy magazine (Robert Reeves)",
+    "url": "https://www.astronomy.com/space-exploration/fireflys-blue-ghost-lander-nails-lunar-mission/",
+    "date": "2025-03-17",
+    "read": "2026-12-25",
+    "used_for": "Blue Ghost is covered in gold foil, 2 m high, spans 3.5 m across its landing legs, and has a mass of 1,517 kg when fully fuelled."
+  },
+  "sciam-blue-ghost-2025": {
+    "title": "Blue Ghost, a Private U.S. Lunar Lander, Launches to the Moon",
+    "publisher": "Scientific American (Michael Greshko)",
+    "url": "https://www.scientificamerican.com/article/blue-ghost-third-private-u-s-lunar-lander-launches-to-the-moon/",
+    "date": "2025-01-15",
+    "read": "2026-12-25",
+    "used_for": "Blue Ghost is about two metres tall and 3.5 metres wide and is designed to carry up to 150 kg of payload to the surface."
+  },
+  "firefly-blue-ghost": {
+    "title": "Blue Ghost",
+    "publisher": "Firefly Aerospace",
+    "url": "https://fireflyspace.com/blue-ghost",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Firefly now offers up to 240 kg to the surface and more than 400 W for payloads on Blue Ghost."
+  },
+  "wikipedia-blue-ghost": {
+    "title": "Firefly Aerospace Blue Ghost",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Firefly_Aerospace_Blue_Ghost",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Blue Ghost: four carbon composite landing legs, LEROS 4-ET main engine, eight Spectre thrusters; mission 2 in late 2026, mission 3 in 2028, mission 4 in 2029 at the rim of Haworth crater."
+  },
+  "wikimedia-blue-ghost-render": {
+    "title": "Blue Ghost Mission 1 rendering",
+    "publisher": "Firefly Aerospace and NASA, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Ghost_Mission_1_rendering.jpg",
+    "date": "2024",
+    "read": "2026-12-25",
+    "used_for": "Outline of Blue Ghost: a gold-foil box, a solar panel on its side, a dish antenna on the top deck, a leg at each corner with a round footpad."
+  },
+  "wikipedia-starship-hls": {
+    "title": "Starship HLS",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Starship_HLS",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Starship HLS: 52 m tall, 9 m in diameter, mass 100,000 kg, crew of 2 to 4, three Raptor and three Raptor Vacuum engines burning methane and liquid oxygen, landing engines in the mid-body, a band of solar panels around the hull, no heat shield or fins; a cargo version (human-class delivery lander) expected by Artemis VII; Artemis IV in early 2028 is the first crewed landing."
+  },
+  "nasa-hls": {
+    "title": "Human Landing System",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/hls",
+    "date": "2026-12-02",
+    "read": "2026-12-25",
+    "used_for": "NASA describes Starship HLS as roughly 50 meters tall."
+  },
+  "wikimedia-starship-hls-render": {
+    "title": "HLS Starship rendering",
+    "publisher": "SpaceX and NASA, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:HLS_Starship_rendering.jpg",
+    "date": "2021",
+    "read": "2026-12-25",
+    "used_for": "Outline of Starship HLS: white hull, dark band of solar panels and windows below the nose, an elevator on a rail down the side, legs splayed from the base. Proportions used to estimate the span and the number of the legs."
+  },
+  "aerospace-america-argonaut-2025": {
+    "title": "Argonaut 'fully European' freighters will learn lessons from previous crashes",
+    "publisher": "Aerospace America, AIAA (Paul Marks)",
+    "url": "https://aerospaceamerica.aiaa.org/argonaut-fully-european-freighters-will-learn-lessons-from-previous-crashes/",
+    "date": "2025-11-20",
+    "read": "2026-12-25",
+    "used_for": "Argonaut stands 6 m high and is 4.5 m in diameter, has a fully fuelled mass of just under 10,000 kg, delivers 1,500 kg, burns monomethylhydrazine with mixed oxides of nitrogen, and has 24 reaction control thrusters."
+  },
+  "esa-argonaut-lander-page": {
+    "title": "Argonaut",
+    "publisher": "ESA",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/Argonaut",
+    "date": "2026-10-12",
+    "read": "2026-12-25",
+    "used_for": "Each Argonaut delivers up to 1,500 kg of cargo; it consists of the Lunar Descent Element and its passenger; it launches on a four-booster Ariane 6; Mission 1 launches by the end of 2030."
+  },
+  "esa-argonaut-cad-model": {
+    "title": "Argonaut_TASI_Newlander_01.stl, a CAD model of a full Argonaut lander for illustration",
+    "publisher": "ESA, after the concept of Thales Alenia Space",
+    "url": "https://esamultimedia.esa.int/docs/HRE/Argonaut_TASI_Newlander_01.stl",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Measured on the model: four legs at 90 degrees with feet 3.3 to 3.5 m from the axis, the underside of the body about 2.2 m and the cargo deck about 4.3 m above the ground. ESA calls the model illustrative. Source of the estimated span of the legs and of the outline: an eight-sided body, a thick cargo deck, a solar array on one side."
+  },
+  "nammo-argonaut-engine": {
+    "title": "Nammo UK Wins Main Engine Supplier For ESA Argonaut Lunar Lander",
+    "publisher": "Nammo",
+    "url": "https://www.nammo.com/nammo-uk-wins-main-engine-supplier-for-esa-argonaut-lunar-lander/",
+    "date": "2025-11-20",
+    "read": "2026-12-25",
+    "used_for": "Argonaut's main engine is Nammo's RELIANCE, a bipropellant engine of 6 kN. No source says how many there are."
+  },
+  "ispace-ultra-pdr-2026": {
+    "title": "ispace Completes Preliminary Design Review (PDR) for the Mission 3 ULTRA Lander",
+    "publisher": "ispace",
+    "url": "https://www.ispace-inc.com/2026/11/13/ispace-completes-preliminary-design-review-pdrfor-the-mission-3-ultra-lander/",
+    "date": "2026-11-13",
+    "read": "2026-12-25",
+    "used_for": "ULTRA measures about 3.6 m in height and 3.3 m in width, has a dry mass of about 1,000 kg and a payload capacity of about 200 kg; Mission 3 launches in 2028."
+  },
+  "ispace-spacecraft": {
+    "title": "Our Spacecraft Line Up",
+    "publisher": "ispace",
+    "url": "https://ispace-inc.com/spacecraft",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "ULTRA: height about 3.6 m, width about 3.3 m with the landing legs extended, about 1,000 kg dry."
+  },
+  "ispace-ultra-announcement-2026": {
+    "title": "ispace Announces New 'ULTRA' Lunar Lander Integrating Japanese and U.S. Lander Models",
+    "publisher": "ispace",
+    "url": "https://ispace-inc.com/wp-content/uploads/2026/03/20260327-ULTRA.pdf",
+    "date": "2026-03-27",
+    "read": "2026-12-25",
+    "used_for": "ULTRA merges the APEX 1.0 and Series 3 landers and is based on Series 3; a proven engine replaces VoidRunner. The picture on its first page gives the outline: a wide eight-sided band of solar cells, gold foil below, four legs, a dish and two upright panels on top."
+  },
+  "ispace-nammo-2026": {
+    "title": "ispace and Nammo Sign Memorandum of Understanding to Strengthen Long-Term Propulsion Supply Chain Resilience and Procurement Cooperation",
+    "publisher": "ispace",
+    "url": "https://www.ispace-inc.com/2026/11/12/ispace-and-nammo-sign-memorandum-of-understanding-to-strengthen-long-term-propulsion-supply-chain-resilience-and-procurement-cooperation/",
+    "date": "2026-11-12",
+    "read": "2026-12-25",
+    "used_for": "ULTRA's main engines are Nammo's LEROS 4 and LEROS 2b."
+  },
+  "ispace-mission-3-h3-2026": {
+    "title": "ispace and Mitsubishi Heavy Industries Agree to Launch Mission 3 ULTRA Lunar Lander Aboard H3 Rocket",
+    "publisher": "ispace",
+    "url": "https://www.ispace-inc.com/2026/07/29/ispace-and-mitsubishi-heavy-industries-agree-to-launch-mission-3-ultra-lunar-lander-aboard-h3-rocket/",
+    "date": "2026-07-29",
+    "read": "2026-12-25",
+    "used_for": "The first ULTRA flies Mission 3 on an H3 rocket, scheduled for 2028."
+  },
+  "ispace-draper-cp-12-2026": {
+    "title": "ispace-U.S. Update on Contract with Draper",
+    "publisher": "ispace",
+    "url": "https://www.ispace-inc.com/2026/07/15/ispace-u-s-update-on-contract-with-draper/",
+    "date": "2026-07-15",
+    "read": "2026-12-25",
+    "used_for": "Draper and NASA ended the CLPS task order CP-12 (the Schroedinger basin mission that APEX 1.0 was to fly)."
+  },
+  "wikipedia-lanyue": {
+    "title": "Lanyue",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lanyue",
+    "date": "2026-12-12",
+    "read": "2026-12-25",
+    "used_for": "Lanyue: about 26,000 kg fully fuelled with its propulsion module, which is dropped before landing; four YF-36 engines burning monomethylhydrazine and nitrogen tetroxide; a crew hatch, a ladder on one of the landing legs, a four-wheeled rover of about 200 kg stowed on the outside wall."
+  },
+  "wikipedia-zh-lanyue": {
+    "title": "Lanyue lander (Chinese-language article)",
+    "publisher": "Wikipedia",
+    "url": "https://zh.wikipedia.org/zh-hans/%E6%8F%BD%E6%9C%88%E7%9D%80%E9%99%86%E5%99%A8",
+    "date": "2026-11-30",
+    "read": "2026-12-25",
+    "used_for": "Lanyue: YF-36 engines of 7,500 N each, four landing legs, a docking port and two round solar panels on top, the window and hatch on the side wall."
+  },
+  "cgtn-lanyue-2024": {
+    "title": "China names new vehicles for manned lunar exploration mission",
+    "publisher": "CGTN",
+    "url": "https://news.cgtn.com/news/2024-02-24/China-reveals-names-of-new-vehicles-for-manned-lunar-exploration-1rrVKLaeMwM/index.html",
+    "date": "2024-02-24",
+    "read": "2026-12-25",
+    "used_for": "Lanyue weighs nearly 26 tonnes and carries two astronauts."
+  },
+  "wikimedia-lanyue-mockup": {
+    "title": "Chinese crewed lunar lander mockup 01, National Museum of China",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinese_crewed_lunar_lander_mockup_01_-_NMC.jpg",
+    "date": "2023",
+    "read": "2026-12-25",
+    "used_for": "Outline of Lanyue: a white upright cabin with a square hatch, four yellow outriggers that each carry an engine, legs between them, a ladder, silver tanks. Proportions only: no size is published."
+  },
+  "wikipedia-change-7": {
+    "title": "Chang'e 7",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chang%27e_7",
+    "date": "2026-12-10",
+    "read": "2026-12-25",
+    "used_for": "Chang'e-7: 8,200 kg at launch for the orbiter, lander, rover and hopping probe together; launch now planned for 2027 after the August 2026 date was called off; landing near the rim of Shackleton crater."
+  },
+  "gunter-change-7": {
+    "title": "Chang'e 7 (CE 7)",
+    "publisher": "Gunter's Space Page",
+    "url": "https://space.skyrocket.de/doc_sdat/change-7.htm",
+    "date": "2026-08-24",
+    "read": "2026-12-25",
+    "used_for": "Chang'e-7: 8,200 kg at launch; launch delayed to 2027; no size or engine of the lander is given."
+  },
+  "planetary-change-7": {
+    "title": "Chang'e-7",
+    "publisher": "The Planetary Society",
+    "url": "https://www.planetary.org/space-missions/change-7",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Chang'e-7's rover is based on the Yutu rovers; picture of the lander."
+  },
+  "wikimedia-change-7-art": {
+    "title": "Artist view of Chang'e 7 lunar mission post launch 01",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Artist_view_of_Chang%27e_7_lunar_mission_post_launch_01.png",
+    "date": "2026",
+    "read": "2026-12-25",
+    "used_for": "Outline of the Chang'e-7 lander in flight: a squat box wrapped in gold foil, a solar panel on its top deck, a white dish, a rover and the hopping probe stowed on it. Proportions only: no size is published."
+  },
+  "intuitive-machines-nova-d": {
+    "title": "Nova-D lunar lander",
+    "publisher": "Intuitive Machines",
+    "url": "https://www.intuitivemachines.com/build/nova-d-lunar-lander",
+    "date": "2026-12-14",
+    "read": "2026-12-25",
+    "used_for": "Nova-D is Intuitive Machines' medium cargo lander, selected for its fifth mission, delivering about 500 kg. No size or mass is given. The heavy lander of 1,500 to 2,500 kg is now called Super Nova."
+  },
+  "nasa-im-5-2026": {
+    "title": "NASA Selects Intuitive Machines to Deliver Artemis Science, Tech to Moon",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/missions/artemis/clps/nasa-selects-intuitive-machines-to-deliver-artemis-science-tech-to-moon/",
+    "date": "2026-03-27",
+    "read": "2026-12-25",
+    "used_for": "IM-5 lands in the south pole region in 2030 with seven NASA payloads of 75 kg in total; the picture of Nova-D gives the outline: a low wide drum of black solar panels in orange frames, a black tapered section with one engine below, four widely splayed legs, a dish and a mast on the deck."
+  },
+  "motley-fool-nova-d-2026": {
+    "title": "Intuitive Machines Stock Went to the Moon Today",
+    "publisher": "The Motley Fool (Rich Smith)",
+    "url": "https://www.fool.com/investing/2026/03/25/intuitive-machines-stock-went-to-the-moon-today/",
+    "date": "2026-03-25",
+    "read": "2026-12-25",
+    "used_for": "Nova-D appears shorter and squatter than Nova-C."
+  }
+}

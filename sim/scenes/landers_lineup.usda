@@ -1,0 +1,334 @@
+#usda 1.0
+(
+    defaultPrim = "LandersLineup"
+    doc = "The landers of the plan side by side at true scale, for pictures. Made by tools/build/hardware_landers.py."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "LandersLineup"
+{
+    def DistantLight "Sun" (
+        prepend references = @lunco://lighting/sun.usda@</Sun>
+    )
+    {
+        double3 xformOp:rotateXYZ = (-32, 145, 0)
+        float inputs:shadow:distance = 400
+    }
+    def DomeLight "Fill"
+    {
+        float inputs:intensity = 2500
+        color3f inputs:color = (0.8, 0.82, 0.9)
+    }
+    def Scope "Looks"
+    {
+        def Material "Regolith"
+        {
+            token outputs:surface.connect = </LandersLineup/Looks/Regolith/Shader.outputs:surface>
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.32, 0.32, 0.33)
+                float inputs:metallic = 0.0
+                float inputs:roughness = 1.0
+                token outputs:surface
+            }
+        }
+    }
+    def Mesh "Floor" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(3109.62, -0.5, 3000.0), (3109.62, -0.5, -3000.0), (-3000.0, -0.5, -3000.0), (-3000.0, -0.5, 3000.0), (3109.62, 0.0, 3000.0), (3109.62, 0.0, -3000.0), (-3000.0, 0.0, -3000.0), (-3000.0, 0.0, 3000.0)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+        float3[] extent = [(-3000.0, -0.5, -3000.0), (3109.62, 0.0, 3000.0)]
+        uniform token subdivisionScheme = "none"
+        uniform bool doubleSided = true
+        rel material:binding = </LandersLineup/Looks/Regolith>
+    }
+    def Xform "Griffin" (
+        prepend references = @../components/griffin.usda@</Griffin>
+    )
+    {
+        double3 xformOp:translate = (0.0, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "BlueGhost" (
+        prepend references = @../components/blue-ghost.usda@</BlueGhost>
+    )
+    {
+        double3 xformOp:translate = (7.525, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "Change7" (
+        prepend references = @../components/change-7.usda@</Change7>
+    )
+    {
+        double3 xformOp:translate = (15.335, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "NovaD" (
+        prepend references = @../components/nova-d.usda@</NovaD>
+    )
+    {
+        double3 xformOp:translate = (24.175, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "IspaceUltra" (
+        prepend references = @../components/ispace-ultra.usda@</IspaceUltra>
+    )
+    {
+        double3 xformOp:translate = (32.265, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "NovaC" (
+        prepend references = @../components/nova-c.usda@</NovaC>
+    )
+    {
+        double3 xformOp:translate = (39.785, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "Lanyue" (
+        prepend references = @../components/lanyue.usda@</Lanyue>
+    )
+    {
+        double3 xformOp:translate = (51.185, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "Argonaut" (
+        prepend references = @../components/argonaut.usda@</Argonaut>
+    )
+    {
+        double3 xformOp:translate = (63.685, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "BlueMoonMk1" (
+        prepend references = @../components/blue-moon-mk1.usda@</BlueMoonMk1>
+    )
+    {
+        double3 xformOp:translate = (74.145, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "BlueMoonMk2" (
+        prepend references = @../components/blue-moon-mk2.usda@</BlueMoonMk2>
+    )
+    {
+        double3 xformOp:translate = (89.07, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Xform "StarshipHls" (
+        prepend references = @../components/starship-hls.usda@</StarshipHls>
+    )
+    {
+        double3 xformOp:translate = (109.62, 0.0, 0.0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "All" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (57.185, 26.0, 0.0)
+        double3 xformOp:translate = (68.95984, 33.06491, -117.74842)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Small" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (32.4175, 3.0, 0.0)
+        double3 xformOp:translate = (40.71799, 16.83415, -69.17077)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Medium" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (83.2325, 8.0, 0.0)
+        double3 xformOp:translate = (87.39832, 12.16582, -34.71513)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtGriffin" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (0.0, 1.0, 0.0)
+        double3 xformOp:translate = (2.62456, 3.24962, -7.49875)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtBlueGhost" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (7.525, 1.0, 0.0)
+        double3 xformOp:translate = (9.78547, 2.93754, -6.45847)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtChange7" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (15.335, 1.5, 0.0)
+        double3 xformOp:translate = (18.57875, 4.28036, -9.26785)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtNovaD" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (24.175, 1.6, 0.0)
+        double3 xformOp:translate = (27.66112, 4.58811, -9.96035)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtIspaceUltra" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (32.265, 1.8, 0.0)
+        double3 xformOp:translate = (35.35417, 4.44786, -8.82621)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtNovaC" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (39.785, 2.15, 0.0)
+        double3 xformOp:translate = (43.49389, 5.32905, -10.59684)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtLanyue" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (51.185, 3.0, 0.0)
+        double3 xformOp:translate = (57.15001, 8.11286, -17.04288)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtArgonaut" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (63.685, 3.0, 0.0)
+        double3 xformOp:translate = (69.25814, 7.77698, -15.92326)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtBlueMoonMk1" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (74.145, 4.025, 0.0)
+        double3 xformOp:translate = (80.2758, 9.27997, -17.51658)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtBlueMoonMk2" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (89.07, 8.0, 0.0)
+        double3 xformOp:translate = (101.76556, 18.88191, -36.27304)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "AtStarshipHls" (
+        prepend apiSchemas = ["LunCoCameraAPI"]
+    )
+    {
+        float focalLength = 24.0
+        float2 clippingRange = (0.1, 5000)
+        float exposure:fStop = 11
+        float exposure:iso = 100
+        float exposure:responsivity = 1
+        float exposure:time = 0.004
+        double3 lunco:cameraLookAt = (109.62, 26.0, 0.0)
+        double3 xformOp:translate = (142.69221, 54.34761, -94.49203)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "Avatar" (
+        prepend apiSchemas = ["LunCoCameraAPI", "LunCoAvatarAPI"]
+        prepend references = @lunco://components/cameras/lunar_surface_camera.usda@</LunarSurfaceCamera>
+    )
+    {
+        uniform bool lunco:avatar = true
+        double3 lunco:cameraLookAt = (57.185, 26.0, 0.0)
+        float focalLength = 24
+        double3 xformOp:translate = (68.95984, 33.06491, -117.74842)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
