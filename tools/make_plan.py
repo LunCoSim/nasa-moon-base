@@ -45,6 +45,7 @@ if __name__ == "__main__":
     def row(label, f): out.append(f"| {label} | " + " | ".join(cell(f(p)) for p in phases) + " |")
     row("Name", lambda p: p["name"] + ". Earlier: " + ", ".join(n["name"] for n in p["other_names"]))
     row("In one sentence", lambda p: p.get("definition", ""))
+    row("Architecture segment; Artemis missions", lambda p: (lambda g: f"{g['name']}; {g['artemis']}. {g['note']} ({src(g)}, pages {pages(g)})")(p["segment"]) if p.get("segment") else "")
     row("Years", lambda p: f"{p['from']} to {p['to']}. {p['dates_note']}")
     row("Goal", lambda p: p["goal"])
     row("Launches / landings", lambda p: f"{p['launches']} / {p['landings']}")
@@ -79,11 +80,17 @@ if __name__ == "__main__":
     out += ["", "## Hardware", "", "Each has a model, `sim/components/<id>.usda`, within 5 % of these sizes. \"Assumed\" names what no source gives:",
             "the study took it from pictures or from a similar machine, as each record's note in `data/hardware/` explains.", "",
             "", "\"Element\" is the name NASA's Moon Base volume of 17 December 2026 gives it, with the phases the volume lists it in and the page;",
-            "a dash means the volume does not list it as an element.", "",
+            "a dash means the volume does not list it as an element. Where NASA's spreadsheet of functions by phase (`nasa-lunar-decomposition-2026`)",
+            "allocates the element functions in other phases than the volume ticks, the cell says so.", "",
             "| Hardware | Element in NASA's volume | Maker | Height m | Width × length m | Mass kg | Assumed | Sources |", "|---|---|---|---|---|---|---|---|"]
     def element(h):
         e = h.get("element")
-        return f"{e['name']}: Phase {', '.join(str(x) for x in e['phases'])} (page {e['page']})" + (f". {e['note']}" if e.get("note") else "") if e else "-"
+        if not e: return "-"
+        text = f"{e['name']}: Phase {', '.join(str(x) for x in e['phases'])} (page {e['page']})" + (f". {e['note']}" if e.get("note") else ".")
+        a = e.get("allocated")
+        if a and (a["phases"] != e["phases"] or a.get("note")):
+            text += f" Spreadsheet, column '{a['name']}': functions in Phase {', '.join(str(x) for x in a['phases'])}." + (f" {a['note']}" if a.get("note") else "")
+        return text
     for h in data["hardware"]:
         makers = h["maker"] if isinstance(h["maker"], list) else [h["maker"]]
         out.append(f"| {cell(h['name'])} | {cell(element(h))} | {cell(', '.join(agencies[m]['name'] for m in makers if m))} | {h['height_m']} | {h['width_m']} × {h['length_m']} | {h['mass_kg'] or 'not published'} | {cell(', '.join(h.get('assumed') or []) or 'nothing')} | {src(h)} |")

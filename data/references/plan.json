@@ -87,13 +87,45 @@
   "read": "2026-12-25",
   "used_for": "Read in full (109 pages). Phase names, goals and success criteria (pages 13 to 34); key performance figures by phase (37); placement distances (12); notional site layouts with a central habitation region and remote exploration regions (17 to 19); logistics masses (57 to 60); the elements and the phases each belongs to (76 to 93)"
  },
+ "nasa-vol00-foundations": {
+  "title": "Human Exploration Architecture, Volume 00: Foundations (HSMD-400)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-00-foundations.pdf",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "65 pages. Section 3.1 was read (pages 29 to 31): the architecture segments and the graphic that sets Artemis III, IV and V in Phase 1 and later Artemis missions from Phase 2. The rest was searched for the Moon Base, its phases and dates, and gives the method, not facts of the plan"
+ },
+ "nasa-vol01-artemis": {
+  "title": "Human Exploration Architecture, Volume 01: Artemis (HSMD-400)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-01-artemis.pdf",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "Read in full (20 pages). Two of the crew go down to the surface while two stay in Orion (page 7); the aim of a crewed landing at least once a year (page 6); the first suit, AxEMU-S1, and the suit that follows it, AxEMU-BL (pages 12 and 13). It names no dates: for single missions it points to NASA's Artemis pages"
+ },
+ "nasa-lunar-decomposition-2026": {
+  "title": "Lunar Decomposition: functions, use cases and their allocation to elements by Moon Base phase (HSMD-400, spreadsheet)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-lunar-objective-decomp.xlsx",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "The four sheets 'Phase 1 Element Allocation' to 'Beyond Element Allocation': the phases in which NASA allocates functions to each element. Used to check the phases read off the Moon Base volume's element pages"
+ },
+ "nasa-data-gaps-2026": {
+  "title": "Data Gaps (HSMD-400, spreadsheet of 59 gaps)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-data-gaps.xlsx",
+  "date": "2026-12-17",
+  "read": "2026-12-25",
+  "used_for": "Gap DN-002 L: NASA lacks elevation maps of the south pole finer than 1 m per pixel; today's come mostly from the LOLA altimeter, gridded by interpolation. Gap DN-031 L: local illumination maps at 5 m per pixel are still to be made. Both say how far the twin's 20 m terrain can be trusted"
+ },
  "nasa-architecture-definition": {
   "title": "Architecture definition documents",
   "publisher": "NASA",
   "url": "https://www.nasa.gov/architecture-definition/",
   "date": "2026-12",
   "read": "2026-12-25",
-  "used_for": "Where the volumes of the December 2026 architecture are published. Volume 02, Moon Base, was read in full (nasa-vol02-moon-base); the other volumes and the spreadsheets of functions and gaps were not"
+  "used_for": "Where the December 2026 architecture is published: an update, the volumes Foundations, Artemis, Moon Base and Mars, and four spreadsheets. The update, the Artemis and Moon Base volumes and the lunar spreadsheets are references of their own here; the Mars volume and the Mars spreadsheet were not read"
  },
  "nasa-release-initiatives": {
   "title": "NASA Unveils Initiatives to Achieve America's National Space Policy",

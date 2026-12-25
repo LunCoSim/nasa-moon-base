@@ -107,6 +107,13 @@ was added to the two scenes. Two things differ when the panel runs:
 - **A small flat square lies at the pole**, on the rim of Shackleton. The scene
   does not author it; it comes from the simulator. It is about 2 km across and
   is visible in the ridge picture.
+- **The ridge terrain is as fine as public data allows, and that is not fine
+  enough to site a base.** Its 20 m grid comes from the LOLA altimeter. NASA
+  lists a map finer than 1 m per pixel, with heights good to 0.1 m, as data it
+  still lacks for the south pole, and says today's LOLA maps are filled in by
+  interpolation between laser tracks (`nasa-data-gaps-2026`, gap DN-002 L).
+  Local illumination maps at 5 m per pixel are a gap too (DN-031 L). So a
+  slope or a sunlit hour read off this terrain is an estimate.
 - **The regional map is coarse**: one height every 200 m. Use the ridge terrain
   for anything at the scale of a lander or a base.
 

@@ -13,7 +13,7 @@
    "specs": {"suit": "AxEMU"},
    "assumed": ["height_m", "width_m", "length_m"],
    "component": "sim/components/astronaut.usda",
-   "element": {"name": "AxEMU-BL", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "79"},
+   "element": {"name": "AxEMU-BL", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "79", "allocated": {"name": "xEVAS", "phases": [1, 2, 3], "source": "nasa-lunar-decomposition-2026"}},
    "sources": ["axiom-suit"],
    "note": "Stands next to each model to show its size. Axiom publishes no sizes or mass for the suit: the figure is a person of average height in a suit with helmet and life-support backpack."
   },
@@ -30,7 +30,7 @@
    "specs": {"crew": 2, "speed_kmh": 10, "wheels": 4, "stowed_length_m": 2.0, "stowed_width_m": 2.3, "stowed_height_m": 2.2, "contract_usd_million": 219, "on_moon": "2028"},
    "assumed": ["specs.wheels"],
    "component": "sim/components/ltv-clv1.usda",
-   "element": {"name": "Lunar Terrain Vehicle", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "80-81", "note": "The volume lists a lighter first version (High Achievability Mission, Phase 1 only) and the full vehicle (every phase). It names no maker."},
+   "element": {"name": "Lunar Terrain Vehicle", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "80-81", "allocated": {"name": "LTV", "phases": [1, 2, 3], "source": "nasa-lunar-decomposition-2026"}, "note": "The volume lists a lighter first version (High Achievability Mission, Phase 1 only) and the full vehicle (every phase). It names no maker."},
    "sources": ["astrolab-clv1-selected", "nasa-update-rovers-landers", "nasa-moonbase-phases", "nasa-ltv-page"],
    "note": "Open rover for two suited astronauts, also driven from afar. NASA chose it on 26 May 2026. Sizes are Astrolab's for the deployed rover; the height is to the top of the antenna. The mass is the maximum Astrolab gives (NASA says about 2,000 pounds). The number of wheels and the shape are read off the published pictures."
   },
@@ -47,7 +47,7 @@
    "specs": {"crew": 2, "speed_kmh": 14.5, "wheels": 4, "life_years": 1, "contract_usd_million": 220, "on_moon": "2028"},
    "assumed": ["height_m", "width_m", "length_m"],
    "component": "sim/components/ltv-pegasus.usda",
-   "element": {"name": "Lunar Terrain Vehicle", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "80-81", "note": "As the Astrolab vehicle."},
+   "element": {"name": "Lunar Terrain Vehicle", "phases": [1, 2, 3], "source": "nasa-vol02-moon-base", "page": "80-81", "allocated": {"name": "LTV", "phases": [1, 2, 3], "source": "nasa-lunar-decomposition-2026"}, "note": "As the Astrolab vehicle."},
    "sources": ["nasa-update-rovers-landers", "nasa-pegasus-image", "nasa-ltv-page", "lunar-outpost-pegasus", "newatlas-pegasus", "nasa-moonbase-phases"],
    "note": "Open rover for two suited astronauts, driven by its crew, from afar or by itself. NASA chose it on 26 May 2026. Lunar Outpost publishes no sizes or mass: the sizes are estimated from the pictures of the full-scale prototype (four wheels, two seats, solar arrays out from both sides, a dish above the rear). The width includes the solar arrays. The speed is NASA's 'more than 9 mph'."
   },
@@ -64,7 +64,7 @@
    "specs": {"crew": 2, "days": 28, "speed_kmh": 3.5, "cargo_kg": 3000, "wheels": 6, "life_years": 10, "slope_deg": 15, "shadow_hours": 150, "cabin_floor_m2": 7},
    "assumed": ["specs.wheels"],
    "component": "sim/components/pressurized-rover.usda",
-   "element": {"name": "Pressurized Rover", "phases": [2, 3], "source": "nasa-vol02-moon-base", "page": "78", "note": "Two crew; missions of up to 28 days with up to 14 days between resupplies."},
+   "element": {"name": "Pressurized Rover", "phases": [2, 3], "source": "nasa-vol02-moon-base", "page": "78", "allocated": {"name": "PR", "phases": [2, 3], "source": "nasa-lunar-decomposition-2026"}, "note": "Two crew; missions of up to 28 days with up to 14 days between resupplies."},
    "sources": ["toyota-times-pressurised-rover", "nasa-ignition-slides", "nasa-moonbase-phases", "nasa-pressurized-rover-page"],
    "note": "A home on wheels: two astronauts live inside without suits for up to 28 days (NASA; Toyota says 30) and go out through it for moonwalks. Sizes are Toyota's for the body; mass, cargo, speed and life are NASA's from the March 2026 slides. Six wheels are read off the published pictures."
   },
@@ -81,7 +81,7 @@
    "specs": {"crew": 2, "days": 30, "hull_diameter_m": 3.0, "hull_length_m": 6.0, "wheels": 6},
    "assumed": ["height_m", "width_m", "specs.wheels"],
    "component": "sim/components/habitat-mph.usda",
-   "element": {"name": "Multi-Purpose Habitation", "phases": [3], "source": "nasa-vol02-moon-base", "page": "77"},
+   "element": {"name": "Multi-Purpose Habitation", "phases": [3], "source": "nasa-vol02-moon-base", "page": "77", "allocated": {"name": "MPH", "phases": [3], "source": "nasa-lunar-decomposition-2026"}},
    "sources": ["europeanspaceflight-mph-details", "nasa-asi-habitat", "nasa-moonbase-phases", "nasa-architecture-update-2026"],
    "note": "Italy's habitat, built by Thales Alenia Space for the Italian Space Agency; agreement with NASA signed on 8 December 2026. The hull (6 m long, 3 m across) and the mass of about 15 tonnes are from the 2024 design; that design had wheels and solar panels that rise several metres. The height to the top of the panels, the width over the wheels and the number of wheels are assumed."
   },
@@ -114,7 +114,7 @@
    "specs": {"power_kw": 20, "life_years": 5, "ready_to_launch": "2030"},
    "assumed": ["height_m", "width_m", "length_m"],
    "component": "sim/components/lunar-reactor-1.usda",
-   "element": {"name": "Lunar Reactor 1", "phases": [3], "source": "nasa-vol02-moon-base", "page": "86", "note": "The element list has it in Phase Three+ only; the notional Phase 2 layout of the same volume (page 18) shows it in the central region, as the March slides do. The twin follows the layout and the slides: Phase 2."},
+   "element": {"name": "Lunar Reactor 1", "phases": [3], "source": "nasa-vol02-moon-base", "page": "86", "allocated": {"name": "Lunar Nuclear Power System", "phases": [3], "source": "nasa-lunar-decomposition-2026"}, "note": "The element list has it in Phase Three+ only; the notional Phase 2 layout of the same volume (page 18) shows it in the central region, as the March slides do. The twin follows the layout and the slides: Phase 2."},
    "sources": ["nasa-lr1-partners", "nasa-moonbase-phases", "nasa-architecture-update-2026"],
    "note": "A small fission power plant: 20 kW of electricity whether the Sun shines or not, for at least five years. NASA asked industry for designs in November 2026, so no design or size exists yet. The model follows NASA's artist's picture: a reactor on a landing base with large upright radiators that throw away the waste heat. Every size is assumed."
   },
@@ -131,7 +131,7 @@
    "specs": {"power_kw": 10, "storage_kwh": 360},
    "assumed": ["height_m", "width_m", "length_m"],
    "component": "sim/components/solar-station.usda",
-   "element": {"name": "Mini-Communications and Solar Tower (miniCAST)", "phases": [2], "source": "nasa-vol02-moon-base", "page": "87", "note": "A combined upright solar array and communications relay."},
+   "element": {"name": "Mini-Communications and Solar Tower (miniCAST)", "phases": [2], "source": "nasa-vol02-moon-base", "page": "87", "allocated": {"name": "miniCAST", "phases": [2], "source": "nasa-lunar-decomposition-2026", "note": "The Phase 3 sheet keeps its column but allocates it nothing."}, "note": "A combined upright solar array and communications relay."},
    "sources": ["nasa-ignition-slides", "nasa-architecture-update-2026", "payload-minicast", "nasa-vsat-2021"],
    "note": "A tall mast with an upright solar array that turns to follow the Sun, which stays near the horizon at the pole. The plan asks for more than 10 kW in sunlight and 360 kWh stored for the dark. NASA's miniCAST (Mini-Communications and Solar Tower) is the first step. No size of it is published: the height is the 32 feet NASA asked of its vertical solar array masts in 2021, the rest is assumed."
   },
@@ -164,7 +164,7 @@
    "specs": {"engines": 6, "legs": 3, "cameras": 10, "hop_total_km": 50, "hop_max_altitude_km": 1, "hop_seconds": 150, "count": 4, "launch": "2028"},
    "assumed": [],
    "component": "sim/components/moonfall-drone.usda",
-   "element": {"name": "MoonFall Drone", "phases": [1], "source": "nasa-vol02-moon-base", "page": "92"},
+   "element": {"name": "MoonFall Drone", "phases": [1], "source": "nasa-vol02-moon-base", "page": "92", "allocated": {"name": "Moonfall", "phases": [1, 2, 3], "source": "nasa-lunar-decomposition-2026", "note": "The volume ticks Phase 1 only; the sheets give it reconnaissance and imagery in every phase."}},
    "sources": ["jpl-moonfall", "nasa-ignition-slides", "nasa-update-rovers-landers"],
    "note": "A small spacecraft that lands by itself and then hops on six small rocket engines to survey places that are hard to reach. JPL gives about 550 pounds with propellant, about 7 feet across and 4 feet tall; its picture shows three legs and a large blue solar panel. NASA's May 2026 release says four drones fly (JPL's page says three in its text and four in a caption)."
   },
@@ -181,7 +181,7 @@
    "specs": {"wheels": 4, "drill_m": 1.0, "mission_days": 100, "range_km": 30, "shadow_hours": 50},
    "assumed": [],
    "component": "sim/components/viper.usda",
-   "element": {"name": "VIPER", "phases": [1], "source": "nasa-vol02-moon-base", "page": "93"},
+   "element": {"name": "VIPER", "phases": [1], "source": "nasa-vol02-moon-base", "page": "93", "allocated": {"name": "Viper", "phases": [1, 2, 3], "source": "nasa-lunar-decomposition-2026", "note": "The volume ticks Phase 1 only; the sheets give it resource prospecting in every phase."}},
    "sources": ["nasa-ignition-slides", "nasa-viper", "nasa-moonbase-phases"],
    "note": "Looks for water ice with three spectrometers and a 1 m drill. Sizes and mass are from NASA's March 2026 slides (1.7 m by 1.7 m by 2.5 m, 450 kg)."
   },
@@ -198,7 +198,7 @@
    "specs": {"wheels": 6, "wheel_diameter_m": 0.5, "drill_m": 1.0, "mission_months": 18, "power_w": 110, "generator_diameter_m": 0.64, "generator_length_m": 0.66, "launch": "2028"},
    "assumed": ["height_m", "width_m", "length_m", "specs.wheel_diameter_m"],
    "component": "sim/components/promise-rover.usda",
-   "element": {"name": "PROMISE Rover", "phases": [1], "source": "nasa-vol02-moon-base", "page": "84"},
+   "element": {"name": "PROMISE Rover", "phases": [1], "source": "nasa-vol02-moon-base", "page": "84", "allocated": {"name": "PROMISE", "phases": [2], "source": "nasa-lunar-decomposition-2026", "note": "The volume ticks Phase 1; the sheets list it from Phase 1 but allocate its three functions in Phase 2 only."}},
    "sources": ["nasa-promise", "jpl-msl-landing-press-kit", "nasa-mmrtg-factsheet", "nasa-architecture-update-2026"],
    "note": "Nuclear-powered rover that works in permanently shadowed regions for 18 months. NASA gives no sizes or mass. Its body and wheels come from a test copy of the Curiosity Mars rover, so the model uses Curiosity's sizes (Curiosity itself is 899 kg). The power is that of one radioisotope generator (MMRTG) at the start."
   },
@@ -295,7 +295,7 @@
    "specs": {"wheels": 4, "launch": "2030s"},
    "assumed": ["height_m", "width_m", "length_m", "specs.wheels"],
    "component": "sim/components/lunar-utility-vehicle.usda",
-   "element": {"name": "Lunar Utility Rover", "phases": [2, 3], "source": "nasa-vol02-moon-base", "page": "83", "note": "The volume has an uncrewed cargo rover for thousands of kilograms in Phases 2 and 3 and does not say who builds it. The twin draws Canada's, which Canada plans for the 2030s: Phase 3."},
+   "element": {"name": "Lunar Utility Rover", "phases": [2, 3], "source": "nasa-vol02-moon-base", "page": "83", "allocated": {"name": "LUR", "phases": [2, 3], "source": "nasa-lunar-decomposition-2026"}, "note": "The volume has an uncrewed cargo rover for thousands of kilograms in Phases 2 and 3 and does not say who builds it. The twin draws Canada's, which Canada plans for the 2030s: Phase 3."},
    "sources": ["csa-utility-rover", "nasa-ignition-slides"],
    "note": "A rover that carries cargo from landers to habitats, scouts and helps astronauts on moonwalks. Canada is still studying it (three companies, contracts of July 2025), so there is no design: the model is a generic flatbed rover with a robotic arm, and every size is assumed."
   },

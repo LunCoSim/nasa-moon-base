@@ -111,6 +111,7 @@ def check(data, strict=False):
     if "placement" in plan: sources("plan placement", plan["placement"]); paged("plan placement", plan["placement"])
     for p in data["phases"]["phases"]:
         paged(f"phase {p['id']}", p)
+        if "segment" in p: sources(f"phase {p['id']} segment", p["segment"]); paged(f"phase {p['id']} segment", p["segment"])
         for g in p.get("goals", []): sources(f"phase {p['id']} goal {g['id']}", g); paged(f"phase {p['id']} goal {g['id']}", g)
         for item in p["delivers"]: paged(f"phase {p['id']} delivers {item['hardware']}", item)
     for h in data["hardware"]:
@@ -119,6 +120,9 @@ def check(data, strict=False):
         if e is not None:
             if e.get("source") not in refs: errors.append(f"hardware {h['id']}: its element names the source '{e.get('source')}', which is not in data/references/")
             if not e.get("page") or not set(e.get("phases") or [0]) <= {1, 2, 3}: errors.append(f"hardware {h['id']}: its element needs a page and phases from 1 to 3")
+            a = e.get("allocated")      # the same element in NASA's spreadsheet of functions by phase
+            if a is not None and (a.get("source") not in refs or not a.get("name") or not a.get("phases") or not set(a["phases"]) <= {1, 2, 3}):
+                errors.append(f"hardware {h['id']}: its element's allocation needs a name, a source that exists and phases from 1 to 3")
     return errors, warnings
 
 def self_test():
@@ -139,6 +143,7 @@ def self_test():
         broken(lambda d: d["missions"]["missions"][0].update(who=["nobody"]), "is not in data/agencies.json"),
         broken(lambda d: d["phases"]["phases"][0]["goals"][0].update(pages={"made-up": "1"}), "which is not among its sources"),
         broken(lambda d: next(h for h in d["hardware"] if h.get("element"))["element"].update(source="made-up"), "its element names the source"),
+        broken(lambda d: next(h for h in d["hardware"] if (h.get("element") or {}).get("allocated"))["element"]["allocated"].update(phases=[4]), "its element's allocation needs"),
     ]
     return all(results)
 

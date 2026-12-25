@@ -62,7 +62,7 @@ changes every few months.
 | Cost | About $20 billion over 7 years, said by the Administrator (`cbs-moon-base`, `spaceflightnow-moon-base`) | $30 billion over 11 years (`techtimes-moon-base`, `astronomy-moon-base`) | Both are shown; NASA has published no total |
 | Phase dates | Now to 2029, 2029 to 2032, 2032 on (`nasa-moonbase-phases`, `nasa-moonbase-factsheet`) | Now through 2028, 2029 to 2033, 2033 to 2036 (`nasa-ignition-slides`) | The web pages' dates, with 2036 as the last year shown |
 | Phase names | Access and Awareness; Enabling Infrastructure; Living and Working (`nasa-vol02-moon-base`, pages 17 to 19) | Three older sets: the web pages, the fact sheet, the March release | The December volume's names; the others are in `data/phases.json` |
-| When Lunar Reactor 1 arrives | Phase 2: in the central region of the volume's Phase 2 layout (`nasa-vol02-moon-base`, page 18) and on the March slides (`nasa-ignition-slides`) | Phase Three+ only, in the same volume's list of elements (page 86); "Phase 3 also introduces initial nuclear surface power" (page 49) | Phase 2, as drawn; the hardware record says so |
+| When Lunar Reactor 1 arrives | Phase 2: drawn in the central region of the volume's Phase 2 layout, a figure dated May 2026 (`nasa-vol02-moon-base`, page 18); "ready for launch by 2030" on the March slides (`nasa-ignition-slides`) | Phase 3: "Phase 3 also introduces initial nuclear surface power ... Nuclear systems will launch when ready" (the same volume, page 49); its element page ticks Phase Three+ only (page 86); NASA's spreadsheet allocates it functions from Phase 3 (`nasa-lunar-decomposition-2026`) | Delivered in Phase 2, as NASA draws it, and standing in Phase 3. Read it as: the reactor may land in Phase 2; NASA counts on its power from Phase 3. Three of the four statements in the December release point to Phase 3, so the reactor in the Phase 2 scene is the least certain item of the base |
 | Logistics of Phase 2 | 2-ton open pallets; pressurised carriers that mate with a habitat come in Phase 3 (`nasa-vol02-moon-base`, pages 58 to 63) | First deliveries of 0.5 to 1.5 t (`nasa-ignition-slides`) | The volume: two pallets in Phase 2, pressurised containers in Phase 3 |
 | The cargo rover | "Lunar Utility Rover", Phases 2 and 3, maker not named (`nasa-vol02-moon-base`, page 83) | Canada's Lunar Utility Vehicle, 2030s (`csa-utility-rover`) | Canada's, in Phase 3; the hardware record notes the difference |
 | How far landers stay from the base | More than 1 to 2 km; cargo landers more than 2 km (`nasa-vol02-moon-base`, page 12) | 1 km and more in earlier studies (`nasa-mobility-drivers-2024`) | Landings 1 km or more away; cargo landers that stay, more than 2 km |
@@ -73,6 +73,9 @@ changes every few months.
 | Terrain vehicles on the Moon | 2028 (`nasa-moonbase-phases`) | Before the first crew in early 2028 (`spaceflightnow-ltv`) | 2028 |
 | Luna-28 | 2034 (`wiki-luna-27`) | 2036 (`meduza-luna`) | 2034, noted |
 | MoonFall drones | Four (`nasa-update-rovers-landers`) | "Three" in one place of `jpl-moonfall` | Four |
+| The phases of PROMISE | Phase 1 (`nasa-vol02-moon-base`, page 84) | Listed from Phase 1, but its three functions are allocated in Phase 2 only (`nasa-lunar-decomposition-2026`) | Phase 1, as the volume and the mission's date say |
+| The phases of VIPER and MoonFall | Phase 1 only (`nasa-vol02-moon-base`, pages 92 and 93) | Functions in every phase (`nasa-lunar-decomposition-2026`) | Delivered in Phase 1 and still at the base later, which fits both |
+| How often crews land | Twice a year in Phase 2 (`nasa-moonbase-phases`) | "A minimum of annual crewed landings or more frequently" as the aim of Artemis (`nasa-vol01-artemis`, page 6) | Twice a year in Phase 2; the Artemis volume gives the floor |
 
 ## What is left out
 
@@ -89,13 +92,35 @@ changes every few months.
 
 ## Not checked
 
-- Of NASA's December 2026 architecture, the Moon Base volume
-  (`nasa-vol02-moon-base`) and the 11-page update
-  (`nasa-architecture-update-2026`) were read in full. The Foundations and
-  Artemis volumes and the spreadsheets of functions, use cases and gaps
-  (`nasa-architecture-definition`) were not.
-- The figures of the volume were read by eye: the phase each element is ticked
-  for was taken from where the tick stands on the page, and two of them
-  (Lunar Reactor 1, miniCAST) were checked against the page picture.
-- Several pages were read through a summarising tool, so fine wording may
-  differ from the page.
+- Of NASA's December 2026 architecture these were read in full: the 11-page
+  update (`nasa-architecture-update-2026`), the Artemis volume
+  (`nasa-vol01-artemis`, 20 pages) and the Moon Base volume
+  (`nasa-vol02-moon-base`, 109 pages), from the text of the PDF files. Of the
+  Foundations volume (`nasa-vol00-foundations`, 65 pages) section 3.1 was read
+  and the rest searched for the Moon Base, its phases and dates. The Mars
+  volume and the Mars spreadsheet were not read.
+- Of the spreadsheets, the element sheets of the Lunar Decomposition
+  (`nasa-lunar-decomposition-2026`) were read by program and three rows of the
+  Data Gaps (`nasa-data-gaps-2026`) by eye. Its sheets of functions and use
+  cases, and the 57 technology gaps, were opened and nothing was taken from
+  them.
+- The phase each element is ticked for in the volume was taken from where the
+  tick stands on the page. Each was then compared with the spreadsheet's
+  element sheets: they agree for eight elements and differ for four (miniCAST,
+  MoonFall, VIPER, PROMISE), as `docs/PLAN.md` and the table above say.
+- NASA's spreadsheet has a column "Prospecting Rovers" (work on local resources
+  from Phase 2) that the volume does not describe. The twin's IPEx excavator
+  does that kind of work; NASA does not say they are the same, so the twin does
+  not link them.
+- Sources other than NASA's December documents and its user's guide were read
+  through a summarising tool, so fine wording may differ from the page. Each
+  number in `data/` was copied as the tool quoted it.
+- On 25 December 2026 all 195 source addresses were asked for by program. 186
+  answered. Nine did not, and none of them is known to be gone: five refuse
+  programs (`spaceflightnow-moon-base`, `spaceflightnow-ltv`,
+  `spaceflightnow-griffin-1-2026`, `phys-esa-seats`, `jgr-connecting-ridge`),
+  one sends a program in circles (`intuitive-machines-nova-d`), the two of the
+  USGS gazetteer (`usgs-gazetteer`, `usgs-mons-malapert`) had a security
+  certificate that expired that day, and one answered "unavailable"
+  (`natureasia-rimae-bode`; the Internet Archive holds a copy of 19 August
+  2026).

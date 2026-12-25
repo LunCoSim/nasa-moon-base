@@ -385,10 +385,22 @@
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
-    "nasa-architecture-update-2026"
+    "nasa-architecture-update-2026",
+    "nasa-vol00-foundations"
    ],
    "pages": {
     "nasa-vol02-moon-base": "13, 17, 21-25, 37"
+   },
+   "segment": {
+    "name": "Human Lunar Return",
+    "artemis": "Artemis III, IV and V",
+    "sources": [
+     "nasa-vol00-foundations"
+    ],
+    "pages": {
+     "nasa-vol00-foundations": "29-31"
+    },
+    "note": "Read off one graphic, which NASA calls inherently imprecise"
    }
   },
   {
@@ -536,11 +548,12 @@
      "sources": [
       "nasa-ignition-slides",
       "nasa-moonbase-phases",
-      "nasa-vol02-moon-base"
+      "nasa-vol02-moon-base",
+      "nasa-lunar-decomposition-2026"
      ],
-     "note": "20 kW, ready for launch by 2030. NASA's Moon Base volume shows it in the central region of its Phase 2 layout (page 18) but lists the element under Phase Three+ only (page 86)",
+     "note": "20 kW, ready for launch by 2030. NASA's December 2026 release disagrees with itself: the Moon Base volume draws the reactor in the central region of its Phase 2 layout (page 18), but its text says nuclear power comes with Phase 3 and 'will launch when ready' (page 49), its element page ticks Phase Three+ only (page 86), and the spreadsheet allocates it functions from Phase 3",
      "pages": {
-      "nasa-vol02-moon-base": "18, 86"
+      "nasa-vol02-moon-base": "18, 49, 86"
      }
     },
     {
@@ -610,10 +623,22 @@
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
-    "nasa-architecture-update-2026"
+    "nasa-architecture-update-2026",
+    "nasa-vol00-foundations"
    ],
    "pages": {
     "nasa-vol02-moon-base": "13, 18, 26-29, 37"
+   },
+   "segment": {
+    "name": "Foundational Exploration",
+    "artemis": "Later Artemis missions, not numbered",
+    "sources": [
+     "nasa-vol00-foundations"
+    ],
+    "pages": {
+     "nasa-vol00-foundations": "29-31"
+    },
+    "note": "Read off one graphic, which NASA calls inherently imprecise"
    }
   },
   {
@@ -845,10 +870,22 @@
     "nasa-ignition-slides",
     "nasa-moonbase-factsheet",
     "nasa-users-guide",
-    "nasa-architecture-update-2026"
+    "nasa-architecture-update-2026",
+    "nasa-vol00-foundations"
    ],
    "pages": {
     "nasa-vol02-moon-base": "13, 16, 19, 30-34, 37"
+   },
+   "segment": {
+    "name": "Foundational Exploration, then Sustained Lunar Evolution",
+    "artemis": "Later Artemis missions, not numbered",
+    "sources": [
+     "nasa-vol00-foundations"
+    ],
+    "pages": {
+     "nasa-vol00-foundations": "29-31"
+    },
+    "note": "Read off one graphic, which NASA calls inherently imprecise"
    }
   }
  ]
