@@ -28,6 +28,7 @@ def measure(path):
     """Size, bounds and face count of a saved component, from the points of its meshes."""
     text = Path(path).read_text()
     if "xformOp" in text: raise ValueError("the component moves its parts with transforms; this check reads points only")
+    text = text[text.index('def Xform "Geometry"'):]             # what is drawn; the collision shapes are tools/check_physics.py's
     pts = [tuple(float(v) for v in t.split(",")) for line in POINTS.findall(text) for t in TRIPLE.findall(line)]
     lo, hi = [min(p[i] for p in pts) for i in range(3)], [max(p[i] for p in pts) for i in range(3)]
     faces = sum(len(line.split(",")) for line in COUNTS.findall(text))

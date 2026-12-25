@@ -1,0 +1,32 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Test: every body of the Phase 3 base comes to rest on the terrain where the data puts it."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../base_phase3.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Settle"
+        {
+            custom string moonbase:roots = "/World/Base"
+            custom double moonbase:seconds = 12.0
+            custom double moonbase:moved_m = 0.5
+            custom double moonbase:tilt_deg = 4.0
+            custom double moonbase:speed_m_s = 0.05
+            custom double moonbase:drop_m = 0.08
+        }
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/settle.rhai@
+        }
+    }
+}

@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import check_base as cb                                                    # noqa: E402
 from build import sites                                                    # noqa: E402
 from build.usd import Mesh, emissive, layer, looks, num, prim, vec, xform  # noqa: E402
+from build import physics                                                  # noqa: E402
 
 SCENES = "sim/scenes"
 
@@ -53,7 +54,7 @@ def turn(normal, heading):
 def text(value):
     return '"' + str(value).replace("\\", "\\\\").replace('"', '\\"') + '"'
 
-def item_prim(item, hardware, ground, lift=0.0, up="../"):
+def item_prim(item, hardware, ground, lift=0.0, up="../", ghost=False):
     (x, y, z), _, normal = cb.stand(ground, item, hardware)
     origin = item.get("from", {})
     came = origin.get("mission", f"phase {origin['delivers']} of the plan" if "delivers" in origin else origin.get("also", ""))
@@ -63,15 +64,18 @@ def item_prim(item, hardware, ground, lift=0.0, up="../"):
             f"custom string moonbase:from = {text(', '.join(came) if isinstance(came, list) else came)}\n"
             f"custom string moonbase:assumed = {text(', '.join(item['assumed']))}\n"
             f"custom string moonbase:note = {text(item.get('note', ''))}\n"
-            + xform(t=(x, y + lift, z), r=turn(normal, item.get("heading_deg", 0.0))))
+            + xform(t=(x, y + physics.drop() + lift, z), r=turn(normal, item.get("heading_deg", 0.0))))
+    if lift: body += "bool physics:rigidBodyEnabled = false\n"                       # a fault for a test: it hangs where it was lifted to
+    if ghost: body += 'over "Collision" (\n    active = false\n)\n{\n}\n'            # a fault for a test: nothing of it collides
     return prim("Xform", item["name"], body, refs=f"@{up}components/{item['hardware']}.usda@")
 
-def items(d, ground, phase, lifted=None, without=(), up="../"):
-    """/World/Base of a phase. `lifted` {name: metres} and `without` put faults in on purpose, for the tests."""
+def items(d, ground, phase, lifted=None, without=(), up="../", ghosts=()):
+    """/World/Base of a phase. `lifted` {name: metres}, `without` and `ghosts` (names whose collision is
+    switched off) put faults in on purpose, for the tests."""
     base, now, lifted = d["base"], cb.present(d["base"], phase), lifted or {}
     zones = ""
     for key in base["zones"]:
-        inside = "".join(item_prim(i, d["hardware"][i["hardware"]], ground, lifted.get(i["name"], 0.0), up)
+        inside = "".join(item_prim(i, d["hardware"][i["hardware"]], ground, lifted.get(i["name"], 0.0), up, i["name"] in ghosts)
                          for i in now.values() if i["zone"] == key and i["name"] not in without)
         if inside: zones += prim("Xform", key, f"custom string moonbase:what = {text(base['zones'][key]['what'])}\n" + inside)
     return prim("Xform", "Base", f"custom int moonbase:phase = {phase}\ncustom string moonbase:site = {text(base['site'])}\n" + zones)
@@ -122,7 +126,7 @@ def cameras(base, ground):
 def world(d, ground, phase, doc, extra="", **faults):
     base, t = d["base"], sites.RIDGE
     when = sites.anchor(t.lat, t.lon).replace(sites.epoch(), f"double lunco:time:epochJd = {base['epoch']['jd_tdb']!r}\n")
-    body = (when + sites.sky("pole") + t.usd("/World") + items(d, ground, phase, **faults)
+    body = (when + sites.sky("pole") + t.usd("/World", collide=True) + items(d, ground, phase, **faults)
             + markings(base, ground, phase) + cameras(base, ground) + extra)
     return layer("World", prim("Xform", "World", body, sites.anchor_api()), doc)
 
@@ -157,8 +161,29 @@ def broken(kind):
                      sites.observer("base_items.rhai") + mark, up="../../", **faults)
     return make
 
+def settle_observer():
+    """The settle test's script and its set-up, under /World/Verification."""
+    return prim("Scope", "Verification", physics.settle_setup(["/World/Base"]) + prim("Scope", "Observer",
+        'uniform token info:implementationSource = "sourceAsset"\nuniform asset info:sourceAsset = @../../scripts/tests/settle.rhai@\n', ["LunCoProgramAPI"]))
+
+def settle_scene(phase):
+    """The base of a phase with the settle test: every body must come to rest where it was set down."""
+    def make():
+        return layer("World", prim("Xform", "World", settle_observer(), refs=f"@../base_phase{phase}.usda@"),
+                     f"Test: every body of the Phase {phase} base comes to rest on the terrain where the data puts it.")
+    return make
+
+def falls_through():
+    """A Phase 1 scene in which one item's collision is switched off on purpose: it must be found to fall."""
+    d, ground = data(); name = d["base"]["tests"]["falls_through"]["item"]
+    extra = (settle_observer() + prim("Scope", "ExpectedFault", f"custom string moonbase:faults = {text('fell:' + name)}\n"))
+    return world(d, ground, 1, f"Test with a fault put in on purpose: nothing of {name} collides, so it falls through the ground. The settle test must find it.",
+                 extra, up="../../", ghosts=(name,))
+
 LAYERS = {f"{SCENES}/base_phase{p}.usda": phase_scene(p) for p in (1, 2, 3)}
 LAYERS.update({f"{SCENES}/tests/base_phase{p}.usda": sites.test_scene(f"base_phase{p}.usda", "base_items.rhai",
                f"Test: the Phase {p} base holds what data/base.json lists, each item on the ground, and keeps what the phase before had.") for p in (1, 2, 3)})
+LAYERS.update({f"{SCENES}/tests/settle_phase{p}.usda": settle_scene(p) for p in (1, 3)})
+LAYERS[f"{SCENES}/tests/settle_falls_through.usda"] = falls_through
 LAYERS[f"{SCENES}/tests/base_floating.usda"] = broken("floating")
 LAYERS[f"{SCENES}/tests/base_missing.usda"] = broken("missing")

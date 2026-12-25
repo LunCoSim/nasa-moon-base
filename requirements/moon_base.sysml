@@ -9,6 +9,7 @@ package MoonBasePlan {
     constraint def PinOnItsSite { in metres : Real; metres >= 0.0 and metres <= 30.0; }
     constraint def SizeAsPublished { in difference : Real; difference >= 0.0 and difference <= 0.05; }
     constraint def OnTheGround { in metres : Real; metres >= 0.0 and metres <= 0.5; }
+    constraint def AtRest { in moved : Real; in tilt : Real; in speed : Real; moved <= 0.5 and tilt <= 4.0 and speed <= 0.05; }
 
     requirement def EveryFactSourced {
         doc /* MB-001. Every site, mission, phase and piece of hardware in data/ shall name at least one source listed in docs/REFERENCES.md, and every site shall lie on the Moon. Rationale: the twin is a reading of published plans; a fact without a source cannot be checked. Verification: analysis, tools/check_data.py, which tools/test.sh runs first; its self-test shows that a record without a source and a latitude of 95 degrees are refused. */
@@ -43,7 +44,15 @@ package MoonBasePlan {
         require OnTheGround;
     }
     requirement def BaseLayoutFollowsItsRules {
-        doc /* MB-009. Each phase's layout shall hold every delivery data/phases.json names for the site with its number, on ground no steeper than the rule for its kind, with landings and reactors at least 1000 m from where people live, cargo landers that stay at least 2000 m from the habitation, power and reactor zones, every remote region at least 2000 m from the pin with power of its own, no solar tower within reach of a lander's shadow, the reactor hidden from the habitats by ground, and no two items overlapping. Rationale: the positions are the study's choice and must at least obey the published rules (docs/BASE.md). Verification: analysis, tools/check_base.py, run by tools/test.sh; its self-test refuses 22 broken layouts. */
+        doc /* MB-009. Each phase's layout shall hold every delivery data/phases.json names for the site with its number, on ground no steeper than the rule for its kind, with landings and reactors at least 1000 m from where people live, cargo landers that stay at least 2000 m from the habitation, power and reactor zones, every remote region at least 2000 m from the pin with power of its own, no solar tower within reach of a lander's shadow, the reactor hidden from the habitats by ground, and no two items overlapping. Rationale: the positions are the study's choice and must at least obey the published rules (docs/BASE.md). Verification: analysis, tools/check_base.py, run by tools/test.sh; its self-test refuses 23 broken layouts. */
         require NoFaults;
+    }
+    requirement def EveryModelIsABody {
+        doc /* MB-010. Every piece of hardware shall be a rigid body with the mass its record gives and collision shapes that stay inside what is drawn, reach its lowest point and keep it upright on a slope of 8 degrees; what is built into the ground shall be a fixed obstacle. Rationale: the user asked that all objects have proper physics; a mass no source gives is named as assumed. Verification: analysis, tools/check_data.py (each mass follows from the published numbers by its rule) and tools/check_physics.py, run by tools/test.sh; its self-test finds eight faults put in on purpose. */
+        require NoFaults;
+    }
+    requirement def BodiesComeToRest {
+        doc /* MB-011. Set down on its ground under the Moon's gravity, every body of the gallery and of the base shall be at rest after 12 s: within 0.5 m of its place, leaning no more than 4 degrees from how it was set down, slower than 0.05 m/s, and not below its ground. Rationale: a body with the wrong shapes or mass falls through, slides or tips; standing still is the proof that it has the right ones. Verification: test, MoonBasePlan::EveryModelSettles, BasePhase1Settles and BasePhase3Settles; BodyThatFallsThroughFound shows that a body without collision is reported. */
+        require AtRest;
     }
 }

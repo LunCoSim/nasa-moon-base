@@ -551,9 +551,14 @@
   "on_ground_tolerance_m": 0.5,
   "floating": {
    "item": "Viper",
-   "lift_m": 6.0
+   "lift_m": 6.0,
+   "note": "The item is lifted and its body is switched off, so that it hangs there instead of falling back to the ground."
   },
-  "missing": "Endurance"
+  "missing": "Endurance",
+  "falls_through": {
+   "item": "Promise",
+   "note": "The settle test's fault: this item's collision shapes are switched off, so it falls through the ground."
+  }
  },
  "phases": [
   {

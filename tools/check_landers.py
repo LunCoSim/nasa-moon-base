@@ -26,9 +26,9 @@ def measure(points):
     return {"height_m": hi[1], "width_m": hi[0] - lo[0], "length_m": hi[2] - lo[2], "lowest_m": lo[1], "centre_m": ((hi[0] + lo[0])/2, (hi[2] + lo[2])/2)}
 
 def saved_points(path):
-    """Every point of every mesh in a saved component layer."""
-    out = []
-    for block in re.findall(r"point3f\[\] points = \[(.*?)\]\n", path.read_text()):
+    """Every point of every mesh that a saved component layer draws (its collision shapes are tools/check_physics.py's)."""
+    out = []; text = path.read_text(); text = text[text.index('def Xform "Geometry"'):]
+    for block in re.findall(r"point3f\[\] points = \[(.*?)\]\n", text):
         out += [tuple(float(c) for c in p.split(",")) for p in re.findall(r"\(([^()]*)\)", block)]
     return out
 

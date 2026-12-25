@@ -1,0 +1,51 @@
+{
+  "_note": "Numbers that are the same for every model's physics. tools/build/physics.py reads them; docs/PHYSICS.md explains them. Each record of data/hardware/*.json has its own `physics` block with its mass.",
+  "gravity": {
+    "flat_scenes_m_s2": 1.62,
+    "what": "Gravity in the two scenes that stand on a flat floor instead of the Moon's terrain (the hardware gallery and the line of landers). The scenes on terrain take gravity from the Moon itself, as LunCoSim models it.",
+    "note": "The Moon's surface gravity."
+  },
+  "contact": {
+    "static_friction": 0.7,
+    "dynamic_friction": 0.6,
+    "restitution": 0.05,
+    "what": "Friction and bounce of a model's feet, wheels and hull against the ground and against each other.",
+    "assumed": [
+      "static_friction",
+      "dynamic_friction",
+      "restitution"
+    ],
+    "note": "Metal and rubber on dry regolith; no source gives one number for it. Friction of 0.7 holds a model still on slopes up to 35 degrees."
+  },
+  "terrain": {
+    "collider_depth": 9,
+    "collider_resolution": 65,
+    "what": "The grid LunCoSim builds the ground's collision from: the map's width divided by 2^depth tiles of (resolution - 1) cells.",
+    "note": "On the 24 km ridge map this is one height every 0.73 m, far finer than the 20 m of the LOLA map it is taken from."
+  },
+  "landed_mass": {
+    "fraction_of_fuelled": 0.4,
+    "what": "A lander stands on the Moon with its tanks nearly empty. Where a source gives a dry mass, the model weighs that plus its cargo. Where only the fuelled mass is published, the model weighs this fraction of it.",
+    "assumed": [
+      "fraction_of_fuelled"
+    ],
+    "note": "A descent from low lunar orbit of about 2 km/s with storable propellant burns about half of the mass; landers that also brake into lunar orbit burn more."
+  },
+  "drop_m": 0.08,
+  "drop_note": "A scene puts each model this far above the ground of the map, so that no model starts inside the ground's collision, and lets it settle.",
+  "settle": {
+    "seconds": 12,
+    "moved_m": 0.5,
+    "tilt_deg": 4.0,
+    "speed_m_s": 0.05,
+    "what": "The settle test: after this time every body must be within moved_m of where the data put it, lean no more than tilt_deg away from how it was set down, and move slower than speed_m_s."
+  },
+  "stability": {
+    "slope_share_of_tip": 0.5,
+    "what": "An item of the base may stand only where the ground under its own footprint is no steeper than this share of the slope on which the model would tip over (tools/check_base.py).",
+    "assumed": [
+      "slope_share_of_tip"
+    ],
+    "note": "A margin of two against tipping; no source gives one."
+  }
+}

@@ -27,7 +27,7 @@ def Xform "World" (
     {
         over "mons_malapert"
         {
-            double3 xformOp:translate = (16450.40173, 638.85975, -121748.14604)
+            double3 xformOp:translate = (16450.40173, 641.67552, -121748.14604)
             uniform token[] xformOpOrder = ["xformOp:translate"]
         }
         over "nobile_rim_1" (

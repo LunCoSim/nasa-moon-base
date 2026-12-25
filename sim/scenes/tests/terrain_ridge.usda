@@ -129,7 +129,7 @@ def Xform "World" (
             custom string site:colour = "base"
             custom double site:lat = -89.421
             custom double site:lon = -149.472
-            double3 xformOp:translate = (121.9566, 1556.36041, -3608.05254)
+            double3 xformOp:translate = (121.9566, 1556.29514, -3608.05254)
             uniform token[] xformOpOrder = ["xformOp:translate"]
             def Mesh "Marker" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
@@ -166,7 +166,7 @@ def Xform "World" (
             custom string site:colour = "japan"
             custom double site:lat = -89.45
             custom double site:lon = -137.15
-            double3 xformOp:translate = (3672.18304, 1950.88292, -2319.808)
+            double3 xformOp:translate = (3672.18304, 1950.97946, -2319.808)
             uniform token[] xformOpOrder = ["xformOp:translate"]
             def Mesh "Marker" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
@@ -203,7 +203,7 @@ def Xform "World" (
             custom string site:colour = "feature"
             custom double site:lat = -89.684
             custom double site:lon = -163.261
-            double3 xformOp:translate = (-2219.17437, 1719.29193, 4627.06584)
+            double3 xformOp:translate = (-2219.17437, 1719.43347, 4627.06584)
             uniform token[] xformOpOrder = ["xformOp:translate"]
             def Mesh "Marker" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
@@ -241,8 +241,8 @@ def Xform "World" (
         uniform bool lunco:avatar = true
         float focalLength = 18.0
         float2 clippingRange = (1.0, 2000000.0)
-        double3 lunco:cameraLookAt = (121.9566, 1556.36041, -3608.05254)
-        double3 xformOp:translate = (9121.9566, 6056.36041, 2391.94746)
+        double3 lunco:cameraLookAt = (121.9566, 1556.29514, -3608.05254)
+        double3 xformOp:translate = (9121.9566, 6056.29514, 2391.94746)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Scope "Verification"

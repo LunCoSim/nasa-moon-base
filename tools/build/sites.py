@@ -112,14 +112,19 @@ class Terrain:
         return out
 
     def height(self, x, z):
-        """Metres above the reference sphere at a local point (between the four nearest samples)."""
+        """Metres above the reference sphere at a local point: a smooth curve through the sixteen
+        nearest samples (Catmull-Rom, along x and then along z), which is how LunCoSim fills in the
+        ground between samples. The twin must use the same rule: a model set down on a straight-line
+        estimate would start up to half a metre inside or above the ground the simulator collides with."""
         i, j = (x + self.span / 2) / self.spacing, (z + self.span / 2) / self.spacing
         if not (0 <= i <= self.res - 1 and 0 <= j <= self.res - 1):
             raise ValueError(f"({x:.0f}, {z:.0f}) is off the {self.key} terrain")
         i0, j0 = min(int(i), self.res - 2), min(int(j), self.res - 2)
         fx, fz, h, n = i - i0, j - j0, self.heights, self.res
-        return ((h[j0 * n + i0] * (1 - fx) + h[j0 * n + i0 + 1] * fx) * (1 - fz)
-                + (h[(j0 + 1) * n + i0] * (1 - fx) + h[(j0 + 1) * n + i0 + 1] * fx) * fz)
+        def curve(a, b, c, d, f):
+            return 0.5 * (2 * b + (c - a) * f + (2 * a - 5 * b + 4 * c - d) * f * f + (3 * b - a - 3 * c + d) * f * f * f)
+        at = lambda col, row: h[min(max(row, 0), n - 1) * n + min(max(col, 0), n - 1)]
+        return curve(*(curve(*(at(i0 + a, j0 + b) for a in (-1, 0, 1, 2)), fx) for b in (-1, 0, 1, 2)), fz)
 
     @cached_property
     def datum(self):
@@ -146,14 +151,18 @@ class Terrain:
 
     # -- USD
     def usd(self, root, name="Terrain", collide=False):
-        """The terrain prim and its material, to put under the scene's root prim `root`."""
+        """The terrain prim and its material, to put under the scene's root prim `root`. `collide` gives the
+        ground a collision surface for bodies to stand on (the grid is in data/physics.json)."""
+        grid = _json("physics.json")["terrain"]
         ground = prim("Xform", "Ground",
             'uniform token lunco:layer = "dem"\n'
             f"asset lunco:layer:demSource = @{self.asset}@\n"
             "float lunco:layer:windowM = 0.0\n"          # 0: the whole prepared map, at its own resolution
             "int lunco:layer:targetRes = 0\n"
             "bool lunco:layer:lodViz = true\n"
-            f"bool lunco:layer:colliderRing = {'true' if collide else 'false'}\n", ["LunCoTerrainLayerAPI"])
+            f"bool lunco:layer:colliderRing = {'true' if collide else 'false'}\n"
+            + (f"int lunco:layer:colliderDepth = {grid['collider_depth']}\nint lunco:layer:colliderResolution = {grid['collider_resolution']}\n" if collide else ""),
+            ["LunCoTerrainLayerAPI"])
         terrain = prim("Xform", name,
             'string lunco:assetMode = "layered"\n'
             f"int lunco:anchor:body = {MOON}\n"

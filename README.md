@@ -34,6 +34,11 @@ What is fact, what the study assumed and where sources disagree:
 | `sim/scenes/hardware.usda` | All 30 pieces of hardware at true scale, an astronaut next to each |
 | `sim/scenes/landers_lineup.usda` | The eleven landers in a row |
 
+Every model is a body with a mass and collision shapes, standing on the ground
+under the Moon's gravity: start a base scene and the 13 to 47 items settle on
+the terrain where the plan puts them. What each mass rests on, and what is not
+modelled: [docs/PHYSICS.md](docs/PHYSICS.md).
+
 The panel on the right is in every scene. Choose a year from 2025 to 2036 to
 list that year's missions and show their pins; choose a mission for its facts
 and sources and to fly to its pin; choose a phase for what it delivers; and
@@ -200,7 +205,8 @@ LUNCOSIM=/path/to/luncosim tools/test.sh     # data checks, validation and the v
   each point.
 - [AGENTS.md](AGENTS.md) — who owns what, for people and agents changing the twin.
 - [docs/TERRAIN.md](docs/TERRAIN.md), [docs/BASE.md](docs/BASE.md),
-  [docs/PANEL.md](docs/PANEL.md) — how the maps, the base and the panel are made.
+  [docs/PANEL.md](docs/PANEL.md), [docs/PHYSICS.md](docs/PHYSICS.md) — how the
+  maps, the base, the panel and the bodies are made.
 
 ## Licence
 

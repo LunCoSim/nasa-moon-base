@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."; sim=${LUNCOSIM:-luncosim}; export sim
 OUT=${OUT:-$(mktemp -d)}; export OUT; mkdir -p "$OUT"
 python3 tools/check_data.py --strict || { echo "FAIL data"; exit 1; }
 echo "PASS data"
-for check in tools/check_landers.py tools/check_surface.py tools/check_base.py; do
+for check in tools/check_landers.py tools/check_surface.py tools/check_physics.py tools/check_base.py; do
   [ -f "$check" ] || continue
   python3 "$check" > "$OUT/$(basename "$check").log" 2>&1 || { tail -5 "$OUT/$(basename "$check").log"; echo "FAIL $check"; exit 1; }
   echo "PASS $check"

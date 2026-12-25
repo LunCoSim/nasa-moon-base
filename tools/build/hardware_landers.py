@@ -4,8 +4,9 @@ Every lander is a function that takes its record of data/hardware/landers.json
 and returns a Kit of named meshes. Overall sizes come from the record: the
 height, the footprint (legs included) and, where the record has them, the
 diameter of the body. Everything else is a proportion of those, read off the
-published pictures named in the record's sources. The models are for looking
-at: they have no physics.
+published pictures named in the record's sources. Each model is a rigid body
+(build/physics.py): its collision shapes are made from the pieces of its meshes,
+its mass is the record's landed mass.
 
 Each component follows the contract of data/README.md: the origin is on the
 ground at the centre of the footprint, Y is up, -Z is forward, metres.
@@ -14,6 +15,7 @@ tools/check_landers.py checks the result against the data.
 import json, math
 
 from build.usd import ROOT, Mesh, emissive, layer, looks, prim, surface, vec, xform
+from build import physics
 
 DATA = ROOT / "data/hardware/landers.json"
 TAU = 2*math.pi
@@ -466,12 +468,23 @@ def kit(name, data=None):
     """The model of one lander, built from its record."""
     return MODELS[name]((data or records())[name])
 
+def meshes(k):
+    """A model's meshes by name, as the component names them."""
+    return [(part, m) for part, (m, _, _) in k.parts.items()]
+
+def solids(name, data=None):
+    """The collision shapes of one lander, made from its meshes."""
+    d = (data or records())[name]; return physics.solids_of(d, meshes(kit(name, data)))
+
 def component(name):
-    d = records()[name]; root = camel(name); k = kit(name)
+    d = records()[name]; root = camel(name); k = kit(name); path = "/" + root
     used = [MATERIALS[m] for m in dict.fromkeys(mat for _, mat, _ in k.parts.values())]
-    body = looks("/" + root, *used) + "".join(m.usd(part, f"/{root}/Looks/{mat}", smooth) for part, (m, mat, smooth) in k.parts.items())
-    doc = f"{d['name']}: a model for looking at, {d['height_m']} m tall. Sizes from data/hardware/landers.json; made by tools/build/hardware_landers.py."
-    return layer(root, prim("Xform", root, body), doc)
+    api, attrs, kids = physics.body(path, d, physics.solids_of(d, meshes(k)))
+    drawn = "".join(m.usd(part, f"/{root}/Looks/{mat}", smooth) for part, (m, mat, smooth) in k.parts.items())
+    body = attrs + looks(path, *used) + kids + physics.render(drawn)
+    doc = (f"{d['name']}: {d['height_m']} m tall, a rigid body of {d['physics']['mass_kg']} kg as it stands on the Moon, with convex collision shapes "
+           "(docs/PHYSICS.md). Sizes and mass from data/hardware/landers.json; made by tools/build/hardware_landers.py.")
+    return layer(root, prim("Xform", root, body, api), doc)
 
 def camera(name, at, look, focal=24.0):
     b = f"float focalLength = {focal}\nfloat2 clippingRange = (0.1, 5000)\nfloat exposure:fStop = 11\nfloat exposure:iso = 100\nfloat exposure:responsivity = 1\nfloat exposure:time = 0.004\ndouble3 lunco:cameraLookAt = {vec(look)}\n"
@@ -493,9 +506,9 @@ def lineup():
     b = prim("DistantLight", "Sun", "double3 xformOp:rotateXYZ = (-32, 145, 0)\nfloat inputs:shadow:distance = 400\n", refs="@lunco://lighting/sun.usda@</Sun>")
     b += prim("DomeLight", "Fill", "float inputs:intensity = 2500\ncolor3f inputs:color = (0.8, 0.82, 0.9)\n")
     floor = Mesh(); floor.box((mid, -0.25, 0), (span + 6000, 0.5, 6000))
-    b += looks(W, surface("Regolith", (0.32, 0.32, 0.33), 0.0, 1.0)) + floor.usd("Floor", W + "/Looks/Regolith")
+    b += looks(W, surface("Regolith", (0.32, 0.32, 0.33), 0.0, 1.0)) + floor.usd("Floor", W + "/Looks/Regolith", collide=True) + physics.gravity()
     for name, x in at.items():
-        b += prim("Xform", camel(name), xform((x, 0, 0)), refs=f"@../components/{name}.usda@</{camel(name)}>")
+        b += prim("Xform", camel(name), xform((x, physics.drop(), 0)), refs=f"@../components/{name}.usda@</{camel(name)}>")
     def shot(ids, pad=1.1, side=0.25, up=0.3, focal=24.0):
         """A camera in front (-Z) that frames these landers. The simulator takes the vertical field of view
         from USD's default film height and the horizontal one from the picture's 16:9 shape."""

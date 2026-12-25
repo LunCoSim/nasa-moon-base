@@ -13,6 +13,7 @@ runbook for each kind of work.
 | What is fact, what is assumed, what is left out | `docs/MODEL.md` |
 | Shared USD and API helpers | `tools/build/usd.py` |
 | Hardware models and the gallery | `tools/build/hardware_landers.py` and `hardware_surface.py`, which write `sim/components/*.usda` |
+| Bodies, masses and collision shapes | `tools/build/physics.py`, `data/physics.json`, each record's `physics`; `tools/check_physics.py` checks them, `docs/PHYSICS.md` explains them |
 | Moon and south pole maps, pins | `tools/build/sites.py`, terrain in `Assets.toml` |
 | The base at each phase | `tools/build/base.py` |
 | What is shown and when: phases, years, cameras, panel | `sim/scripts/*.rhai`, `ui/` |

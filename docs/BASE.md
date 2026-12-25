@@ -172,8 +172,9 @@ terrain; it does not need LunCoSim. For each phase it checks that:
   of `data/phases.json`;
 - everything the phase delivers stands there with NASA's number, or is listed
   as not drawn with its missions;
-- the ground under each item is within the slope rule, the item is on the map
-  and inside its zone, and no two footprints touch;
+- the ground under each item is within the slope rule and no steeper than half
+  the slope on which the model would tip over ([PHYSICS.md](PHYSICS.md)), the
+  item is on the map and inside its zone, and no two footprints touch;
 - landings are 1,000 m from the protected zones, Endurance is within 100 m of
   the pin, the reactors are 1,000 m from people and hidden from the habitation
   zone, the solar towers have their open horizon, and the radio tower sees
@@ -183,7 +184,7 @@ terrain; it does not need LunCoSim. For each phase it checks that:
   once anything stands there, and no lander's shadow can reach a solar tower.
 
 `--table` prints the height and slope under each item. `--self-test` breaks a
-copy of the layout in twenty-two ways and fails unless each is reported.
+copy of the layout in twenty-three ways and fails unless each is reported.
 
 ## The tests
 
@@ -197,14 +198,20 @@ there unless the data removes it. Every fault has a name, such as
 `floating:Viper` or `not-kept:Endurance`.
 
 Two scenes carry a fault on purpose: in `base_floating.usda` VIPER hangs 6 m
-above the ground, in `base_missing.usda` Endurance is left out. Each names the
+above the ground (its body is switched off, or it would fall back), in
+`base_missing.usda` Endurance is left out. Each names the
 faults that must be found in `/World/ExpectedFault`; the test passes on them
 only when it finds exactly those. On a scene without that prim any fault fails
 the test.
 
-The largest gap between an item and LunCoSim's terrain is 0.34 m. The builder
-takes heights from the 20 m grid by straight-line interpolation, and LunCoSim's
-surface between the grid points is not quite the same on a slope.
+The largest gap between an item and LunCoSim's terrain is 0.13 m: the 8 cm
+every body is set down from, and for the two landing pads, which are fixed,
+the height of the ground's highest point under their 30 m. The builder rounds
+the surface between the 20 m grid points as LunCoSim does.
+
+Whether the items then stay where they were put is another test: the base
+scenes of Phases 1 and 3 run with physics until every body is at rest
+([PHYSICS.md](PHYSICS.md)).
 
 ## The light
 

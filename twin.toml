@@ -1,5 +1,5 @@
 name = "Moon Base Plan"
-version = "0.2.3"
+version = "0.3.0"
 description = "NASA's Moon Base plan on the real lunar south pole: every landing site pinned with who goes there and when, the base as it grows through the plan's three phases, and a model of each piece of hardware."
 
 [documents]
@@ -99,3 +99,27 @@ name = "MoonBasePlan::PinFaultsFound"
 scene = "sim/scenes/tests/terrain_pins_broken.usda"
 script = "sim/scripts/tests/terrain_pins.rhai"
 verdict_channel = "TERRAIN_PINS"
+
+[[verification.cases]]
+name = "MoonBasePlan::EveryModelSettles"
+scene = "sim/scenes/tests/settle_gallery.usda"
+script = "sim/scripts/tests/settle.rhai"
+verdict_channel = "BODIES_SETTLE"
+
+[[verification.cases]]
+name = "MoonBasePlan::BasePhase1Settles"
+scene = "sim/scenes/tests/settle_phase1.usda"
+script = "sim/scripts/tests/settle.rhai"
+verdict_channel = "BODIES_SETTLE"
+
+[[verification.cases]]
+name = "MoonBasePlan::BasePhase3Settles"
+scene = "sim/scenes/tests/settle_phase3.usda"
+script = "sim/scripts/tests/settle.rhai"
+verdict_channel = "BODIES_SETTLE"
+
+[[verification.cases]]
+name = "MoonBasePlan::BodyThatFallsThroughFound"
+scene = "sim/scenes/tests/settle_falls_through.usda"
+script = "sim/scripts/tests/settle.rhai"
+verdict_channel = "BODIES_SETTLE"

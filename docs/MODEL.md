@@ -52,6 +52,8 @@ changes every few months.
 | Hardware shapes | Built from published sizes and pictures. Only four surface pieces (CLV-1, the pressurised rover, MoonFall, VIPER) have all three sizes from a source; for the rest at least one size is read off pictures. The scale of Lanyue, the Chang'e-7 lander and Nova-D is a guess: no size is published. PROMISE uses the size of the Curiosity rover; the US habitat, the landing pad, the cargo container and the utility vehicle have no chosen design and are generic. What is assumed is named per piece in the hardware table of [PLAN.md](PLAN.md) | `data/hardware/*.json`, field `assumed` |
 | The date of the maps (24 October 2027) and of the base scenes (1 November 2027) | NASA gives no landing day. Both are moments of polar summer when the Sun, 1.5 degrees above the horizon, lights the places shown | `data/terrain.json`, `data/base.json`, `epoch` |
 | How the scenes look: exposure, a faint light in the shadows, the size and colour of pins, the rings round craters, camera places | Choices for a readable picture. The real Moon has no fill light and its craters are not round | `data/terrain.json`; [TERRAIN.md](TERRAIN.md) |
+| The mass of 16 of the 29 models that are bodies: five landers at 40 % of their fuelled mass (Blue Moon Mark 1, Blue Ghost, Lanyue, the Chang'e-7 lander, Argonaut); Griffin at its published mass, which may include propellant; and ten with no published mass (Nova-D 2,000 kg, the astronaut in a suit 200 kg, the Pegasus terrain vehicle 950 kg, the US habitat 12,000 kg, the reactor 6,000 kg, the solar station 1,500 kg, the radio tower 500 kg, PROMISE 500 kg, the RTG station 150 kg, the utility vehicle 1,000 kg) | A body needs a mass. Each record says why it has the one it has | `data/hardware/*.json`, `physics`; [PHYSICS.md](PHYSICS.md) |
+| How mass is spread in a model (evenly through its collision shapes), friction (0.7 static, 0.6 sliding), bounce (0.05), and that an item may stand only on ground half as steep as the slope it would tip on | No source gives them. The astronaut's centre of mass is set by hand | `data/physics.json`; [PHYSICS.md](PHYSICS.md) |
 | Pins on the whole Moon stand on a smooth sphere | The globe has no relief; a site can be a few kilometres higher or lower | `sim/scenes/moon.usda` |
 
 ## Where sources disagree
@@ -84,8 +86,9 @@ changes every few months.
 - Most of the plan's 73 landings: the base scenes show nine landers (the first cargo lander, a crew lander of each provider, one cargo lander in each of the four remote regions, and in Phase 3 two heavy cargo landers in the cargo field). Landers and rovers that go to another place are on the map, not at the base.
 - Elements of NASA's volume that are not on the surface: the relay satellite networks, CAPSTONE 02 and the orbital transfer vehicles (`nasa-vol02-moon-base`, pages 76, 90, 91).
 - Science and technology payloads of the remote regions: the lander that carries them is drawn, the payloads are not.
-- Physics. Nothing drives, flies or generates power; the models stand where the
-  plan puts them. LunCoSim can do those things and a later version may.
+- Motion and power. Every model is a body that stands on the ground under the
+  Moon's gravity ([PHYSICS.md](PHYSICS.md)), but nothing flies, lands or
+  generates power, and no part of a model moves against another.
 - Interiors, cables, regolith berms as built, dust.
 - Ground detail below the maps' spacing (200 m on the south pole map, 20 m on the ridge): rocks, small craters, a colour map.
 - Anything after 2036.

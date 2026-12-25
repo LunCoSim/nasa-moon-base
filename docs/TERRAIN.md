@@ -209,7 +209,7 @@ def base_scene():
     pad = prim("Xform", "Pad", xform(t=(x + 40.0, ridge.ground_y(x + 40.0, z), z)))
     body = (sites.anchor(ridge)                           # where and when
             + sites.sky()                                 # Sun, Earth, exposure, shadow fill
-            + ridge.usd("/World", collide=True)           # the terrain, solid for wheels
+            + ridge.usd("/World", collide=True)           # the terrain, solid: bodies stand on it (data/physics.json, terrain)
             + sites.camera("Avatar", (x + 300.0, y + 120.0, z + 300.0), look=(x, y, z), avatar=True)
             + pad)
     return layer("World", prim("Xform", "World", body, sites.anchor_api()), "The base on the ridge.")
@@ -231,8 +231,10 @@ def base_scene():
 | `sites.site(id)`, `sites.ridge_sites()` | Records of `data/sites.json` |
 
 `ground` and `ground_y` read the prepared height map in `.cache/`, so the
-terrain must have been fetched once. They give the same height as the running
-simulator: the pin test checks that every pin, placed with `ground`, stands on
+terrain must have been fetched once. Between the map's samples they round the
+surface with the same Catmull-Rom curve as LunCoSim, so they give the same
+height as the running simulator, to a tenth of a millimetre at 300 points
+tried: the pin test checks that every pin, placed with `ground`, stands on
 the simulator's ground.
 
 ## Tests

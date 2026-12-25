@@ -47,12 +47,18 @@ def layer(default, body, doc):
 
 # ---------------------------------------------------------------- meshes
 class Mesh:
+    """Points and faces. `g` remembers each piece as it was added, [first point, count, role]: the
+    collision shapes are made from the pieces (build/physics.py)."""
     def __init__(self):
-        self.p, self.f = [], []
+        self.p, self.f, self.g = [], [], []
     def add(self, pts, faces):
         o = len(self.p)
         self.p += pts
         self.f += [[i + o for i in f] for f in faces]
+        self.g.append([o, len(pts), ""])
+    def one(self, since, role=""):
+        """Count the pieces added since piece number `since` as a single piece: a lattice, say."""
+        if len(self.g) > since: self.g[since:] = [[self.g[since][0], len(self.p) - self.g[since][0], role]]
     def beam(self, a, b, w, d=None):
         """A square bar from a to b."""
         d = d or w
@@ -78,14 +84,16 @@ class Mesh:
                 q = (i+1) % k
                 faces.append([j*k+i, (j+1)*k+i, (j+1)*k+q, j*k+q])
         self.add(pts, faces)
-    def usd(self, name, material, smooth=False, extra=""):
+    def usd(self, name, material, smooth=False, extra="", collide=False):
+        """The mesh as USD. `collide` makes its own triangles a fixed obstacle (for what is built into the ground)."""
         lo = [min(p[i] for p in self.p) for i in range(3)]; hi = [max(p[i] for p in self.p) for i in range(3)]
         body = (f"point3f[] points = [{', '.join(vec(p) for p in self.p)}]\n"
                 f"int[] faceVertexCounts = [{', '.join(str(len(f)) for f in self.f)}]\n"
                 f"int[] faceVertexIndices = [{', '.join(str(i) for f in self.f for i in f)}]\n"
                 f"float3[] extent = [{vec(lo)}, {vec(hi)}]\n"
                 'uniform token subdivisionScheme = "none"\nuniform bool doubleSided = true\n' + self.normals(smooth) + bind(material) + extra)
-        return prim("Mesh", name, body, ["MaterialBindingAPI"])
+        if collide: body += 'uniform token physics:approximation = "none"\nbool physics:collisionEnabled = true\n'
+        return prim("Mesh", name, body, ["MaterialBindingAPI"] + (["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"] if collide else []))
     def normals(self, smooth):
         if not smooth:
             return ""
@@ -106,7 +114,7 @@ class Mesh:
 
 def truss(m, corners, y0, y1, step, leg, brace):
     """Vertical lattice through four (x, z) corners."""
-    n = max(1, round((y1-y0)/step)); h = (y1-y0)/n
+    n = max(1, round((y1-y0)/step)); h = (y1-y0)/n; since = len(m.g)
     for c in corners: m.beam((c[0], y0, c[1]), (c[0], y1, c[1]), leg)
     for j in range(n+1):
         for i in range(4):
@@ -115,6 +123,7 @@ def truss(m, corners, y0, y1, step, leg, brace):
             if j < n:
                 p, q = (a, b) if (i+j) % 2 else (b, a)
                 m.beam((p[0], y, p[1]), (q[0], y+h, q[1]), brace)
+    m.one(since)                                             # the lattice collides as one column
 
 def surface(name, color, metallic=0.0, rough=0.8):
     return prim("Material", name, f"token outputs:surface.connect = <{{looks}}/{name}/Shader.outputs:surface>\n" + prim("Shader", "Shader",

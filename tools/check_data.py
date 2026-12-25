@@ -124,6 +124,40 @@ def check(data, strict=False):
         if h.get("phase") is not None and delivered_in and h["phase"] != delivered_in[0]:
             errors.append(f"hardware {h['id']}: its phase is {h['phase']}, but data/phases.json first delivers it in phase {delivered_in[0]}")
     # a page number belongs to one of the record's own sources; an element names a source that exists
+    # Physics: every model has a mass as it stands on the Moon, and the mass says where it comes from.
+    rules = json.load(open(data["root"] / "data" / "physics.json")) if (data["root"] / "data" / "physics.json").exists() else None
+    if rules is None: errors.append("data/physics.json is not there")
+    share = rules["landed_mass"]["fraction_of_fuelled"] if rules else 0.0
+    for h in data["hardware"]:
+        w, ph, specs = f"hardware {h['id']}", h.get("physics"), h.get("specs", {})
+        if not isinstance(ph, dict): errors.append(f"{w}: no physics block (its mass as it stands on the Moon, or static)"); continue
+        if ph.get("static"):
+            if "mass_kg" in ph: errors.append(f"{w}: physics is static, so it needs no mass")
+            if not ph.get("why"): errors.append(f"{w}: physics is static without saying why")
+            continue
+        mass = ph.get("mass_kg")
+        if not isinstance(mass, (int, float)) or isinstance(mass, bool) or mass <= 0: errors.append(f"{w}: physics.mass_kg must be a mass above zero"); continue
+        derived = {"mass_kg": lambda: h["mass_kg"], "dry": lambda: specs["dry_mass_kg"], "dry+payload": lambda: specs["dry_mass_kg"] + specs["payload_to_surface_kg"],
+                   "mass_kg+payload": lambda: h["mass_kg"] + specs["payload_to_surface_kg"], "fraction": lambda: round(share * h["mass_kg"])}
+        rule = ph.get("from")
+        if rule is None:
+            if not ph.get("assumed"): errors.append(f"{w}: physics.mass_kg has neither a rule (`from`) nor `assumed`")
+        elif rule not in derived: errors.append(f"{w}: physics.from '{rule}' is not one of {', '.join(derived)}")
+        else:
+            try: want = derived[rule]()
+            except (KeyError, TypeError): errors.append(f"{w}: physics.from is '{rule}', but the record lacks a number that rule needs"); want = None
+            if want is not None and abs(want - mass) > 0.5: errors.append(f"{w}: physics.mass_kg is {mass}, but '{rule}' gives {want}")
+            if rule == "fraction" and not ph.get("assumed"): errors.append(f"{w}: a mass taken as a share of the fuelled mass is assumed and must say so")
+        if ph.get("assumed") and not ph.get("why"): errors.append(f"{w}: physics.mass_kg is assumed without saying why")
+        if isinstance(h.get("mass_kg"), (int, float)) and mass > h["mass_kg"] + specs.get("payload_to_surface_kg", 0) + 0.5:
+            errors.append(f"{w}: physics.mass_kg {mass} is more than the published mass {h['mass_kg']} with its cargo")
+        com = ph.get("centre_of_mass_m")
+        if com is not None and (not isinstance(com, list) or len(com) != 3 or not ph.get("why")): errors.append(f"{w}: physics.centre_of_mass_m must be three numbers with a reason")
+    if rules:
+        for key in ("contact", "landed_mass"):
+            for name in rules[key].get("assumed", []):
+                if name not in rules[key]: errors.append(f"data/physics.json {key}: 'assumed' names '{name}', which is not there")
+
     def paged(where, record):
         for key in record.get("pages", {}):
             if key not in record.get("sources", []): errors.append(f"{where}: gives a page of '{key}', which is not among its sources")
@@ -170,6 +204,11 @@ def self_test():
         broken(lambda d: d["phases"]["phases"][0]["delivers"][0].update(count=-3), "is not a whole number of one or more"),
         broken(lambda d: next(h for h in d["hardware"] if h["id"] == "landing-pad").update(phase=3), "first delivers it in phase 2"),
         broken(lambda d: next(h for h in d["hardware"] if (h.get("element") or {}).get("allocated"))["element"]["allocated"].update(phases=[4]), "its element's allocation needs"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "viper").pop("physics"), "no physics block"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "viper")["physics"].update(mass_kg=900), "but 'mass_kg' gives 450"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "habitat-us")["physics"].pop("assumed"), "neither a rule"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "nova-c")["physics"].update(mass_kg=5000, **{"from": "mass_kg"}), "but 'mass_kg' gives 1908"),
+        broken(lambda d: next(h for h in d["hardware"] if h["id"] == "landing-pad")["physics"].update(mass_kg=10), "so it needs no mass"),
     ]
     return all(results)
 

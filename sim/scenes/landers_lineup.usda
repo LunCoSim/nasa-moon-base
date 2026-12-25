@@ -36,7 +36,7 @@ def Xform "LandersLineup"
         }
     }
     def Mesh "Floor" (
-        prepend apiSchemas = ["MaterialBindingAPI"]
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
     )
     {
         point3f[] points = [(3109.62, -0.5, 3000.0), (3109.62, -0.5, -3000.0), (-3000.0, -0.5, -3000.0), (-3000.0, -0.5, 3000.0), (3109.62, 0.0, 3000.0), (3109.62, 0.0, -3000.0), (-3000.0, 0.0, -3000.0), (-3000.0, 0.0, 3000.0)]
@@ -46,82 +46,89 @@ def Xform "LandersLineup"
         uniform token subdivisionScheme = "none"
         uniform bool doubleSided = true
         rel material:binding = </LandersLineup/Looks/Regolith>
+        uniform token physics:approximation = "none"
+        bool physics:collisionEnabled = true
+    }
+    def PhysicsScene "Gravity"
+    {
+        vector3f physics:gravityDirection = (0, -1, 0)
+        float physics:gravityMagnitude = 1.62
     }
     def Xform "Griffin" (
         prepend references = @../components/griffin.usda@</Griffin>
     )
     {
-        double3 xformOp:translate = (0.0, 0.0, 0.0)
+        double3 xformOp:translate = (0.0, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "BlueGhost" (
         prepend references = @../components/blue-ghost.usda@</BlueGhost>
     )
     {
-        double3 xformOp:translate = (7.525, 0.0, 0.0)
+        double3 xformOp:translate = (7.525, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "Change7" (
         prepend references = @../components/change-7.usda@</Change7>
     )
     {
-        double3 xformOp:translate = (15.335, 0.0, 0.0)
+        double3 xformOp:translate = (15.335, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "NovaD" (
         prepend references = @../components/nova-d.usda@</NovaD>
     )
     {
-        double3 xformOp:translate = (24.175, 0.0, 0.0)
+        double3 xformOp:translate = (24.175, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "IspaceUltra" (
         prepend references = @../components/ispace-ultra.usda@</IspaceUltra>
     )
     {
-        double3 xformOp:translate = (32.265, 0.0, 0.0)
+        double3 xformOp:translate = (32.265, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "NovaC" (
         prepend references = @../components/nova-c.usda@</NovaC>
     )
     {
-        double3 xformOp:translate = (39.785, 0.0, 0.0)
+        double3 xformOp:translate = (39.785, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "Lanyue" (
         prepend references = @../components/lanyue.usda@</Lanyue>
     )
     {
-        double3 xformOp:translate = (51.185, 0.0, 0.0)
+        double3 xformOp:translate = (51.185, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "Argonaut" (
         prepend references = @../components/argonaut.usda@</Argonaut>
     )
     {
-        double3 xformOp:translate = (63.685, 0.0, 0.0)
+        double3 xformOp:translate = (63.685, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "BlueMoonMk1" (
         prepend references = @../components/blue-moon-mk1.usda@</BlueMoonMk1>
     )
     {
-        double3 xformOp:translate = (74.145, 0.0, 0.0)
+        double3 xformOp:translate = (74.145, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "BlueMoonMk2" (
         prepend references = @../components/blue-moon-mk2.usda@</BlueMoonMk2>
     )
     {
-        double3 xformOp:translate = (89.07, 0.0, 0.0)
+        double3 xformOp:translate = (89.07, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Xform "StarshipHls" (
         prepend references = @../components/starship-hls.usda@</StarshipHls>
     )
     {
-        double3 xformOp:translate = (109.62, 0.0, 0.0)
+        double3 xformOp:translate = (109.62, 0.08, 0.0)
         uniform token[] xformOpOrder = ["xformOp:translate"]
     }
     def Camera "All" (

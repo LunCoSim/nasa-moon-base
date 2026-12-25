@@ -74,8 +74,9 @@ fn on_tick(me, ctx) {
     let worst = 0.0;
     for r in this.records {
         let path = GALLERY + "/" + camel(r.id);
-        let q = if path in present { query("QueryUsdPrim", #{ path: path, attrs: [], children: true }) } else { () };
-        if type_of(q) == "()" { faults.push("missing:" + r.id); continue; }
+        // What is drawn is under Geometry; the model's collision shapes are beside it and are not its size.
+        let q = if path in present { query("QueryUsdPrim", #{ path: path + "/Geometry", attrs: [], children: true }) } else { () };
+        if type_of(q) == "()" || type_of(q.children) != "array" { faults.push("missing:" + r.id); continue; }
         let lo = (); let hi = ();
         for child in q.children {
             let m = query("QueryUsdPrim", #{ path: child, attrs: ["extent"] });

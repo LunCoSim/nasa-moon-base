@@ -11,6 +11,12 @@
       "width_m": 5.0,
       "length_m": 5.0,
       "mass_kg": 21350,
+      "physics": {
+        "mass_kg": 8540,
+        "from": "fraction",
+        "assumed": true,
+        "why": "Only the fuelled mass is published."
+      },
       "specs": {
         "mass_is": "fuelled, at launch",
         "payload_to_surface_kg": 3000,
@@ -65,6 +71,12 @@
       "width_m": 4.5,
       "length_m": 4.5,
       "mass_kg": 1265,
+      "physics": {
+        "mass_kg": 1265,
+        "from": "mass_kg",
+        "assumed": true,
+        "why": "The source does not say whether its mass includes propellant; taken as it is."
+      },
       "specs": {
         "mass_is": "as given by the source, which does not say whether with propellant",
         "payload_to_surface_kg": 625,
@@ -119,6 +131,10 @@
       "width_m": 4.6,
       "length_m": 4.0,
       "mass_kg": 1908,
+      "physics": {
+        "mass_kg": 805,
+        "from": "dry+payload"
+      },
       "specs": {
         "mass_is": "fuelled, at launch",
         "dry_mass_kg": 675,
@@ -171,6 +187,12 @@
       "width_m": 3.5,
       "length_m": 3.5,
       "mass_kg": 1517,
+      "physics": {
+        "mass_kg": 607,
+        "from": "fraction",
+        "assumed": true,
+        "why": "Only the fuelled mass is published."
+      },
       "specs": {
         "mass_is": "fuelled",
         "payload_to_surface_kg": 150,
@@ -224,6 +246,11 @@
       "width_m": 14.0,
       "length_m": 12.3,
       "mass_kg": 100000,
+      "physics": {
+        "mass_kg": 100000,
+        "from": "mass_kg",
+        "why": "Without propellant."
+      },
       "specs": {
         "mass_is": "as given by the source, without propellant",
         "crew": 4,
@@ -277,6 +304,10 @@
       "width_m": 11.5,
       "length_m": 11.5,
       "mass_kg": 45000,
+      "physics": {
+        "mass_kg": 16000,
+        "from": "dry"
+      },
       "specs": {
         "mass_is": "at launch (the source says more than 45,000 kg)",
         "dry_mass_kg": 16000,
@@ -330,6 +361,12 @@
       "width_m": 8.0,
       "length_m": 8.0,
       "mass_kg": 26000,
+      "physics": {
+        "mass_kg": 10400,
+        "from": "fraction",
+        "assumed": true,
+        "why": "The published mass includes the propulsion stage that is dropped before landing, so the landed mass is probably lower still."
+      },
       "specs": {
         "mass_is": "fully fuelled, together with the propulsion stage that is dropped before landing",
         "crew": 2,
@@ -363,6 +400,12 @@
       "width_m": 4.8,
       "length_m": 4.8,
       "mass_kg": 8200,
+      "physics": {
+        "mass_kg": 3280,
+        "from": "fraction",
+        "assumed": true,
+        "why": "The published mass is for four spacecraft together, so the lander alone is probably lighter still."
+      },
       "specs": {
         "mass_is": "at launch, for the orbiter, lander, rover and hopping probe together",
         "crew": 0,
@@ -395,6 +438,12 @@
       "width_m": 6.8,
       "length_m": 6.8,
       "mass_kg": 10000,
+      "physics": {
+        "mass_kg": 4000,
+        "from": "fraction",
+        "assumed": true,
+        "why": "Only the fuelled mass is published."
+      },
       "specs": {
         "mass_is": "fully fuelled (the source says just under 10,000 kg)",
         "payload_to_surface_kg": 1500,
@@ -428,6 +477,11 @@
       "width_m": 5.2,
       "length_m": 5.2,
       "mass_kg": null,
+      "physics": {
+        "mass_kg": 2000,
+        "assumed": true,
+        "why": "No mass is published; a lander that carries 500 kg."
+      },
       "specs": {
         "payload_to_surface_kg": 500,
         "engines": "not published; one engine shows in the pictures",
@@ -480,6 +534,11 @@
       "width_m": 3.3,
       "length_m": 3.3,
       "mass_kg": 1000,
+      "physics": {
+        "mass_kg": 1200,
+        "from": "mass_kg+payload",
+        "why": "The published mass is dry."
+      },
       "specs": {
         "mass_is": "dry",
         "payload_to_surface_kg": 200,

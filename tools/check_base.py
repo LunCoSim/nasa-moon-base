@@ -98,6 +98,21 @@ class Ground:
         a, b = m[0][3] / m[0][0], m[1][3] / m[1][1]
         length = math.sqrt(a * a + b * b + 1)
         return math.degrees(math.atan(math.hypot(a, b))), (-a / length, 1 / length, -b / length)
+    def seat(self, east, north, radius, clear=True):
+        """(height, upward normal) of the flat surface on which something of this footprint radius can be
+        set down at a place: the plane that best fits the ground on rings under the footprint, raised
+        (`clear`) until it touches the highest of them. The ground is curved, so a wide lander set on
+        the plane through its centre would start with a foot in the ground."""
+        pts = [(0.0, 0.0, self.y(east, north))]
+        for r in (radius / 2, radius):
+            for k in range(12):
+                a = 2 * math.pi * k / 12; de, dn = r * math.sin(a), r * math.cos(a)
+                pts.append((de, -dn, self.y(east + de, north + dn)))          # scene x is east, scene z is south
+        n = len(pts); sxx = sum(p[0] * p[0] for p in pts); szz = sum(p[1] * p[1] for p in pts)
+        a = sum(p[0] * p[2] for p in pts) / sxx; b = sum(p[1] * p[2] for p in pts) / szz; c = sum(p[2] for p in pts) / n    # the rings are symmetric
+        if clear: c += max(p[2] - (a * p[0] + b * p[1] + c) for p in pts)     # what is built into the ground lies in it instead
+        length = math.sqrt(a * a + b * b + 1)
+        return c, (-a / length, 1 / length, -b / length)
     def blocked(self, a, b, lift_a, lift_b, step=10.0):
         """By how many metres the terrain rises above the straight line from `lift_a` metres above
         place a to `lift_b` above place b (negative: the line is clear by that much)."""
@@ -131,9 +146,13 @@ def slope_class(h):
     return "vehicles"
 
 def stand(ground, item, h):
-    """Where an item stands: scene position, slope of the ground under it and that ground's normal."""
-    x, y, z = ground.scene(item["east_m"], item["north_m"])
-    slope, normal = ground.plane(item["east_m"], item["north_m"], max(30.0, footprint(h) + 20.0))
+    """Where an item stands: scene position, slope of the ground around it, and the upward normal of
+    the ground under its own footprint. The slope is the one the rules speak of, over at least 30 m.
+    The position and the normal seat the item: tipped to the ground under its footprint and just high
+    enough that no part of the footprint starts inside the ground, so that it can settle under gravity."""
+    x, _, z = ground.scene(item["east_m"], item["north_m"])
+    slope, _ = ground.plane(item["east_m"], item["north_m"], max(30.0, footprint(h) + 20.0))
+    y, normal = ground.seat(item["east_m"], item["north_m"], footprint(h), clear=not h.get("physics", {}).get("static"))
     return (x, y, z), slope, normal
 
 # ---------------------------------------------------------------- the check
@@ -231,6 +250,17 @@ def delivered(data, phase, plan, now):
             errors.append(f"{w}: data/phases.json says {d['count']}, the scene has {len(standing_now)}")
     return errors
 
+PHYSICS = read("data/physics.json")
+_TIPS = {}
+def tip_deg(hardware_id):
+    """The slope in degrees on which a model would tip over, from its mass and collision shapes; None for a fixed obstacle."""
+    if not _TIPS:
+        import check_physics
+        from build import physics
+        for record, _, solids, _ in check_physics.models():
+            _TIPS[record["id"]] = None if solids is None else physics.stability(solids, physics.mass_properties(record, solids)["com"])["tip_deg"]
+    return _TIPS.get(hardware_id)
+
 def standing(data, p, now, ground):
     """Slopes, overlaps and the separations of the rules, for the items of one phase."""
     errors, base, hardware, rules = [], data["base"], data["hardware"], data["base"]["rules"]
@@ -244,9 +274,13 @@ def standing(data, p, now, ground):
     for i in items:
         w = f"phase {p} {i['name']}"; h = hardware[i["hardware"]]
         if not ground.on_map(*at(i)): errors.append(f"{w}: off the terrain"); continue
-        _, slope, _ = stand(ground, i, h)
+        _, slope, normal = stand(ground, i, h)
         limit = rules["slope"]["max_deg"][slope_class(h)]
         if slope > limit: errors.append(f"{w}: the ground slopes {slope:.1f} degrees, more than the {limit} allowed for {slope_class(h)}")
+        tip, under = tip_deg(i["hardware"]), math.degrees(math.acos(max(-1.0, min(1.0, normal[1]))))
+        if tip is not None and under > PHYSICS["stability"]["slope_share_of_tip"] * tip:
+            errors.append(f"{w}: the ground under it slopes {under:.1f} degrees and the model would tip over at {tip:.0f}: "
+                          f"more than the share of {PHYSICS['stability']['slope_share_of_tip']} that data/physics.json allows")
         zone = base["zones"][i["zone"]]
         if math.dist(at(i), (zone["east_m"], zone["north_m"])) > zone["radius_m"]:
             errors.append(f"{w}: stands outside its zone {i['zone']}")
@@ -340,6 +374,8 @@ def self_test():
         hit = any(all(x in e for x in parts) for e in check(data, ground))
         print("PASS caught:" if hit else "FAIL missed:", what); return hit
     hab = good["base"]["zones"]["Habitation"]
+    def person_on_slope(d):
+        s, e, n = steepest(d); i = named(d, "astronaut"); i.update(east_m=e, north_m=n); d["base"]["zones"]["Habitation"]["radius_m"] = 5000
     def to_steep(d):
         s, e, n = steepest(d); i = named(d, "habitat-us"); i.update(east_m=e, north_m=n); d["base"]["zones"]["Habitation"]["radius_m"] = 5000
     def lander_at_base(d):
@@ -360,6 +396,7 @@ def self_test():
         d["base"]["phases"][0]["adds"].append(i)
     results = [
         broken("a habitat on the steepest ground nearby", to_steep, "the ground slopes"),
+        broken("an astronaut on ground they would fall over on", person_on_slope, "would tip over at"),
         broken("a crew lander 280 m from the habitats", lander_at_base, "landing place"),
         broken("the reactor 300 m from the habitats", reactor_at_base, ("reactor", " m from ", "the rule asks for")),
         broken("a reactor that people can see", reactor_in_sight, "is in sight of"),
