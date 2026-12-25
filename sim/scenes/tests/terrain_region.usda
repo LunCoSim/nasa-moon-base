@@ -1,0 +1,23 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Test: the south pole terrain matches the LOLA heights, and a shifted or mirrored map would not."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../south_pole.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/terrain_heights.rhai@
+        }
+    }
+}

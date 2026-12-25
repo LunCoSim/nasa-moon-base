@@ -97,7 +97,6 @@ A new view needs one more line in `VIEWS` at the top of `sim/scripts/panel.rhai`
 | `tools/build/panel.py` | Writes the index and the panel's own scenes; offers `program()` |
 | `ui/panel_index.json` | Generated. Do not edit |
 | `sim/scenes/panel_dev.usda` | A plain ground with seven pins, for working on the panel |
-| `sim/scenes/tests/panel_on_south_pole.usda`, `panel_on_moon.usda` | The real maps with the panel added, for trying it there |
 | `sim/scenes/tests/panel_years.usda`, `panel_unknown_site.usda` | The tests |
 
 ## For scripts and tests

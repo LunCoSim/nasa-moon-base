@@ -1,0 +1,23 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Test: the Phase 3 base holds what data/base.json lists, each item on the ground, and keeps what the phase before had."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../base_phase3.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/base_items.rhai@
+        }
+    }
+}

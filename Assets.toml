@@ -1,0 +1,110 @@
+# Moon Base Plan twin: terrain sources and how they are prepared.
+#
+# Both terrains come from NASA's Lunar Orbiter Laser Altimeter (LOLA) on the
+# Lunar Reconnaissance Orbiter: the gridded polar elevation maps of the Planetary
+# Data System (PDS) data set LRO-L-LOLA-4-GDR-V1.0, product version 2.0. Each map
+# is a square picture of heights in polar stereographic projection centred on
+# the south pole, in the Moon's mean Earth/polar axis frame (MOON_ME). A sample
+# is 16 bits; the label next to it says height in metres = sample * 0.5, above a
+# sphere of radius 1,737,400 m. Sources: data/references/terrain.json.
+#
+# LunCoSim downloads a source the first time a scene needs it (it asks first),
+# checks the sha256, and prepares the crop named under `process` into this
+# folder's `.cache/terrain/<name>/`. Nothing here is committed to the
+# repository. The scenes address a prepared terrain as `@terrain/<name>@`.
+#
+# `tools/build/sites.py` reads the crops below (centre, width, samples) to place
+# the pins and the cameras, so a crop is changed here and nowhere else.
+#
+# The crops are orthographic (`output_projection`): a flat map on the plane that
+# touches the Moon at the crop's centre, which is the frame LunCoSim's scenes
+# use (x east, z south, y up). LunCoSim bends it back onto the sphere when it
+# draws the ground.
+
+# ---------------------------------------------------------------------------
+# The whole south polar region: 400 km across, centred on the pole. It holds
+# every candidate landing region; the farthest is about 195 km from the pole.
+# ---------------------------------------------------------------------------
+[south_pole_dem]
+name = "NASA LOLA south pole elevation, 80 m per pixel (LDEM_80S_80M, 116 MB)"
+version = "2.0"
+url = "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_80s_80m.img"
+dest = "sources/lola/ldem_80s_80m.img"
+sha256 = "e6591eeea35402ca5e124ca00f5bf0774381a2d4fa919144b455d82b8ff65fdc"
+recommended = true
+
+[south_pole_dem.process]
+kind = "pipeline"
+output_root = "cache"
+output = "terrain/south_pole"
+site_id = "south_pole"
+frame = "MOON_ME"
+center_lat = -90.0
+center_lon = 0.0
+window_m = 400000.0
+target_resolution = [2001, 2001]            # one height every 200 m
+output_projection = "orthographic"
+# The reader applies the label's scale and offset, which gives the distance from
+# the Moon's centre in metres. Subtract the reference sphere to get the height.
+source_height_scale_m_per_unit = 1.0
+source_height_offset_m = -1737400.0
+
+[south_pole_dem.process.pipeline]
+artifacts = [
+  { from = "dem", source = "materials/textures/heightmap.tif", path = "materials/textures/heightmap.tif", kind = "dem", dimensions = [2001, 2001] },
+]
+
+[south_pole_dem.process.pipeline.sources.label]
+name = "Label of LDEM_80S_80M (projection, scale and units)"
+url = "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_80s_80m.lbl"
+dest = "sources/lola/ldem_80s_80m.lbl"
+sha256 = "107c7558cbf8832e4119d3c8c2b1b272623344275c85378a9b0e03c22876eb33"
+
+[[south_pole_dem.process.pipeline.steps]]
+id = "dem"
+input = "source"
+kind = "dem"
+output = "dem"
+
+# ---------------------------------------------------------------------------
+# The Shackleton Connecting Ridge, between Shackleton and de Gerlache craters:
+# 24 km across at the source's own 20 m per pixel, for the scenes of the base.
+# ---------------------------------------------------------------------------
+[ridge_dem]
+name = "NASA LOLA south pole elevation, 20 m per pixel (LDEM_875S_20M, 115 MB)"
+version = "2.0"
+url = "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_875s_20m.img"
+dest = "sources/lola/ldem_875s_20m.img"
+sha256 = "dc16bba853b22fa29e26dc26b411acc180de70478578b2c75c8e6f253f56a9d9"
+recommended = true
+
+[ridge_dem.process]
+kind = "pipeline"
+output_root = "cache"
+output = "terrain/ridge"
+site_id = "shackleton_connecting_ridge"
+frame = "MOON_ME"
+center_lat = -89.54
+center_lon = -149.87
+window_m = 24000.0
+target_resolution = [1201, 1201]            # one height every 20 m
+output_projection = "orthographic"
+source_height_scale_m_per_unit = 1.0
+source_height_offset_m = -1737400.0
+
+[ridge_dem.process.pipeline]
+artifacts = [
+  { from = "dem", source = "materials/textures/heightmap.tif", path = "materials/textures/heightmap.tif", kind = "dem", dimensions = [1201, 1201] },
+]
+
+[ridge_dem.process.pipeline.sources.label]
+name = "Label of LDEM_875S_20M (projection, scale and units)"
+url = "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_875s_20m.lbl"
+dest = "sources/lola/ldem_875s_20m.lbl"
+sha256 = "b9973d9566090555a566537e0f86ee9e959138cc42504228bab7515b7d3e6b0f"
+
+[[ridge_dem.process.pipeline.steps]]
+id = "dem"
+input = "source"
+kind = "dem"
+output = "dem"

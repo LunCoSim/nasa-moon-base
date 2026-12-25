@@ -9,6 +9,11 @@ runtime_ui = "ui/runtime_surfaces.json"
 default_scene = "sim/scenes/south_pole.usda"
 scenes = ["sim/scenes/*.usda", "sim/scenes/tests/*.usda"]
 
+[sysml]
+root = "requirements/moon_base.sysml"
+paths = ["requirements"]
+
+# `luncosim test-twin --twin .` runs every case in its own process.
 [verification]
 
 [[verification.cases]]
@@ -34,3 +39,63 @@ name = "MoonBasePlan::HardwareSizeFaultsFound"
 scene = "sim/scenes/tests/hardware_sizes_broken.usda"
 script = "sim/scripts/tests/hardware_sizes.rhai"
 verdict_channel = "HARDWARE_SIZES"
+
+[[verification.cases]]
+name = "MoonBasePlan::BasePhase1Items"
+scene = "sim/scenes/tests/base_phase1.usda"
+script = "sim/scripts/tests/base_items.rhai"
+verdict_channel = "BASE_ITEMS"
+
+[[verification.cases]]
+name = "MoonBasePlan::BasePhase2Items"
+scene = "sim/scenes/tests/base_phase2.usda"
+script = "sim/scripts/tests/base_items.rhai"
+verdict_channel = "BASE_ITEMS"
+
+[[verification.cases]]
+name = "MoonBasePlan::BasePhase3Items"
+scene = "sim/scenes/tests/base_phase3.usda"
+script = "sim/scripts/tests/base_items.rhai"
+verdict_channel = "BASE_ITEMS"
+
+[[verification.cases]]
+name = "MoonBasePlan::BaseFloatingItemFound"
+scene = "sim/scenes/tests/base_floating.usda"
+script = "sim/scripts/tests/base_items.rhai"
+verdict_channel = "BASE_ITEMS"
+
+[[verification.cases]]
+name = "MoonBasePlan::BaseMissingItemFound"
+scene = "sim/scenes/tests/base_missing.usda"
+script = "sim/scripts/tests/base_items.rhai"
+verdict_channel = "BASE_ITEMS"
+
+[[verification.cases]]
+name = "MoonBasePlan::TerrainRegionMatchesLola"
+scene = "sim/scenes/tests/terrain_region.usda"
+script = "sim/scripts/tests/terrain_heights.rhai"
+verdict_channel = "TERRAIN_HEIGHTS"
+
+[[verification.cases]]
+name = "MoonBasePlan::TerrainRidgeMatchesLola"
+scene = "sim/scenes/tests/terrain_ridge.usda"
+script = "sim/scripts/tests/terrain_heights.rhai"
+verdict_channel = "TERRAIN_HEIGHTS"
+
+[[verification.cases]]
+name = "MoonBasePlan::PinsOnSouthPole"
+scene = "sim/scenes/tests/terrain_pins.usda"
+script = "sim/scripts/tests/terrain_pins.rhai"
+verdict_channel = "TERRAIN_PINS"
+
+[[verification.cases]]
+name = "MoonBasePlan::PinsOnMoon"
+scene = "sim/scenes/tests/terrain_pins_moon.usda"
+script = "sim/scripts/tests/terrain_pins.rhai"
+verdict_channel = "TERRAIN_PINS"
+
+[[verification.cases]]
+name = "MoonBasePlan::PinFaultsFound"
+scene = "sim/scenes/tests/terrain_pins_broken.usda"
+script = "sim/scripts/tests/terrain_pins.rhai"
+verdict_channel = "TERRAIN_PINS"

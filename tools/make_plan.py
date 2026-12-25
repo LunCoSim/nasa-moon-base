@@ -75,4 +75,21 @@ if __name__ == "__main__":
         out.append(f"| {cell(h['name'])} | {cell(', '.join(agencies[m]['name'] for m in makers if m))} | {h['height_m']} | {h['width_m']} × {h['length_m']} | {h['mass_kg'] or 'not published'} | {cell(', '.join(h.get('assumed') or []) or 'nothing')} | {src(h)} |")
     out.append("")
     (ROOT / "docs" / "PLAN.md").write_text("\n".join(out))
+    # The short form of the same tables, between two markers of README.md.
+    short = ["| | " + " | ".join(f"Phase {p['id']}: {p['name']}" for p in phases) + " |", "|---|" + "---|" * len(phases)]
+    def srow(label, f): short.append(f"| {label} | " + " | ".join(cell(f(p)) for p in phases) + " |")
+    srow("Years", lambda p: f"{p['from']} to {p['to']}")
+    srow("Launches / landings", lambda p: f"{p['launches']} / {p['landings']}")
+    srow("To the surface", lambda p: f"about {p['payload_to_surface_kg'] // 1000} t")
+    srow("Crew", lambda p: p["crew"])
+    srow("Goal", lambda p: p["goal"])
+    short += ["", "### Who goes where", "", "Status on 25 December 2026. \"No site published\" is the truth for most missions after 2028;",
+              "the full tables with crews, payloads and sources are in [docs/PLAN.md](docs/PLAN.md).", "",
+              "| Year | Mission | Who | Where | Status |", "|---|---|---|---|---|"]
+    for m in sorted((x for x in missions if x["year"]), key=lambda x: x["year"]):
+        where = sites[m["site"]]["name"] if m["site"] else m["region"]
+        short.append(f"| {m['year']} | {cell(m['name'])} | {cell(', '.join(agencies[a]['name'] for a in m['who']))} | {cell(where)} | {m['status']} |")
+    readme = ROOT / "README.md"; text = readme.read_text(); a, b = "<!-- plan:start -->", "<!-- plan:end -->"
+    if a in text and b in text:
+        readme.write_text(text[:text.index(a) + len(a)] + "\n" + "\n".join(short) + "\n" + text[text.index(b):])
     print("docs/PLAN.md:", len(out), "lines")

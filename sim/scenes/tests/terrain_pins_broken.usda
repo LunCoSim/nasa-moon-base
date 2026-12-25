@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Negative test: one pin is moved and one is missing; the pin check must name exactly these two."
+    metersPerUnit = 1.0
+    upAxis = "Y"
+)
+
+def Xform "World" (
+    prepend references = @../south_pole.usda@
+)
+{
+    def Scope "Verification"
+    {
+        def Scope "Observer" (
+            prepend apiSchemas = ["LunCoProgramAPI"]
+        )
+        {
+            uniform token info:implementationSource = "sourceAsset"
+            uniform asset info:sourceAsset = @../../scripts/tests/terrain_pins.rhai@
+        }
+        def Scope "ExpectFaults"
+        {
+        }
+    }
+    over "Pins"
+    {
+        over "mons_malapert"
+        {
+            double3 xformOp:translate = (16450.40173, 638.85975, -121748.14604)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "nobile_rim_1" (
+            active = false
+        )
+        {
+        }
+    }
+}

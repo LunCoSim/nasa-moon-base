@@ -190,11 +190,6 @@ def observer(layer_path, script):
     return prim("Scope", "Verification", prim("Scope", "Observer", 'uniform token info:implementationSource = "sourceAsset"\n'
         f"uniform asset info:sourceAsset = @{up}sim/scripts/tests/{script}.rhai@\n", ["LunCoProgramAPI"]))
 
-def on_scene(layer_path, scene, doc):
-    """A scene of another builder with the panel added to it, for trying the panel on the real maps."""
-    up = "../" * (len(Path(layer_path).parts) - 1)
-    return layer("World", prim("Xform", "World", program(layer_path, **scene_view(scene)), refs=f"@{up}{scene}@</World>"), doc)
-
 BAD_DATA = "sim/scenes/tests/panel_bad_missions.json"
 
 def bad_missions():
@@ -207,8 +202,6 @@ LAYERS = {
     "sim/scenes/panel_dev.usda": lambda: plain_scene("sim/scenes/panel_dev.usda", "A plain ground with seven pins, for working on the panel without the maps."),
     "sim/scenes/tests/panel_years.usda": lambda: plain_scene("sim/scenes/tests/panel_years.usda", "Test: choosing a year lists that year's missions and hides the pins of later years.", observer("sim/scenes/tests/panel_years.usda", "panel_years")),
     "sim/scenes/tests/panel_unknown_site.usda": lambda: plain_scene("sim/scenes/tests/panel_unknown_site.usda", "Test: a mission whose site is in no file is reported.", observer("sim/scenes/tests/panel_unknown_site.usda", "panel_unknown_site"), test_missions=True),
-    "sim/scenes/tests/panel_on_south_pole.usda": lambda: on_scene("sim/scenes/tests/panel_on_south_pole.usda", "sim/scenes/south_pole.usda", "The south pole map with the panel added, for trying the panel on the real pins."),
-    "sim/scenes/tests/panel_on_moon.usda": lambda: on_scene("sim/scenes/tests/panel_on_moon.usda", "sim/scenes/moon.usda", "The whole Moon with the panel added, for trying the panel on the real pins."),
 }
 FILES = {INDEX: index_text, BAD_DATA: bad_missions}
 

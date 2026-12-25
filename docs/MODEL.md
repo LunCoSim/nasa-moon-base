@@ -36,8 +36,11 @@ changes every few months.
 | A mission aimed at a mountain or crater is pinned at the feature's catalogue centre | No target is published. The site's `position` says `feature` | `data/sites.json` |
 | A mission with no published place has no pin | It is listed with its region in words ("Lunar south pole; no site published") | `data/missions.json`, `site` null |
 | A mission's `year` is the earliest year its sources give | Dates slip; the note of each mission gives the range | `data/missions.json` |
-| The layout of the base and the number of each item where NASA gives none | NASA has published lists of what each phase delivers, not a site plan | The base scenes; listed below when built |
+| The layout of the base: five zones (habitation at the pin, scouting, power, landing zone, reactor), every position, and the number of each item where NASA gives none | NASA has published lists of what each phase delivers, not a site plan. The distances between zones follow published rules (landings and the reactor at least 1 km from where people live); the rules, their sources and the 17 assumptions are in [BASE.md](BASE.md) | `data/base.json`, each item's `assumed` |
 | Hardware shapes | Built from published sizes and pictures. Only four surface pieces (CLV-1, the pressurised rover, MoonFall, VIPER) have all three sizes from a source; for the rest at least one size is read off pictures. The scale of Lanyue, the Chang'e-7 lander and Nova-D is a guess: no size is published. PROMISE uses the size of the Curiosity rover; the US habitat, the landing pad, the cargo container and the utility vehicle have no chosen design and are generic. What is assumed is named per piece in the hardware table of [PLAN.md](PLAN.md) | `data/hardware/*.json`, field `assumed` |
+| The date of the maps (24 October 2027) and of the base scenes (1 November 2027) | NASA gives no landing day. Both are moments of polar summer when the Sun, 1.5 degrees above the horizon, lights the places shown | `data/terrain.json`, `data/base.json`, `epoch` |
+| How the scenes look: exposure, a faint light in the shadows, the size and colour of pins, the rings round craters, camera places | Choices for a readable picture. The real Moon has no fill light and its craters are not round | `data/terrain.json`; [TERRAIN.md](TERRAIN.md) |
+| Pins on the whole Moon stand on a smooth sphere | The globe has no relief; a site can be a few kilometres higher or lower | `sim/scenes/moon.usda` |
 
 ## Where sources disagree
 
@@ -59,9 +62,11 @@ changes every few months.
 
 - Orbiters and relay satellites, except where they share a landing mission.
 - Launch vehicles and the journey: the twin starts on the surface.
+- Most of the plan's 73 landings: the base scenes show five landers (the first cargo lander, a crew lander of each provider, and in Phase 3 two cargo landers on pads). Landers and rovers that go to another place are on the map, not at the base.
 - Physics. Nothing drives, flies or generates power; the models stand where the
   plan puts them. LunCoSim can do those things and a later version may.
 - Interiors, cables, regolith berms as built, dust.
+- Ground detail below the maps' spacing (200 m on the south pole map, 20 m on the ridge): rocks, small craters, a colour map.
 - Anything after 2036.
 
 ## Not checked

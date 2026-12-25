@@ -1,0 +1,58 @@
+{
+ "nasa-mobility-drivers-2024": {
+  "title": "Lunar Mobility Drivers and Needs (2024 Moon to Mars Architecture white paper)",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/wp-content/uploads/2024/06/acr24-lunar-mobility-drivers-and-needs.pdf",
+  "date": "2024-06",
+  "read": "2026-12-25",
+  "used_for": "Cargo is moved away from where it lands: tens of metres because of a lander's shadow, more than 1,000 m because of the soil a lander's exhaust throws, up to 5,000 m to gather things in a good habitation zone. Things that need much energy go to higher ground and ridge tops; the way from landing zones to habitation zones can slope up to 20 degrees"
+ },
+ "nasa-lunar-site-selection": {
+  "title": "Lunar Site Selection (Moon to Mars Architecture white paper)",
+  "publisher": "NASA",
+  "url": "https://ntrs.nasa.gov/api/citations/20230016267/downloads/Lunar%20Site%20Selection.pdf",
+  "date": "2022 (NASA Technical Reports Server record 20230016267)",
+  "read": "2026-12-25",
+  "used_for": "That hardware left on the surface is an obstacle to later landings, that later landings must allow for the soil their exhaust throws, and that hardware can block the Sun for hardware placed before it"
+ },
+ "ksc-landing-pad-criteria-2020": {
+  "title": "Lunar Landing and Launch Pad Construction - Concepts and Criteria (abstract)",
+  "publisher": "N. Gelino, R. Mueller, R. Moses, J. Mantovani, P. Metzger and B. Buckles, NASA Kennedy Space Center; Lunar Surface Innovation Consortium fall meeting 2020",
+  "url": "https://ntrs.nasa.gov/citations/20205007522",
+  "date": "2020-10-14",
+  "read": "2026-12-25",
+  "used_for": "That soil blown away by a lander's engines travels at more than 2,000 m/s for kilometres and endangers what stands around (only the abstract was read)"
+ },
+ "ksc-innovation-park-site-plan": {
+  "title": "Lunar Innovation Park - Site Plan and Bulk Regolith Feature Design (slides)",
+  "publisher": "N. Gelino, NASA Kennedy Space Center; ASCE Earth and Space 2026",
+  "url": "https://ntrs.nasa.gov/citations/20260002816",
+  "date": "2026-04",
+  "read": "2026-12-25",
+  "used_for": "That no safe standoff distance has been defined for the various landers, that distance lowers the risk, and that berms 2.5 m high shield what stands near a landing place"
+ },
+ "nets-fsp-dose-2026": {
+  "title": "Lunar Nuclear Reactor Neutron Fluence and Gamma Dose Estimates",
+  "publisher": "B. Wilson (Oak Ridge National Laboratory), A. Levinsky, R. Johns (Los Alamos National Laboratory) and T. Steiner (NASA Glenn); Nuclear and Emerging Technologies for Space 2026",
+  "url": "https://ntrs.nasa.gov/citations/20260002525",
+  "date": "2026-04",
+  "read": "2026-12-25",
+  "used_for": "The design target for a lunar reactor: 5 rem a year at 1 km in the shadow of its shield, 50 rem a year at 1 km outside it; most of the shield faces the habitat"
+ },
+ "nets-fsp-terrain-2026": {
+  "title": "Impact of Terrain on Doses for Fission Surface Power",
+  "publisher": "A. Levinsky and others (Los Alamos National Laboratory, NASA Glenn, Oak Ridge National Laboratory, Lockheed Martin, Idaho National Laboratory); Nuclear and Emerging Technologies for Space 2026",
+  "url": "https://ntrs.nasa.gov/citations/20260002517",
+  "date": "2026-04",
+  "read": "2026-12-25",
+  "used_for": "The habitat 1,000 m from the reactor; a hill or hollow of 3 m between them is enough to cut the direct line of sight and makes the dose in the habitat negligible; the Connecting Ridge is one proposed place for the reactor; its landing site may slope at most 18 degrees"
+ },
+ "aerospace-america-the-choice": {
+  "title": "The choice",
+  "publisher": "Jon Kelvey, Aerospace America (AIAA)",
+  "url": "https://aerospaceamerica.aiaa.org/features/the-choice/",
+  "date": "2022-09-30",
+  "read": "2026-12-25",
+  "used_for": "That NASA requires the Starship crew lander to land at no more than 8 degrees from vertical"
+ }
+}

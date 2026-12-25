@@ -1,0 +1,26 @@
+{
+  "lola-ldem-80s-80m": {
+    "title": "LOLA gridded elevation of the lunar south pole, 80 to 90 degrees south, 80 m per pixel (LDEM_80S_80M, version 2.0)",
+    "publisher": "NASA Goddard Space Flight Center, LOLA team; NASA Planetary Data System, Geosciences Node",
+    "url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_80s_80m.lbl",
+    "date": "2017-06-15",
+    "read": "2026-12-25",
+    "used_for": "Heights of the 400 km terrain around the south pole. The label gives the projection (polar stereographic, 80 m per pixel), the reference sphere of 1737.4 km that the heights are measured from, and how a stored number becomes a height in metres (multiply by 0.5). The data file is next to the label: ldem_80s_80m.img."
+  },
+  "lola-ldem-875s-20m": {
+    "title": "LOLA gridded elevation of the lunar south pole, 87.5 to 90 degrees south, 20 m per pixel (LDEM_875S_20M, version 2.0)",
+    "publisher": "NASA Goddard Space Flight Center, LOLA team; NASA Planetary Data System, Geosciences Node",
+    "url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_875s_20m.lbl",
+    "date": "2017-06-15",
+    "read": "2026-12-25",
+    "used_for": "Heights of the detailed 24 km terrain of the Shackleton Connecting Ridge, at 20 m per pixel. Same projection, reference sphere and scaling as the 80 m product. The data file is next to the label: ldem_875s_20m.img."
+  },
+  "luncosim-ephemeris": {
+    "title": "LunCoSim, crate lunco-celestial-ephemeris: positions of the Sun, Earth and Moon (VSOP2013 and ELP/MPP02 series)",
+    "publisher": "LunCo",
+    "url": "https://github.com/LunCoSim/lunco-sim/tree/main/crates/lunco-celestial-ephemeris",
+    "date": "2026-12-24",
+    "read": "2026-12-25",
+    "used_for": "Where the Sun stands at the south pole on the twin's date: its height above the horizon and its direction were read from the running simulator, which computes them with these series. Used to pick a date with the Connecting Ridge in sunlight."
+  }
+}

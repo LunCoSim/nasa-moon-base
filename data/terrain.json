@@ -1,0 +1,161 @@
+{
+  "_note": "Settings of the terrain scenes: the date, the look, the cameras, the pin sizes and the test points. tools/build/sites.py and the terrain tests read them. Sizes are metres. The heights under `heights` are written by `python3 -m build.sites heights` (run in tools/) from the raw LOLA files; do not edit them by hand.",
+  "moon": {
+    "naif_id": 301,
+    "radius_m": 1737400.0,
+    "note": "The Moon's number in LunCoSim's ephemeris, and the radius of the sphere the LOLA heights are measured from (A_AXIS_RADIUS and OFFSET of the label). LunCoSim's Moon has the same radius.",
+    "sources": [
+      "lola-ldem-80s-80m"
+    ]
+  },
+  "epoch": {
+    "jd_tdb": 2461702.5,
+    "calendar": "2027-10-24 00:00 (Barycentric Dynamical Time, about 69 s ahead of UTC)",
+    "sun_elevation_at_pole_deg": 1.5,
+    "sun_azimuth_at_pole_deg": 253.0,
+    "why": "Southern summer at the lunar south pole in the year of the plan's first Moon Base landing. The Sun stands 1.5 degrees above the horizon at the pole, to the west-south-west (azimuth 253 degrees, counted from the direction of longitude 0 towards longitude 90 east), so the crest of the Connecting Ridge is in sunlight. Elevation and azimuth were read from LunCoSim's own ephemeris.",
+    "sources": [
+      "luncosim-ephemeris"
+    ]
+  },
+  "look": {
+    "pole": {
+      "exposure_ev100": 12.6,
+      "shadow_fill": 2500.0
+    },
+    "moon": {
+      "exposure_ev100": 13.8,
+      "shadow_fill": 1200.0
+    }
+  },
+  "cameras": {
+    "overview": {
+      "height_m": 500000.0
+    },
+    "ridge": {
+      "look_from": "shackleton-connecting-ridge",
+      "look_at": "shackleton-crater",
+      "distance_m": 46000.0,
+      "height_m": 26000.0,
+      "focal_mm": 24.0
+    },
+    "ridge_detail": {
+      "east_m": 9000.0,
+      "south_m": 6000.0,
+      "height_m": 4500.0
+    },
+    "moon_centre": {
+      "lat": 0.0,
+      "lon": 0.0
+    },
+    "near_side": {
+      "lat": 0.0,
+      "lon": 0.0,
+      "height_m": 7000000.0,
+      "focal_mm": 32.0
+    },
+    "south_pole": {
+      "lat": -90.0,
+      "lon": 0.0,
+      "height_m": 5000000.0,
+      "focal_mm": 24.0
+    },
+    "south_pole_region": {
+      "lat": -62.0,
+      "lon": 0.0,
+      "height_m": 1500000.0,
+      "look_lat": -86.0,
+      "look_lon": 0.0,
+      "focal_mm": 24.0
+    }
+  },
+  "pins": {
+    "south_pole": {
+      "height_m": 9000.0,
+      "head_radius_m": 2400.0,
+      "glow": 0.35,
+      "label_range_m": 6000000.0,
+      "ring_width_m": 500.0,
+      "ring_lift_m": 300.0,
+      "edge_margin_m": 2000.0
+    },
+    "ridge": {
+      "height_m": 900.0,
+      "head_radius_m": 160.0,
+      "glow": 0.35,
+      "label_range_m": 400000.0,
+      "ring_width_m": 60.0,
+      "ring_lift_m": 40.0
+    },
+    "moon": {
+      "height_m": 110000.0,
+      "head_radius_m": 30000.0,
+      "glow": 0.35,
+      "label_range_m": 100000000.0,
+      "ring_width_m": 6000.0,
+      "ring_lift_m": 3000.0
+    }
+  },
+  "tests": {
+    "tolerance_m": {
+      "south_pole_dem": 15.0,
+      "ridge_dem": 3.0
+    },
+    "pin_tolerance_m": 30.0,
+    "shift_m": 6000.0,
+    "broken_pins": {
+      "moved": "mons-malapert",
+      "moved_east_m": 20000.0,
+      "missing": "nobile-rim-1"
+    }
+  },
+  "heights": [
+    {"site": "shackleton-connecting-ridge", "lat": -89.421, "lon": -149.472, "lola_m": {"south_pole_dem": 1560.8, "ridge_dem": 1560.03}, "sources": ["lola-ldem-80s-80m", "lola-ldem-875s-20m"]},
+    {"site": "connecting-ridge-lupex", "lat": -89.45, "lon": -137.15, "lola_m": {"south_pole_dem": 1954.44, "ridge_dem": 1956.5}, "sources": ["lola-ldem-80s-80m", "lola-ldem-875s-20m"]},
+    {"site": "connecting-ridge-rim", "lat": -89.684, "lon": -163.261, "lola_m": {"south_pole_dem": 1724.45, "ridge_dem": 1726.97}, "sources": ["lola-ldem-80s-80m", "lola-ldem-875s-20m"]},
+    {"site": "shackleton-crater", "lat": -89.67, "lon": 129.78, "lola_m": {"south_pole_dem": -2788.46}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "de-gerlache-crater", "lat": -88.48, "lon": -88.34, "lola_m": {"south_pole_dem": -1222.76}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "haworth-crater", "lat": -87.45, "lon": -5.17, "lola_m": {"south_pole_dem": -3312.55}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "shoemaker-crater", "lat": -88.14, "lon": 45.91, "lola_m": {"south_pole_dem": -3930.68}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "faustini-crater", "lat": -87.18, "lon": 84.31, "lola_m": {"south_pole_dem": -2757.63}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "nobile-crater", "lat": -85.28, "lon": 53.27, "lola_m": {"south_pole_dem": 915.7}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "cabeus-crater", "lat": -85.33, "lon": -42.13, "lola_m": {"south_pole_dem": -3735.52}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "mons-mouton", "lat": -84.6, "lon": 31.0, "lola_m": {"south_pole_dem": 5039.63}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "mons-malapert", "lat": -85.98, "lon": -1.67, "lola_m": {"south_pole_dem": 4919.83}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "haworth-rim-ipex", "lat": -86.8, "lon": -4.0, "lola_m": {"south_pole_dem": -632.15}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "peak-near-cabeus-b", "lat": -83.59, "lon": -68.46, "lola_m": {"south_pole_dem": 4583.5}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "haworth-region", "lat": -86.77, "lon": -20.59, "lola_m": {"south_pole_dem": 1899.94}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "malapert-massif", "lat": -85.99, "lon": 0.25, "lola_m": {"south_pole_dem": 4857.18}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "mons-mouton-plateau", "lat": -84.28, "lon": 29.92, "lola_m": {"south_pole_dem": 5340.28}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "mons-mouton-region", "lat": -85.48, "lon": 31.4, "lola_m": {"south_pole_dem": 6302.0}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "nobile-rim-1", "lat": -85.54, "lon": 37.59, "lola_m": {"south_pole_dem": 6123.68}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "nobile-rim-2", "lat": -84.04, "lon": 59.29, "lola_m": {"south_pole_dem": 1401.12}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "de-gerlache-rim-2", "lat": -88.31, "lon": -62.1, "lola_m": {"south_pole_dem": 278.08}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "slater-plain", "lat": -87.22, "lon": 127.31, "lola_m": {"south_pole_dem": 500.6}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "im-2-landing", "lat": -84.7906, "lon": 29.1957, "lola_m": {"south_pole_dem": 5321.13}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "change-7-site", "lat": -88.8, "lon": 123.4, "lola_m": {"south_pole_dem": 1631.75}, "sources": ["lola-ldem-80s-80m"]},
+    {"site": "chandrayaan-4-mm4", "lat": -84.289, "lon": 32.808, "lola_m": {"south_pole_dem": 5345.23}, "sources": ["lola-ldem-80s-80m"]}
+  ],
+  "terrains": {
+    "south_pole_dem": {
+      "lat": -90.0,
+      "lon": 0.0,
+      "width_m": 400000.0,
+      "spacing_m": 200.0,
+      "datum_m": -1956.103,
+      "sources": [
+        "lola-ldem-80s-80m"
+      ]
+    },
+    "ridge_dem": {
+      "lat": -89.54,
+      "lon": -149.87,
+      "width_m": 24000.0,
+      "spacing_m": 20.0,
+      "datum_m": -168.142,
+      "sources": [
+        "lola-ldem-875s-20m"
+      ]
+    }
+  }
+}
