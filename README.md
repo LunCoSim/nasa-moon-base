@@ -37,17 +37,23 @@ do, from the same row of buttons). All vehicles
 steer like a tank. Level ground at the pole looks speckled: LunCoSim adds
 that ground detail itself.
 
-In a window the **Hardware** button sometimes fails: LunCoSim says "The
-simulation stopped ... hardware.usda could not be prepared" and stays in the
-scene it was in. In 46 tries from other scenes it failed 27 times, mostly
-whole sessions at a time; version 0.3.0 does it too (2 of 8), and without a
-window it never happened (5 of 5 opened). The cause is not found and LunCoSim's message does not give
-it. If it happens, close LunCoSim and open that scene by itself, which worked
-every time:
+**If a scene button stops working.** LunCoSim keeps the scenes you had open
+in `.lunco/workspace.json` in the twin's folder. With the version tested, the
+second session in a window writes each opened scene into that file twice, and
+from the third session on a button for such a scene fails: LunCoSim says "The
+simulation stopped ... could not be prepared" and stays in the scene it was
+in. Close LunCoSim, delete the file and start again:
 
 ```sh
-luncosim --scene nasa-moon-base/sim/scenes/hardware.usda
+rm nasa-moon-base/.lunco/workspace.json
 ```
+
+The file holds LunCoSim's saved window layout and open scenes, nothing of the
+twin. Measured in a window, over the API: started without the file, 18 of 18
+scene switches worked in six sessions. Keeping the file, the first two
+sessions worked, and in the seven after them 17 of 23 switches failed, the
+Hardware view 12 of 12. Without a window it never happened. The sessions were
+ended with `kill`; closing the window was not tried.
 
 ## The facts
 
