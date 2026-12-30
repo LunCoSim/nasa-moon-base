@@ -16,7 +16,7 @@ pin sizes, test points) are in `data/terrain.json`; its sources are in
 | `sim/scenes/moon.usda` | The Moon as a globe with all 37 pins. |
 | `sim/scenes/tests/terrain_ridge.usda` | The Shackleton Connecting Ridge in detail, with its three pins. |
 
-![The south pole from above](../media/south_pole.jpg)
+![The south pole from above](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole.jpg)
 
 ## Where the ground comes from
 
@@ -101,10 +101,10 @@ was added to the two scenes. Two things differ when the panel runs:
   Shackleton looks lit). The Sun is in the same place; only the shadows are
   missing. The cause is not found yet. The ridge test scene, which has no
   panel, keeps its shadows.
-  In a window the scene with the panel has its shadows (`media/south_pole_window.jpg`),
+  In a window the scene with the panel has its shadows ([`south_pole_window.jpg`](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole_window.jpg)),
   so this concerns only pictures taken without a window.
 
-![Shackleton crater and the Connecting Ridge](../media/south_pole_ridge.jpg)
+![Shackleton crater and the Connecting Ridge](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole_ridge.jpg)
 
 - **Shadows are real.** On this date the Sun is 1.5° above the horizon at the
   pole. The floors of Shackleton, Haworth, Shoemaker and Faustini are in
@@ -166,10 +166,10 @@ in that scene. To print it: `cd tools && python3 -m build.sites legend`.
 Each pin has a child prim `Label` with LunCoSim's `LunCoBillboardAPI`
 (`lunco:billboard:text` is the site's name). LunCoSim draws these as text on
 the screen, on top of the 3D view, in its normal window: see
-`media/panel_moon.jpg`, taken in a window on the Moon scene. They are **not**
+[`panel_moon.jpg`](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_moon.jpg), taken in a window on the Moon scene. They are **not**
 drawn in pictures taken without a window (`--offscreen`), so the four pictures
 on this page have no names. The names on the south pole scene use the same
-prims: see `media/south_pole_window.jpg`, the scene as it opens in a window from a fresh
+prims: see [`south_pole_window.jpg`](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole_window.jpg), the scene as it opens in a window from a fresh
 clone, with the names, the panel and the cast shadows.
 
 Both map scenes also run the twin's panel (the prim `/World/Panel`, see
@@ -190,8 +190,8 @@ pin by its path.
 
 Switch with the command `SetActiveCamera {"name": "Overview"}`.
 
-![The near side of the Moon](../media/moon.jpg)
-![The south pole region from orbit](../media/moon_south_pole.jpg)
+![The near side of the Moon](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/moon.jpg)
+![The south pole region from orbit](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/moon_south_pole.jpg)
 
 ## Building on the ground
 

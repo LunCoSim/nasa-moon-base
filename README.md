@@ -7,7 +7,7 @@ landing site pinned with who goes there and when, the base as it grows through
 the plan's three phases, and a model of each piece of hardware. Every fact names
 its source, and those from the volume their page.
 
-![The south pole with the sites pinned and the panel listing the missions up to 2028](media/panel.jpg)
+![The south pole with the sites pinned and the panel listing the missions up to 2028](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel.jpg)
 
 ## The first minutes
 
@@ -27,7 +27,7 @@ Once the twin is open ([Open it](#open-it) below says how):
 
 | The Drive view | At the wheel of the Pegasus terrain vehicle |
 |---|---|
-| ![The eight vehicles in the Drive view](media/drive_yard.jpg) | ![The panel with a button for each vehicle, and the view from behind the one that is driven](media/panel_drive.jpg) |
+| ![The eight vehicles in the Drive view](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/drive_yard.jpg) | ![The panel with a button for each vehicle, and the view from behind the one that is driven](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_drive.jpg) |
 
 Known limits, said plainly: in the Drive view the parked vehicles other than
 the small excavator drift, up to 60 cm a minute, because LunCoSim's parking
@@ -99,16 +99,16 @@ at the top.
 
 | Phase 1, to 2029 | Phase 2, to 2032 | Phase 3, to 2036 |
 |---|---|---|
-| ![Phase 1](media/base_phase1_habitation.jpg) | ![Phase 2](media/base_phase2_habitation.jpg) | ![Phase 3](media/base_phase3_habitation.jpg) |
+| ![Phase 1](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase1_habitation.jpg) | ![Phase 2](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase2_habitation.jpg) | ![Phase 3](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_habitation.jpg) |
 | A cargo lander, rovers, drones, two terrain vehicles and the first crew | Pressurised rover, supply pallets, solar towers, a reactor, a radio tower, landing pads, excavators; two remote regions with their own power | Habitats, pressurised supply containers, a second reactor, four people all year; heavy cargo landers parked beyond 2 km; four remote regions |
 
 | The whole base in Phase 3, from 14.5 km up | The cargo field | A remote region |
 |---|---|---|
-| ![The central region and the four remote regions](media/base_phase3_regions.jpg) | ![Two heavy cargo landers 2.9 km from the base](media/base_phase3_cargo_field.jpg) | ![A cargo lander, a terrain vehicle and a solar tower on the ridge top](media/base_phase2_ridge_top.jpg) |
+| ![The central region and the four remote regions](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_regions.jpg) | ![Two heavy cargo landers 2.9 km from the base](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_cargo_field.jpg) | ![A cargo lander, a terrain vehicle and a solar tower on the ridge top](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase2_ridge_top.jpg) |
 
 | The habitats and the pressurised rover | The crew at the terrain vehicles | From the north |
 |---|---|---|
-| ![Two habitats, supply containers and the pressurised rover in Phase 3](media/base_phase3_habitats.jpg) | ![Two astronauts, the terrain vehicles and the first lander](media/base_phase3_crew.jpg) | ![The habitats with the radio tower and the solar towers behind](media/base_phase3_from_north.jpg) |
+| ![Two habitats, supply containers and the pressurised rover in Phase 3](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_habitats.jpg) | ![Two astronauts, the terrain vehicles and the first lander](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_crew.jpg) | ![The habitats with the radio tower and the solar towers behind](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/base_phase3_from_north.jpg) |
 
 The layout is the study's: NASA has published what each phase brings, the
 distances to keep and notional layouts, not a site plan. The twin keeps NASA's
@@ -118,9 +118,9 @@ The rules and their sources are in [docs/BASE.md](docs/BASE.md).
 
 ### The hardware
 
-![All hardware at true scale](media/hardware-rovers.jpg)
+![All hardware at true scale](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/hardware-rovers.jpg)
 
-![The landers at true scale, from Starship to the small cargo landers](media/landers_lineup.jpg)
+![The landers at true scale, from Starship to the small cargo landers](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/landers_lineup.jpg)
 
 Sizes come from published figures; what no source gives is marked as assumed,
 piece by piece, in the hardware table of [docs/PLAN.md](docs/PLAN.md).
@@ -129,7 +129,7 @@ piece by piece, in the hardware table of [docs/PLAN.md](docs/PLAN.md).
 
 | The south pole | The whole Moon |
 |---|---|
-| ![South pole](media/south_pole.jpg) | ![Whole Moon](media/panel_moon.jpg) |
+| ![South pole](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole.jpg) | ![Whole Moon](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_moon.jpg) |
 
 ## The plan
 
@@ -234,7 +234,7 @@ scene stays on "Scene loading" and the status line says "Scene data required".
 The same can be done by hand in **Settings > Data & libraries**: download the
 two entries named "NASA LOLA south pole elevation".
 
-![The twin as it opens: the south pole, the pins with their names, and the panel on 2026](media/south_pole_window.jpg)
+![The twin as it opens: the south pole, the pins with their names, and the panel on 2026](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/south_pole_window.jpg)
 
 Tested with `luncosim 0.6.0-dev (a1b0458b)` on Linux, from a fresh clone:
 `tools/get_terrain.sh` prepares the terrain in under a minute, `tools/test.sh`

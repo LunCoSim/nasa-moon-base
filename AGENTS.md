@@ -32,4 +32,6 @@ runbook for each kind of work.
 - Run `tools/test.sh` before every commit.
 - Look at a picture after every visible change: a headless check does not show
   that a scene looks right.
+- No films, takes, pictures or sound in this repository. Films are made in
+  [LunCoSim/lunco-video](https://github.com/LunCoSim/lunco-video); a picture in the docs is a link.
 - If LunCoSim lacks something, file it there instead of working around it here.

@@ -223,6 +223,7 @@ behind them, so the hardware itself is lit.
 
 ## The pictures
 
+The pictures are not in the current files but in the history: [media/ at commit f9a2d18](https://github.com/LunCoSim/nasa-moon-base/tree/f9a2d188b4f58f07358526d5c20d037e22179f38/media).
 `media/base_phase<N>.jpg` is the Overview camera, 1.9 km west of the base and
 950 m up. `media/base_phase<N>_ground.jpg` is the Ground camera, a person's view
 from the south edge of the habitation zone. `media/base_phase<N>_habitation.jpg`

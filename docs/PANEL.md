@@ -3,12 +3,12 @@
 The panel sits at the top right of the 3D view. It makes the twin a map of who
 goes where and when. It shows facts and moves the camera. It changes no file.
 
-![The panel on the south pole map](../media/panel.jpg)
+![The panel on the south pole map](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel.jpg)
 
-Pictures: [the list](../media/panel.jpg), [a mission](../media/panel_mission.jpg),
-[the whole Moon](../media/panel_moon.jpg),
-[a base scene with its camera buttons](../media/panel_base.jpg), [at the wheel in the Drive view](../media/panel_drive.jpg),
-[the three phases](../media/panel_phases.jpg), [colours](../media/panel_colours.jpg).
+Pictures: [the list](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel.jpg), [a mission](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_mission.jpg),
+[the whole Moon](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_moon.jpg),
+[a base scene with its camera buttons](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_base.jpg), [at the wheel in the Drive view](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_drive.jpg),
+[the three phases](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_phases.jpg), [colours](https://raw.githubusercontent.com/LunCoSim/nasa-moon-base/f9a2d188b4f58f07358526d5c20d037e22179f38/media/panel_colours.jpg).
 
 ## What it shows
 
